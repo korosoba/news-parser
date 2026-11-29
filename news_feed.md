@@ -1,3 +1,366 @@
+# All 8 Episodes Of Netflix's 2026 Thriller With 95% RT Rating Are Perfect From Start To Finish
+
+TV, Masked Recs
+
+Sun, 29 Nov 2026 09:00:18 GMT
+
+https://screenrant.com/how-to-get-to-heaven-from-belfast-netflix-perfect-start-to-finish/
+
+A raucous blend of dark humor, sharp twists, and smalltown secrets pulls three estranged friends into escalating chaos in Netflix's iconic thriller.
+---------
+
+# All 75 Episodes Of FX's 10/10 Spy Thriller Masterpiece Have Withstood The Test Of Time
+
+Streaming TV, Masked Recs
+
+Sun, 29 Nov 2026 07:45:18 GMT
+
+https://screenrant.com/fx-the-americans-75-episode-spy-thriller-masterpiece-watch/
+
+The Americans remains one of FX's greatest spy thriller series, with 75 gripping episodes across 6 acclaimed seasons, now streaming on Hulu & Disney+.
+---------
+
+# Fourth Wing: Formations Officially Releasing Early 2027
+
+Gaming, Fourth Wing (2023)
+
+Sun, 29 Nov 2026 07:30:19 GMT
+
+https://screenrant.com/fourth-wing-formations-early-2027-release-confirmed/
+
+Pre-order Fourth Wing: Formations, a new card game set in the popular Empyrean series, launching early 2027.
+---------
+
+# All 36 Episodes Of This British Gangster Series Deliver Quality Over Quantity
+
+TV, Masked Recs
+
+Sun, 29 Nov 2026 07:28:19 GMT
+
+https://screenrant.com/peaky-blinders-perfect-start-to-finish/
+
+A lean, lushly immersive crime saga turns brief seasons into high-impact chapters, each episode shot with cinematic panache and star-studded ambition.
+---------
+
+# Netflix’s 16-Part Erotic Mystery Thriller Is So Good, It’s Already Renewed For Season 3
+
+Streaming TV, Masked Recs
+
+Sun, 29 Nov 2026 07:15:19 GMT
+
+https://screenrant.com/netflix-the-hunting-wives-erotic-mystery-thriller-season-3-renewal/
+
+The Hunting Wives has 16 episodes on Netflix after season 2's November 26 premiere, and the erotic mystery thriller is already renewed for season 3.
+---------
+
+# Apple TV's 3-Part Sci-Fi Series Fills The Void Left By The Expanse
+
+Streaming TV, Masked Recs
+
+Sun, 29 Nov 2026 07:00:18 GMT
+
+https://screenrant.com/foundation-fills-the-void-left-by-the-expanse/
+
+While it seems unlikely that The Expanse will get to return on Prime Video after its 6-season run, another sci-fi series fills the void it left behind
+---------
+
+# The Legend of Zelda: Heroes of Hyrule Releases June 2027
+
+Gaming, The Legend of Zelda, Nintendo
+
+Sun, 29 Nov 2026 07:00:18 GMT
+
+https://screenrant.com/legend-zelda-heroes-hyrule-collection-june-2027/
+
+A brand-new Legend of Zelda release titled Heroes of Hyrule is set to be released in June 2026, much to the delight of fans.
+---------
+
+# Xbox Game Pass Officially Makes 10/10 Open-World Game Completely Free
+
+Gaming, Xbox Game Pass
+
+Sun, 29 Nov 2026 07:00:18 GMT
+
+https://screenrant.com/xbox-game-pass-10-rated-open-world-game-free/
+
+Xbox Game Pass currently has one of the best open-world superhero games available to play for free.
+---------
+
+# Prime Video’s 8-Part Thriller Masterpiece Successfully Reboots One Of The 2000s' Greatest Movies
+
+Streaming TV, Masked Recs
+
+Sun, 29 Nov 2026 06:45:18 GMT
+
+https://screenrant.com/prime-video-mr-and-mrs-smith-8-episode-spy-thriller-movie-reboot-watch/
+
+Mr. & Mrs. Smith reimagines the hit 2005 Brad Pitt and Angelina Jolie movie as an acclaimed 8-episode Prime Video spy thriller worth a weekend binge.
+---------
+
+# New Lord of the Rings: The Return of the King Game Releases February 2027
+
+Gaming, The Lord of the Rings, tabletop games
+
+Sun, 29 Nov 2026 06:30:18 GMT
+
+https://screenrant.com/lord-rings-return-king-game-february-2027/
+
+The Lord of the Rings: The Return of the King is getting a new game adaptation in a few months, and it's following in an acclaimed tradition.
+---------
+
+# 2026's Breakout Horror Hit Is Officially Gunning for a Best Picture Oscar
+
+Movies, Obsession, The Oscars, Oscars
+
+Sun, 29 Nov 2026 04:58:42 GMT
+
+https://www.cbr.com/obsession-oscar-campaign-los-angeles-billboard/
+
+The Oscars campaign is heating up for the biggest horror movie of the year.
+---------
+
+# Jack Crusher Officially Betrays Captain Seven of Nine in the Latest Star Trek Epic
+
+Comics, Star Trek
+
+Sun, 29 Nov 2026 04:48:14 GMT
+
+https://www.cbr.com/star-trek-2-review-jack-crusher-betrays-seven-of-nine/
+
+In a CBR review of Star Trek #2, see how Jack Crusher shockingly betrays his close friend, and, captain, Seven of Nine
+---------
+
+# 75 Years Ago, Robin Teamed Up With the Batman of the 31st Century
+
+Comics, Batman, CSBG, look back
+
+Sun, 29 Nov 2026 04:45:47 GMT
+
+https://www.cbr.com/look-back-batman-robin-time-travel-brane-taylor-3051/
+
+In a look back to 1951, see how Robin once had to fill in for an injured future Robin and team up with the Batman of the 31st Century
+---------
+
+# 5 Masterpiece Anime Like Fullmetal Alchemist, But Better
+
+Anime, Fullmetal Alchemist
+
+Sun, 29 Nov 2026 04:45:11 GMT
+
+https://www.cbr.com/masterpiece-anime-better-than-fullmetal-alchemist-list/
+
+Fullmetal Alchemist is one of the most popular anime of all time, but a few anime are even better than this classic series.
+---------
+
+# 15 Best Calvin and Hobbes Comics Set In A Winter Wonderland
+
+Comics, Calvin and Hobbes
+
+Sun, 29 Nov 2026 04:30:12 GMT
+
+https://www.cbr.com/best-calvin-and-hobbes-comics-set-in-a-winter-wonderland/
+
+Calvin and Hobbes always knew how to appreciate the best that winter had to offer thanks to the snow and Calvin's imagination.
+---------
+
+# 6 Sci-Fi Shows Better Than Stargate SG-1
+
+TV, Stargate SG-1, Sci-Fi
+
+Sun, 29 Nov 2026 04:30:12 GMT
+
+https://www.cbr.com/sci-fi-shows-that-beat-stargate-sg1-list/
+
+Stargate SG-1 may be one of the greatest sci-fi television series of all time, but these shows surpass it in quality and impact.
+---------
+
+# Doctor Doom Makes Surprise WWE Debut Ahead of Avengers: Doomsday
+
+TV, WWE, Avengers: Doomsday, Doctor Doom
+
+Sun, 29 Nov 2026 04:21:13 GMT
+
+https://www.cbr.com/avengers-doomsday-doctor-doom-wwe-survivor-series/
+
+Avengers: Doomsday's Doctor Doom officially makes his WWE debut.
+---------
+
+# 10 Greatest Arcade Games Never Released Outside Japan
+
+Games, Lists, Video Games, sega
+
+Sun, 29 Nov 2026 04:15:11 GMT
+
+https://www.cbr.com/greatest-arcade-games-never-released-outside-japan/
+
+Many of the most fun and weird arcade games never made it outside of Japan.
+---------
+
+# Nintendo's Next Legend of Zelda Release Requires 2 Switch Consoles
+
+Games, The Legend of Zelda, Nintendo
+
+Sun, 29 Nov 2026 03:45:11 GMT
+
+https://www.cbr.com/zelda-albw-nso-patent-two-switch-systems/
+
+The combination of a new 'leak' and patents from Nintendo suggest the next Zelda release will be ALBW on NSO; but players need 2 consoles to play it.
+---------
+
+# 5 Anime Series Where the Villain Trains the Hero
+
+Anime, Dragon Ball Z, Vinland Saga, Innovation
+
+Sun, 29 Nov 2026 03:30:12 GMT
+
+https://www.cbr.com/anime-series-where-villain-trains-hero/
+
+These anime turn the usual mentor trope upside down by having villains train the heroes they oppose.
+---------
+
+# Netflix’s Hit Guy Ritchie Crime Series Officially Reaches Major Season 3 Milestone
+
+TV News, The Gentlemen, Guy Ritchie, Netflix, Theo James
+
+Sun, 29 Nov 2026 09:40:12 GMT
+
+https://collider.com/guy-ritchie-the-gentlemen-season-3-now-filming-release-window-2027/
+
+Guy Ritchie's binge-worthy Netflix crime saga receives the Season 3 update fans have been waiting for.
+---------
+
+# Russell Crowe’s Divisive Biblical Movie Officially Finds a Free Streaming Home
+
+Movie News, Russell Crowe, Noah, Darren Aronofsky, Tubi
+
+Sun, 29 Nov 2026 09:20:12 GMT
+
+https://collider.com/russell-crowe-noah-streaming-free-tubi-december-2026/
+
+Russell Crowe's 2014 epic, Noah, will become available to stream for free this December. Find out more.
+---------
+
+# ‘The Boys’ Officially Recasts Homelander for New Release
+
+Gaming News, The Boys, Antony Starr, Karl Urban, Jensen Ackles
+
+Sun, 29 Nov 2026 09:00:12 GMT
+
+https://collider.com/the-boys-trigger-warning-homelander-recast-jake-green/
+
+The Boys has officially recast Homelander, as Antony Starr did not return in the franchise's newest release, which is out now.
+---------
+
+# 40 Years Later, 'Platoon,' One of the Greatest War Movies of All Time Is Officially Returning to Streaming
+
+Movie Features, Platoon, Oliver Stone, Charlie Sheen, War
+
+Sun, 29 Nov 2026 05:29:12 GMT
+
+https://collider.com/platoon-best-war-movie-coming-to-prime-video-december-2026/
+
+The four-time Oscar winning war movie Platoon, which drew on its director's real-life experiences, will return to streaming on Prime Video on Dec 1.
+---------
+
+# Hugh Jackman’s Best Crime Thriller Movie Is a Masterpiece From Start to Finish
+
+Movie Features, Prisoners, Hugh Jackman, Denis Villeneuve, Apple TV
+
+Sun, 29 Nov 2026 04:59:12 GMT
+
+https://collider.com/zodiac-replacement-prisoners-hugh-jackman-crime-thriller-masterpiece/
+
+Hugh Jackman delivers one of the best performances of his career in Prisoners, which doesn't pull any punches.
+---------
+
+# 10 Greatest Action Movies Worth Watching Over and Over, Ranked
+
+Movie, Action, Die Hard, Terminator 2: Judgment Day, Mad Max: Fury Road
+
+Sun, 29 Nov 2026 04:58:46 GMT
+
+https://collider.com/best-action-movies-to-watch-over-and-over/
+
+From Mad Max: Fury Road to Terminator 2: Judgment Day, these action classics prove rewatchability is its own art form.
+---------
+
+# Stephen King’s Near Perfect Thriller Is Leaving HBO Max
+
+Movie, Carrie, Stephen King, Horror, HBO Max
+
+Sun, 29 Nov 2026 04:42:12 GMT
+
+https://collider.com/stephen-king-carrie-hbo-max/
+
+The 1976 film Carrie starring Sissy Spacek is leaving HBO Max, giving horror fans one last chance to enjoy Stephen King's near-perfect film.
+---------
+
+# Prime Video’s Biggest Sci-Fi Mistake Could Be Apple TV’s Next Big Win With ‘Neuromancer’
+
+TV Features, Prime Video, Apple TV, Neuromancer, The Peripheral
+
+Sun, 29 Nov 2026 04:41:12 GMT
+
+https://collider.com/prime-video-the-peripheral-neuromancer-william-gibson-connection/
+
+After The Peripheral’s unceremonious cancellation, Neuromancer has the chance to properly bring William Gibson’s work to life.
+---------
+
+# The 10 Most Unwatchable Epic Movies, Ranked
+
+Movie, The Last Airbender, The Conqueror, Ben-Hur, Troy
+
+Sun, 29 Nov 2026 04:40:12 GMT
+
+https://collider.com/unwatchable-epic-movies/
+
+From The Conqueror to Troy, these epics are simply flops.
+---------
+
+# Henry Cavill’s ‘300’ Meets ‘The Odyssey’ Action Fantasy Is Officially a Prime Video Hit
+
+Movie Features, Henry Cavill, Tarsem Singh, 300, Fantasy
+
+Sun, 29 Nov 2026 04:03:12 GMT
+
+https://collider.com/henry-cavill-immortals-300-streaming-prime-video-november-2026/
+
+Henry Cavill's 2011 movie Immortals, a stylish Greek mythology-inspired action thriller for fans of 300 and The Odyssey, is a Prime Video hit.
+---------
+
+# 8 ‘Peanuts’ Quotes That Hit Harder as an Adult
+
+Movie Lists, comics, Peanuts
+
+Sun, 29 Nov 2026 03:30:16 GMT
+
+https://movieweb.com/peanuts-quotes-better-as-adults/
+
+These Peanuts quotes were funny as kids, but Charles Schulz's sharpest lines feel way more applicable in adulthood.
+---------
+
+# 8 Completed Prime Video Series That Are Perfect From Start to Finish
+
+TV Lists, Prime Video
+
+Sun, 29 Nov 2026 03:00:26 GMT
+
+https://movieweb.com/prime-video-completed-series-perfect/
+
+Prime Video has plenty of completed shows worth binge-watching, from sharp comedies to epic science fiction series.
+---------
+
+# The Real Reason Why Johnny Depp's 'Ebenezer' Has Left 365 Theaters
+
+Features, Johnny Depp, Ebenezer, Box Office
+
+Sun, 29 Nov 2026 02:00:16 GMT
+
+https://movieweb.com/ebenezer-theater-exit-explained/
+
+A star's controversial comeback and many high-profile November blockbusters leave Ebeneezer shifting screens as the Christmas season approaches.
+---------
+
 # All 22 Episodes Of Lee Pace’s Cult-Classic Fantasy Mystery Are Absolutely Flawless
 
 Classic TV, Fantasy
