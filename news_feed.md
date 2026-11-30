@@ -1,3 +1,399 @@
+# Xbox Game Pass Is Getting Two Big Free Games On December 1
+
+Gaming, Xbox Game Pass, PC, The Outlast Trials
+
+Mon, 30 Nov 2026 08:00:18 GMT
+
+https://screenrant.com/xbox-game-pass-free-december-1-2026-outlast-hela/
+
+Two big games are arriving for free on Xbox Game Pass in December, and you may want to set aside some time to play these with your friends.
+---------
+
+# Prime Video’s 8-Part William Gibson Sci-Fi Series Aces Time Travel That Makes Sense
+
+Classic TV, Masked Recs
+
+Mon, 30 Nov 2026 07:30:19 GMT
+
+https://screenrant.com/prime-video-the-peripheral-time-travel-makes-sense/
+
+Prime Video is the streaming home of an 8-part William Gibson sci-fi series that completely aces time travel storytelling that actually makes sense.
+---------
+
+# Hogwarts Legacy Remaster Officially Available Now
+
+Gaming, Hogwarts Legacy, PC
+
+Mon, 30 Nov 2026 07:30:19 GMT
+
+https://screenrant.com/hogwarts-legacy-remaster-available-now/
+
+The beloved Harry Potter RPG, Hogwarts Legacy, now looks even better than ever thanks to a visual upgrade courtesy of Nvidia rendering technology.
+---------
+
+# Legend Of Zelda Official Link Redesign Points To Series' Future
+
+Gaming, The Legend of Zelda
+
+Mon, 30 Nov 2026 07:00:18 GMT
+
+https://screenrant.com/legend-of-zelda-link-redesign-series-future/
+
+Link's design is an important part of understanding where we are in the timeline, but his next step very much remains a mystery.
+---------
+
+# Sydney Sweeney’s Best Euphoria Scene Delivers A Masterclass In Silent Acting
+
+Classic TV, Euphoria
+
+Mon, 30 Nov 2026 07:00:18 GMT
+
+https://screenrant.com/euphoria-season-2-sydney-sweeney-acting-masterclass/
+
+Sydney Sweeney's controversial career has often left her acting abilities overshadowed, but this Euphoria scene demonstrates her talent.
+---------
+
+# Apple TV's 30-Episode Sci-Fi Thriller Has One Of Its Best Casts & It's The Perfect Binge
+
+Streaming TV, Masked Recs
+
+Mon, 30 Nov 2026 06:45:18 GMT
+
+https://screenrant.com/silo-apple-tv-best-casts-sci-fi-binge/
+
+The cast of this intricate Apple TV sci-fi ensures its unique and complex world doesn't stop the next episode button from looking irresistible.
+---------
+
+# 65-Episode Netflix Masterpiece Series Successfully Reboots One Of The Greatest Movies Of All Time
+
+Streaming TV, Masked Recs
+
+Mon, 30 Nov 2026 06:45:18 GMT
+
+https://screenrant.com/cobra-kai-successfully-reboots-the-karate-kid/
+
+There's been many failed attempts to turn classic cinematic franchises into streaming shows, but this Netflix hit managed it flawlessly.
+---------
+
+# Game Of Thrones Has Nothing On Prime Video's Masterful 5-Part Dragon Series
+
+Streaming TV, Masked Recs
+
+Mon, 30 Nov 2026 06:30:18 GMT
+
+https://screenrant.com/the-legend-of-vox-machina-tops-game-thrones/
+
+GoT may be the most popular fantasy show of the past few decades, but that doesn't make it the best, and one Prime Video series proves it.
+---------
+
+# Sam Heughan's Lord Of The Rings Movie Role Officially Confirmed In First Look
+
+Movies, The Lord of the Rings: The Hunt for Gollum, The Lord of the Rings
+
+Mon, 30 Nov 2026 06:10:58 GMT
+
+https://screenrant.com/lord-of-the-rings-the-hunt-for-gollum-sam-heughan-cast/
+
+While Outlander has ended, Sam Heughan has now joined The Lord of the Rings franchise, with his role in The Hunt for Gollum confirmed.
+---------
+
+# Pokémon Day & Night Officially Unveils New Eeveelution Designs
+
+Gaming, Pokemon, Pokemon Trading Card Game
+
+Mon, 30 Nov 2026 06:01:18 GMT
+
+https://screenrant.com/pokemon-day-night-espeon-umbreon-new-designs-bundle/
+
+Pokémon's TCG has finally released the last of the 30th anniversary products, and two come with brand-new Eeveelution cards.
+---------
+
+# John Wayne's Legacy Under Fire as Airport Could Lose His Name After Nearly 50 Years
+
+Movies, Western
+
+Mon, 30 Nov 2026 05:00:02 GMT
+
+https://www.cbr.com/john-wayne-airport-name-change/
+
+John Wayne's son responds to Orange County officials pushing to drop the Western star's name from John Wayne Airport.
+---------
+
+# 10 Greatest Isekai Worlds in Anime History, Ranked
+
+Anime, Isekai
+
+Mon, 30 Nov 2026 04:45:11 GMT
+
+https://www.cbr.com/greatest-isekai-worlds-anime-history-ranked-list/
+
+Isekai anime like Mushoku Tensei are more compelling because of their worlds.
+---------
+
+# Legendary '80s Space Opera Suffers Major Release Setback Just 3 Weeks Before Debut
+
+Anime, mecha, merchandise
+
+Mon, 30 Nov 2026 04:35:45 GMT
+
+https://www.cbr.com/five-star-stories-manga-english-release-delay/
+
+An infamously obscure Mecha manga is having its modern loalization delayed again after the publisher discovered issues with its translation.
+---------
+
+# 15 Best Calvin and Hobbes Comics About the Environment, Ranked
+
+Comics, Calvin and Hobbes
+
+Mon, 30 Nov 2026 04:30:11 GMT
+
+https://www.cbr.com/best-calvin-and-hobbes-comics-about-the-environment-ranked/
+
+While Calvin & Hobbes provides readers with comedy, Bill Watterson also incorporates universal themes about environmental issues.
+---------
+
+# 10 Years After Battlestar Galactica, Ronald D. Moore Made a Perfect Sci-Fi Horror Show Nobody Remembers
+
+TV, Battlestar Galactica, Helix, Sci-Fi, Horror
+
+Mon, 30 Nov 2026 04:30:11 GMT
+
+https://www.cbr.com/battlestar-galactica-ronald-d-moore-helix-forgotten-sci-fi-horror/
+
+Years after Battlestar Galactica, Ronald D. Moore helped create a genre-bending horror series that many have since forgotten.
+---------
+
+# 10 Hardest Arcade Beat 'Em Ups of All Time, Ranked
+
+Games, Video Games
+
+Mon, 30 Nov 2026 04:15:11 GMT
+
+https://www.cbr.com/hardest-arcade-beat-em-ups-of-all-time-ranked/
+
+From Crime Fighters to The Gladiator, these arcade beat ’em ups prove that surviving the streets takes more than a few good punches.
+---------
+
+# 5 Greatest TTRPGs For JRPG Fans
+
+Games, JRPG, RPG, Tabletop
+
+Mon, 30 Nov 2026 04:15:11 GMT
+
+https://www.cbr.com/greatest-ttrpgs-jrpg-fans/
+
+JRPGs owe a lot to tabletop RPGs, so it should come as no surprise that there are some amazing TTRPGs steeped in the aesthetics of Japanese games.
+---------
+
+# 5 Long-Running Anime Series With No Bad Seasons, Ranked
+
+Anime
+
+Mon, 30 Nov 2026 03:30:12 GMT
+
+https://www.cbr.com/long-running-anime-series-no-bad-seasons-ranked-list/
+
+These anime series that have broken the curse of long-running anime with their consistent quality throughout every season.
+---------
+
+# In Just 1 Day, Rebecca Ferguson's Fantasy Epic Based on 87-Year-Old Book Series Is a Streaming Hit
+
+Movies, The Magic Faraway Tree, HBO Max, Fantasy
+
+Mon, 30 Nov 2026 03:00:22 GMT
+
+https://www.cbr.com/rebecca-ferguson-the-magic-faraway-tree-hbo-max-success-november-2026/
+
+The adaptation was a hit with critics and audiences.
+---------
+
+# Netflix Officially Reveals Its Top 10 Anime Worldwide for the First Time
+
+Anime, Netflix, Cyberpunk: Edgerunners, Demon Slayer
+
+Mon, 30 Nov 2026 03:00:22 GMT
+
+https://www.cbr.com/netflix-first-global-anime-top-10-ranking/
+
+Netflix just unveiled its very first monthly top ten anime rankings across multiple categories, and the results are anything but surprising.
+---------
+
+# Denzel Washington’s Near-Perfect Crime Thriller Officially Sets Streaming Release
+
+Movie News, Denzel Washington, Training Day, STARZ, Streaming
+
+Mon, 30 Nov 2026 09:00:12 GMT
+
+https://collider.com/denzel-washington-training-day-streaming-starz-december-2026/
+
+Denzel Washington’s Training Day is making the move to a new streaming site. Read on for more details.
+---------
+
+# ‘Bad Monkey’ Season 2 Turns Vince Vaughn’s Crime Comedy Into a Darker, Funnier Apple TV Hit | Review
+
+TV Reviews, Bad Monkey, Vince Vaughn, John Malkovich, Bill Lawrence
+
+Mon, 30 Nov 2026 08:01:13 GMT
+
+https://collider.com/bad-monkey-season-2-review-apple-tv-vince-vaughn/
+
+Apple TV's Bad Monkey moves beyond the book to deliver a more confident Season 2, led by a terrific Vince Vaughn.
+---------
+
+# 10 Westerns That Are Incredible From Start to Finish
+
+Movie
+
+Mon, 30 Nov 2026 05:26:23 GMT
+
+https://collider.com/greatest-western-movies-incredible/
+
+McCabe and Mrs. Miller, The Ox-Bow Incident, and My Darling Clementine are all among the very best Western movies that are truly incredible.
+---------
+
+# Anya Taylor-Joy’s 137-Minute Action Epic Is the Best Historical Drama of the 2020s
+
+Movie, Anya Taylor-Joy, Alexander Skarsgard, The Northman, Robert Eggers
+
+Mon, 30 Nov 2026 05:14:12 GMT
+
+https://collider.com/anya-taylor-joy-most-authentic-historical-drama-the-northman/
+
+Anya Taylor-Joy reunites with Robert Eggers in the underrated historical epic, The Northman, which is considered the most authentic Viking film.
+---------
+
+# Netflix’s 16-Episode Fantasy Series Is a Masterclass in Worldbuilding
+
+TV Features, One Piece, Netflix, Fantasy, Adventure
+
+Mon, 30 Nov 2026 05:00:12 GMT
+
+https://collider.com/one-piece-netflix-fantasy-worldbuilding-masterclass/
+
+Netflix’s One Piece delivers a masterclass in worldbuilding through its various characters, settings, and the Devil Fruits that create unique powers.
+---------
+
+# The 7 Heaviest Kids Movies, Ranked
+
+Movie, Bambi, The Lion King, The Fox and the Hound, All Dogs Go to Heaven
+
+Mon, 30 Nov 2026 04:48:12 GMT
+
+https://collider.com/heaviest-kids-movies-ranked/
+
+Although aimed at children, movies like All Dogs Go to Heaven and Bambi feature some of the most traumatizing themes, from death to abandonment.
+---------
+
+# The 10 Best TV Miniseries Characters of All Time, Ranked
+
+TV, TV Miniseries, Roots, Mare of Easttown, The Queen's Gambit
+
+Mon, 30 Nov 2026 04:24:12 GMT
+
+https://collider.com/best-tv-miniseries-characters-all-time-ranked/
+
+From Mare Sheehan to Beth Harmon, these miniseries characters defined their shows.
+---------
+
+# 5 Christmas Mystery Books That Are Perfect From Start to Finish
+
+Books and Comics, Christmas, Mystery, The Thin Man, Agatha Christie
+
+Mon, 30 Nov 2026 04:22:12 GMT
+
+https://collider.com/christmas-mystery-books-perfect-start-to-finish/
+
+From the Agatha Christie novel Hercule Poirot’s Christmas to the crime thriller The Darkest Room, these Christmas mystery books are flawless.
+---------
+
+# Taylor Sheridan’s Western Thriller Is a Masterpiece From Start to Finish
+
+Movie Features, Wind River, Taylor Sheridan, Jeremy Renner, Elizabeth Olsen
+
+Mon, 30 Nov 2026 04:20:12 GMT
+
+https://collider.com/taylor-sheridan-wind-river-western-thriller-netflix-streaming-november-2026/
+
+Taylor Sheridan's 2017 Wind River' rivals No Country for Old Men as a modern Western masterpiece, featuring Jeremy Renner's best performance.
+---------
+
+# 12 Years Later, HBO's 4-Episode Drama Masterpiece Still Gets Everything Right
+
+TV Features, Olive Kitteridge, Miniseries, HBO, Frances McDormand
+
+Mon, 30 Nov 2026 03:30:12 GMT
+
+https://collider.com/hbo-miniseries-masterpiece-olive-kitteridge-4-episodes/
+
+Lisa Cholodenko's 'Olive Kitteridge' stars Frances McDormand as an outspoken middle school teacher whose interpersonal conflicts erupt in her life.
+---------
+
+# 8 Netflix Shows With 10/10 First Seasons That Were Impossible to Top
+
+TV Lists, Netflix
+
+Mon, 30 Nov 2026 04:00:16 GMT
+
+https://movieweb.com/netflix-shows-perfect-first-seasons/
+
+These Netflix shows got off to powerful starts, but they're proof that such openings can be both a blessing and a curse.
+---------
+
+# HBO's 5-Part R-Rated Crime Thriller Beats 'Tulsa King' At Its Own Game
+
+Features, Boardwalk Empire, Tulsa King, Crime
+
+Mon, 30 Nov 2026 03:00:26 GMT
+
+https://movieweb.com/boardwalk-empire-streaming-recommendation/
+
+Paramount's hit modern gangster show 'Tulsa King' is crime drama entertainment at its finest, but its roots lie in a 12-year-old HBO series.
+---------
+
+# Forget Harlan Coben, Karin Slaughter's New 6-Part Crime Thriller Is a Streaming Smash Hit
+
+TV News, The Good Daughter, Hot on Streaming, Peacock
+
+Mon, 30 Nov 2026 02:30:16 GMT
+
+https://movieweb.com/the-good-daughter-peacock-november-2026/
+
+Another bestselling author may be carving out a space of her own.
+---------
+
+# The 6 Most Controversial Decisions Rockstar Made With 'GTA 6'
+
+Features, Grand Theft Auto 6, Action, Thriller
+
+Mon, 30 Nov 2026 02:00:16 GMT
+
+https://movieweb.com/gta-6-most-controversial-decisions/
+
+Are these polarizing decisions enough to turn gamers away from GTA VI?
+---------
+
+# Netflix's New (Very) R-Rated 2-Part Hit Is Officially One of the Biggest Shows on Streaming
+
+TV News, The Hunting Wives, Netflix, Hot on Streaming, Thriller
+
+Mon, 30 Nov 2026 01:30:16 GMT
+
+https://movieweb.com/hunting-wives-stream-netflix-november-2026/
+
+Netflix's most scandalous thriller is back with a new season, and it's officially taking over.
+---------
+
+# 8 Classic American Western Movies Praised for Historical Accuracy by Experts
+
+Movie Lists, Western
+
+Mon, 30 Nov 2026 01:30:16 GMT
+
+https://movieweb.com/classic-western-movies-historically-accurate/
+
+Hollywood has taken plenty of liberties with the Wild West, but these movies understand the importance of sticking to the facts.
+---------
+
 # 7 Iconic Darth Vader Stories Perfect For Hayden Christensen’s Big-Screen Return (& He’s Willing To Come Back)
 
 Star Wars, Anakin Skywalker/Darth Vader
