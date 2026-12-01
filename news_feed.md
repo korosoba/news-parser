@@ -1,3 +1,432 @@
+# Legend Of Zelda Confirms 40th Anniversary Plans For 2027, Mark Your Calendars Now
+
+Gaming, The Legend of Zelda
+
+Tue, 01 Dec 2026 11:02:55 GMT
+
+https://screenrant.com/legend-of-zelda-40th-anniversary-concerts-2027/
+
+Celebrate Zelda's 40th anniversary with global concert tours in 2027. Get ticket details for Amsterdam, Paris, and more!
+---------
+
+# Picard Actor “Didn’t Sign On” To Become Star Trek’s Weirdest Borg Queen, Praises Late Co-Star
+
+TV, Star Trek, Star Trek: Picard
+
+Tue, 01 Dec 2026 11:00:19 GMT
+
+https://screenrant.com/star-trek-picard-alison-pill-borg-queen-annie-wersching/
+
+Alison Pill discusses how her character, Dr. Agnes Jurati, became the Borg Queen and working with Annie Wersching in Star Trek: Picard season 2.
+---------
+
+# Game Of Thrones: Glorious Battlefield Releases December 2
+
+Gaming, Game of Thrones
+
+Tue, 01 Dec 2026 10:36:44 GMT
+
+https://screenrant.com/game-of-thrones-glorious-battlefield-event-december-2/
+
+Explore the new Glorious Battlefield in Game of Thrones: Winter is Coming with exciting updates launching December 2.
+---------
+
+# Dungeon Crawler Carl: Allies & Enemies Releases Later This Year
+
+Gaming, Dungeon Crawler Carl
+
+Tue, 01 Dec 2026 10:36:07 GMT
+
+https://screenrant.com/dungeon-crawler-carl-rpg-allies-enemies-release/
+
+Dungeon Crawler Carl is going from strength to strength right now, and there's yet another release coming down the pipeline.
+---------
+
+# Final Fantasy 7 Remake: Traces Of Two Pasts Releases March 2027
+
+Gaming, Final Fantasy 7 Remake, Triple-A Games
+
+Tue, 01 Dec 2026 08:01:19 GMT
+
+https://screenrant.com/final-fantasy-7-remake-traces-two-pasts-march-2027/
+
+If you're looking for a companion for Final Fantasy 7: Revelation, Final Fantasy 7 Remake: Traces Of Two Pasts is a great shout.
+---------
+
+# Netflix Finds Its Most Bingeable Political Thriller Of 2026 With Trinity | Review
+
+Streaming TV, Trinity
+
+Tue, 01 Dec 2026 08:01:19 GMT
+
+https://screenrant.com/trinity-season-1-review/
+
+Creator Jed Mercurio builds up Netflix's Trinity to be the perfect binge for political thriller lovers, though he sacrifices some in the process.
+---------
+
+# The Witcher Has Nothing On Netflix's 8-Episode Fantasy Masterpiece
+
+TV, Masked Recs
+
+Tue, 01 Dec 2026 08:01:19 GMT
+
+https://screenrant.com/the-east-palace-netflix-fantasy-better-than-the-witcher/
+
+8 tight episodes of Netflix's R-rated supernatural fantasy deliver claustrophobic horror and court intrigue, along with a stoic antihero.
+---------
+
+# Lost Meets The Leftovers In Netflix's 62-Episode Sci-Fi Thriller
+
+TV, Masked Recs
+
+Tue, 01 Dec 2026 07:01:19 GMT
+
+https://screenrant.com/manifest-lost-meets-the-leftovers-sci-fi-thriller/
+
+An ensemble of survivors confront time-lost lives, tangled secrets and a creeping mystery that reshapes every bond in Netflix's Mystery Box hit.
+---------
+
+# New Simpsons Hit & Run Sequel Has A Major Problem
+
+Gaming, The Simpsons, Triple-A Games
+
+Tue, 01 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/simpsons-hit-and-run-sequel-probem/
+
+While fans have been hoping for a Simpsons Hit & Run sequel for decades, there could be a major snag if one was to go forward.
+---------
+
+# Prime Video's 6-Part Thriller Series With High Rotten Tomatoes Score Is An Intense One-Night Binge
+
+Streaming TV, Masked Recs
+
+Tue, 01 Dec 2026 06:30:18 GMT
+
+https://screenrant.com/steal-prime-video-thriller-series-must-watch/
+
+Prime Video's new crime thriller series is perfect for a one-night binge, bringing an intense storyline anchored by a Game of Thrones star.
+---------
+
+# Star Wars: Starfighter Is The Most Important Movie in Disney History
+
+Movies, Star Wars: Starfighter, Star Wars, Disney
+
+Tue, 01 Dec 2026 11:00:12 GMT
+
+https://www.cbr.com/star-wars-starfighter-most-important-movie-disney-history/
+
+Ryan Gosling 2027 Star Wars movie, titled Star Wars: Starfighter, is already the most important movie in Disney history.
+---------
+
+# 10 Hilarious Far Side Comics About Saying Goodbye
+
+Comics, The Far Side
+
+Tue, 01 Dec 2026 11:00:12 GMT
+
+https://www.cbr.com/best-far-side-comics-about-saying-goodbye/
+
+Saying goodbye is an often overlooked theme, and when combined with The Far Side’s unique style of comedy results in timeless and memorable amusement.
+---------
+
+# The '70s Sci-Fi Detective Show Every Twilight Zone Fan Must Watch
+
+TV, Kolchak: The Night Stalker, Twilight Zone, Sci-Fi
+
+Tue, 01 Dec 2026 11:00:12 GMT
+
+https://www.cbr.com/kolchak-the-night-stalker-twilight-zone-comparison/
+
+Each week, ABC's Kolchak: The Night Stalker tells a standalone story, making it a must-watch for fans of The Twilight Zone.
+---------
+
+# The Rookie Star Begs Fans to Keep the Chenford Talk Away From His Family: 'It's So Disrespectful'
+
+TV, The Rookie
+
+Tue, 01 Dec 2026 04:51:06 GMT
+
+https://www.cbr.com/the-rookie-chenford-eric-winter-fan-comments/
+
+Eric Winter is pleading with The Rookie fans to cut back on the Chenford talk online.
+---------
+
+# GTA 6 Has Officially Ended Gaming Forever
+
+Games, Grand Theft Auto 6, Grand Theft Auto, rockstar games
+
+Tue, 01 Dec 2026 04:45:12 GMT
+
+https://www.cbr.com/gta-6-has-officially-ended-gaming-forever/
+
+Rockstar's blockbuster success with GTA 6 may spell an end of an era for gaming as we know it.
+---------
+
+# 15 Most Inspirational Calvin & Hobbes Comics, Ranked
+
+Comics, Calvin and Hobbes
+
+Tue, 01 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/most-inspirational-calvin-hobbes-comics-ranked/
+
+While known for its humor, Calvin & Hobbes contains material that inspires profound critical thought concerning universal ideas.
+---------
+
+# Paramount+’s Twisted 6-Part British Thriller Is Almost Too Disturbing to Binge
+
+TV, Paramount Plus, Thriller, Chemistry of Death
+
+Tue, 01 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/paramount-the-chemistry-of-death-disturbing-crime-binge/
+
+Harry Treadaway stars as a forensic anthropologist caught up in a chilling murder investigation on one of TV's most disturbing crime shows.
+---------
+
+# Gremlins Meets Christmas Vacation in Tubi's Brand-New R-Rated Horror Masterpiece
+
+Movies, There's Something in the Barn, Horror, Tubi
+
+Tue, 01 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/theres-something-in-the-barn-gremlins-meets-christmas-vacation/
+
+Combining the best parts of Gremlins and Christmas Vacation, Tubi's There's Something in the Barn is a must-watch Christmas horror.
+---------
+
+# 5 RPGs With Reputation Systems That Are 10/10 Masterpieces
+
+Games, RPG, Mass Effect, Video Games, Star Wars: Knights of the Old Republic
+
+Tue, 01 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/masterpiece-rpgs-with-reputation-morality-systems/
+
+RPGs with reputation systems can often make players think beyond what they want in the moment, to how they affect the world as a whole.
+---------
+
+# 10 Greatest Street Fighter Characters of All Time, Ranked
+
+Games, Street Fighter
+
+Tue, 01 Dec 2026 04:00:12 GMT
+
+https://www.cbr.com/street-fighter-greatest-characters-all-time-list/
+
+Street Fighter has been around since 1987, and as of 2026, these are the greatest characters in the entire franchise.
+---------
+
+# 14 Years Later, Tom Hardy’s 165-Minute Action Thriller Is Still a Near-Perfect Epic
+
+Movie, Tom Hardy, The Dark Knight Rises, Christopher Nolan, Christian Bale
+
+Tue, 01 Dec 2026 11:06:12 GMT
+
+https://collider.com/tom-hardy-best-action-thriller-batman-the-dark-night-rises/
+
+Tom Hardy put on a performance of a lifetime as Bane, the secondary villain in Christopher Nolan’s Batman film, The Dark Knight Rises.
+---------
+
+# Robert Pattinson’s James Bond Is Almost Too Big to Fail, But There’s a Catch
+
+Movie News, Robert Pattinson, James Bond, Bond 26, Denis Villeneuve
+
+Tue, 01 Dec 2026 11:00:12 GMT
+
+https://collider.com/james-bond-robert-pattinson-gerry-rich-amazon-denis-villeneuve/
+
+Gerry Rich exclusively explains why Robert Pattinson's James Bond could be too big to fail — and why Amazon must trust its filmmakers.
+---------
+
+# 8 Fantasy Books That Are Perfect From Cover to Cover
+
+Books and Comics, Fantasy, Books, J.R.R. Tolkien, Philip Pullman
+
+Tue, 01 Dec 2026 10:42:12 GMT
+
+https://collider.com/fantasy-books-perfect-cover-to-cover/
+
+These fantasy novels balance wonder with deeply human choices, from The Golden Compass to The Hobbit, without wasting a single page.
+---------
+
+# ‘Harry Potter’ Creator Officially Reveals What She Really Thinks of HBO’s Reboot
+
+TV News, Harry Potter, J.K. Rowling, HBO
+
+Tue, 01 Dec 2026 10:00:12 GMT
+
+https://collider.com/harry-potter-hbo-series-jk-rowling-reaction/
+
+Harry Potter author J.K. Rowling has shared her verdict on HBO's upcoming television adaptation of her bestselling series of novels.
+---------
+
+# The 15 Best 8-Episode Miniseries, Ranked
+
+TV, The Penguin, The Dropout, Devs, The Night Of
+
+Tue, 01 Dec 2026 09:58:12 GMT
+
+https://collider.com/8-episode-miniseries-greatest-ranked/
+
+From Devs to The Penguin, these near-perfect miniseries offer eight riveting hours of prestige television that are as effective as they're addictive.
+---------
+
+# Netflix Officially Removes 2 of the Greatest Sci-Fi Horror Movies Ever Made
+
+Movie News, Alien, Aliens, Ridley Scott
+
+Tue, 01 Dec 2026 09:00:12 GMT
+
+https://collider.com/ridley-scott-alien-james-cameron-aliens-leaving-netflix-december-2026/
+
+Two of the greatest sci-fi movies ever made are leaving Netflix at the end of the month. Read on for more.
+---------
+
+# Netflix's Newest Thriller 'Trinity' Is a ‘Homeland’ Wannabe With Little New to Say | Review
+
+TV Reviews, Gugu Mbatha-Raw, Richard Madden, Netflix, Trinity
+
+Tue, 01 Dec 2026 08:01:12 GMT
+
+https://collider.com/trinity-netflix-review-richard-madden-gugu-mbatha-raw/
+
+Gugu Mbatha-Raw and Richard Madden struggle for chemistry in this new thriller from the maker of 'The Bodyguard'
+---------
+
+# 2 Years Later, Netflix's 'Reacher' Replacement Is Already Considered a Classic
+
+Movie Features, Rebel Ridge, Aaron Pierre, Don Johnson, Reacher
+
+Tue, 01 Dec 2026 05:42:12 GMT
+
+https://collider.com/netflix-rebel-ridge-perfect-reacher-replacement/
+
+Rebel Ridge is Reacher in movie form as it follows former Marine, Terry Richmond, who uncovers a vast police conspiracy in a Southern town.
+---------
+
+# This Batman Film is the Perfect Movie to Watch Around Christmas (Even Though It Isn't a "Christmas Movie")
+
+Movie Features, Batman Returns, Tim Burton, Michael Keaton, Christmas
+
+Tue, 01 Dec 2026 05:22:12 GMT
+
+https://collider.com/batman-returns-christmas-hbo-max-streaming-december-2026/
+
+Batman Returns, Tim Burton's 1992 Batman sequel now streaming on HBO Max, isn't just a great superhero film, it's also a Christmas classic.
+---------
+
+# 8 Greatest Mystery Shows Without Detectives, Ranked
+
+TV, Mystery, Stranger Things, From, Severance
+
+Tue, 01 Dec 2026 05:18:12 GMT
+
+https://collider.com/best-mystery-shows-no-detectives-ranked/
+
+Netflix’s Stranger Things and Apple TV's Silo are among the best mystery shows that don’t include detectives, but which series is the greatest?
+---------
+
+# Return of Tom Hardy & Ridley Scott's Near-Perfect Thriller Series Is Officially Still Happening
+
+TV News, Tom Hardy, Ridley Scott, Taboo, Thriller
+
+Tue, 01 Dec 2026 11:19:02 GMT
+
+https://movieweb.com/taboo-season-2-tom-hardy-script/
+
+Tom Hardy has revealed that work is now underway on the long-awaited series.
+---------
+
+# Ana de Armas' (Very) R-Rated 99-Minute Thriller Scores New Free Streaming Home
+
+Movie News, Ana De Armas, Knock Knock, Thriller, Coming/Leaving Streaming
+
+Tue, 01 Dec 2026 11:00:17 GMT
+
+https://movieweb.com/knock-knock-ana-de-armas-stream-free-tubi-december-2026/
+
+De Armas' English-language debut is a remake of a 1970s cult classic.
+---------
+
+# Disney+'s New 3-Part Fantasy Hit is Officially One of the Biggest Shows on Streaming With Half a Billion Views
+
+TV News, Percy Jackson & the Olympians, Disney+, Fantasy, Adventure, Comedy, Drama, Family
+
+Tue, 01 Dec 2026 01:19:07 GMT
+
+https://movieweb.com/percy-jackson-season-3-ratings/
+
+One of Disney's biggest fantasy series now stands as one of the most-watched streaming shows in the world as it moves into its next season.
+---------
+
+# Best Buy Officially Reverses 3-Year-Old Decision After Christopher Nolan’s $1.8 Billion Hit
+
+Movie News, Blu-ray, The Odyssey
+
+Tue, 01 Dec 2026 01:15:33 GMT
+
+https://movieweb.com/best-buy-the-odyssey-4k-release-decision/
+
+Following the success of 'The Odyssey', Best Buy is looking to bring back high-value 4K UHD Blu-Rays to stores,
+---------
+
+# Forget 'Dutton Ranch', Taylor Sheridan's 'Yellowstone' Season 6 Replacement Is Even Better
+
+Features, Marshals, Dutton Ranch, Yellowstone, Taylor Sheridan, Thriller, Western
+
+Tue, 01 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/marshals-yellowstone-season-6-recommendation/
+
+A familiar face is coming to 'Yellowstone's best successor, and it could help the series recapture the magic of the original show.
+---------
+
+# All 8 'GTA 6' Endings, Ranked From Worst To Best
+
+Movie Lists, Grand Theft Auto 6, Action, video games
+
+Tue, 01 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/gta-6-endings-ranked/
+
+Actions have consequences, and 'GTA 6' has multiple outcomes based on how you play that could ruin your ending.
+---------
+
+# 12 Years Later, Quentin Tarantino Reconsiders One of His Biggest Career Decisions
+
+Movie News, Quentin Tarantino, The Further Mis-Adventures of Cliff Booth
+
+Mon, 30 Nov 2026 23:59:20 GMT
+
+https://movieweb.com/quentin-tarantino-10-film-cutoff-decision/
+
+The filmmakers' self-imposed ten-film limit might not be as permanent as many thought.
+---------
+
+# 'Severance' & 'Ted Lasso' Are Good, But Apple's New 10-Part Crime Thriller Is Beating Them on Streaming
+
+TV News, Nocturne, Apple TV, Hot on Streaming, Stephen Graham, Crime, Thriller
+
+Mon, 30 Nov 2026 23:30:16 GMT
+
+https://movieweb.com/nocturne-stream-apple-november-2026/
+
+Apple TV's new crime thriller has officially overtaken the biggest and best shows on the platform.
+---------
+
+# The Real Reason Adam Driver’s Scrapped 'Star Wars' Movie Will Never Be Revived
+
+Movie News, Star Wars, Adam Driver, Sci-Fi
+
+Mon, 30 Nov 2026 22:52:54 GMT
+
+https://movieweb.com/star-wars-hunt-for-ben-solo-cancellation-revealed/
+
+Adam Driver detailed how he developed 'The Hunt for Ben Solo' and why he no longer wants to reprise his role as Kylo Ren.
+---------
+
 # Marvel Shares First Tease Of Brand New X-Force Reboot
 
 Marvel Comics, X-Force, X-Men, Marvel
