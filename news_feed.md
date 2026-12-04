@@ -1,3 +1,443 @@
+# Sherlock Has Nothing On This 154-Episode Arthur Conan Doyle Show
+
+Classic TV, Masked Recs
+
+Fri, 04 Dec 2026 16:15:20 GMT
+
+https://screenrant.com/elementary-whodunnit-sherlock-adaptation/
+
+The BBC's Sherlock is one of the best detective TV shows of all time, but its rival show, while similar, is a lot better with some key differences.
+---------
+
+# FBI’s Close Call Changes Its Best Partnerships (What It Means For Season 9)
+
+Network TV, FBI
+
+Fri, 04 Dec 2026 16:00:19 GMT
+
+https://screenrant.com/fbi-season-9-oa-maggie-scola-ramos-partnerships-change-explainer/
+
+FBI's latest episode involved turmoil for Maggie and OA, as well as Scola and Eva, and it could affect the relationships moving forward in Season 9.
+---------
+
+# Mark Wahlberg's R-Rated FBI Crime Thriller Is Officially Streaming 3 Months After $17M Box Office
+
+Movies, Masked Recs
+
+Fri, 04 Dec 2026 15:55:19 GMT
+
+https://screenrant.com/mark-wahlberg-by-any-means-stream-paramount-plus-december-2026/
+
+Mark Wahlberg's underrated period crime thriller may have underperformed in theaters, but it's absolutely worth seeking out on streaming.
+---------
+
+# Bridgerton Star Adjoa Andoh Shares Season 5 Update
+
+TV, Bridgerton
+
+Fri, 04 Dec 2026 15:55:15 GMT
+
+https://screenrant.com/bridgerton-season-5-release-window-adjoa-andoh/
+
+Bridgerton star Adjoa Andoh has shared an exciting update for the upcoming fifth season of the hit Netflix period drama series and its release window.
+---------
+
+# DC Just Officially Replaced The Flash As Its Fastest Superhero
+
+Comics, The Flash
+
+Fri, 04 Dec 2026 15:48:52 GMT
+
+https://screenrant.com/flash-dc-new-fastest-hero-best-speedster-wally/
+
+The Flash officially loses a step.
+---------
+
+# 15 Best Far Side TV References
+
+Comics, The Far Side
+
+Fri, 04 Dec 2026 15:34:00 GMT
+
+https://screenrant.com/best-far-side-tv-jokes-gary-larson-humor/
+
+Gary Larson's best jokes about television.
+---------
+
+# Why Bones Really Killed Off Sweets In Season 10
+
+Classic TV, Bones
+
+Fri, 04 Dec 2026 15:30:21 GMT
+
+https://screenrant.com/bones-sweets-death-explained-john-francis-daley/
+
+In Bones' Season 10 premiere, Sweets (John Francis Daley) is shockingly murdered. Here's the real reason the character was written off the show.
+---------
+
+# Star Wars Episode X Is Bringing Han & Leia’s Legends Son Into Canon - Theory Explained
+
+Movies, Star Wars
+
+Fri, 04 Dec 2026 15:30:20 GMT
+
+https://screenrant.com/star-wars-episode-10-jace-jacen-solo-canon-theory/
+
+We finally have news of Star Wars: Episode X, and exciting clues hint Lucasfilm is adapting the story of Jacen Solo, Han and Leia's son in Legends!
+---------
+
+# CBS Confirms Salvation For Sheriff & Fire Country’s Frustrating Schedule Change
+
+Network TV, Fire Country, Sheriff Country
+
+Fri, 04 Dec 2026 15:23:59 GMT
+
+https://screenrant.com/fire-sheriff-country-2026-schedule-change-cbs-salvation/
+
+Fire Country season 5 and Sheriff Country season 2 may still be on hiatus now, but this schedule change has a silver lining in the future.
+---------
+
+# Eddie Redmayne’s Very R-Rated Mr. Robot Replacement Officially Unveiled In First Panic Carefully Look
+
+Horror, Panic Carefully
+
+Fri, 04 Dec 2026 15:22:04 GMT
+
+https://screenrant.com/panic-carefully-trailer-eddie-redmayne/
+
+Eddie Redmayne takes on a terrifying masked threat in Panic Carefully, as the R-rated Mr. Robot replacement is officially unveiled in a new trailer.
+---------
+
+# Greatest Action Anime of 2026, Ranked
+
+Anime, Bleach: Thousand Year Blood War, Black Clover, Innovation
+
+Fri, 04 Dec 2026 16:15:12 GMT
+
+https://www.cbr.com/best-action-anime-2026-ranked/
+
+These action anime have made 2026 an exciting year for fans of intense battles and incredible animation.
+---------
+
+# Rob Liefeld's Bold X-Men Prediction for 2027
+
+Comics, X-Men, jim lee, rob liefeld
+
+Fri, 04 Dec 2026 16:11:20 GMT
+
+https://www.cbr.com/rob-liefeld-jim-lee-x-men-2027-prediction/
+
+A glimpse into the future from a comic book icon?
+---------
+
+# 8 Essential Fantasy Movies To Watch If You're New To The Genre
+
+Movies, Fantasy
+
+Fri, 04 Dec 2026 16:00:12 GMT
+
+https://www.cbr.com/must-watch-fantasy-movies-for-people-new-to-genre-list/
+
+It's never too late to get into fantasy movies, and staples like The Princess Bride and The Wizard of Oz are the perfect place to start.
+---------
+
+# 7 My Hero Academia Scenes That Blurred the Line Between Violence and Heroism
+
+Anime, My Hero Academia, Innovation
+
+Fri, 04 Dec 2026 16:00:12 GMT
+
+https://www.cbr.com/my-hero-academia-fans-mistook-violence-for-heroism/
+
+My Hero Academia has a violence problem, and few fans should be surprised, given how many of the series' action scenes end in bloodshed.
+---------
+
+# Dawson's Creek Stars' Romantic Reunion Movie Sets Release 24 Years After Series Finale
+
+Movies, Dawson's Creek, joshua jackson
+
+Fri, 04 Dec 2026 15:58:59 GMT
+
+https://www.cbr.com/katie-holmes-joshua-jackson-happy-hours-release-date/
+
+Almost 24 years after the Dawson's Creek finale, Joshua Jackson and Katie Holmes' new movie will officially be coming to theaters in 2027.
+---------
+
+# Say Goodbye to 2 Classic Gibbs Traditions After Mark Harmon’s NCIS Return
+
+TV, NCIS: Origins, NCIS, CBS
+
+Fri, 04 Dec 2026 15:32:03 GMT
+
+https://www.cbr.com/ncis-origins-mark-harmon-return-abandons-gibbs-traditions/
+
+Gibbs' character evolves further in Mark Harmon's return to NCIS: Origins, which may have a lasting impact on the beloved character's legacy.
+---------
+
+# 7 Strongest Pokémon Owned by More Than One Trainer in the Anime, Ranked
+
+Anime, Pokemon, Pokémon, Innovation
+
+Fri, 04 Dec 2026 15:15:12 GMT
+
+https://www.cbr.com/strongest-pokemon-owned-by-more-than-one-trainer/
+
+Some Pokémon are so powerful that multiple top-tier trainers have made them their signature partners, producing some of the anime's fiercest battlers.
+---------
+
+# Paramount & Warner Bros. Face $30 Million Penalties For Missing Movies in the Next 5 Years
+
+Movies, Paramount, warner bros
+
+Fri, 04 Dec 2026 15:13:55 GMT
+
+https://www.cbr.com/paramount-warner-bros-penalties-missing-movies/
+
+The newly formed Skydance faces some harsh penalties if it doesn't release a certain number of movies.
+---------
+
+# 5 Most Embarrassing TV Reboots of All Time, Ranked
+
+TV, Knight Rider, And Just Like That..., Gossip Girl
+
+Fri, 04 Dec 2026 15:00:12 GMT
+
+https://www.cbr.com/most-embarrassing-tv-reboots-ever-ranked-list/
+
+TV reboots like Velma and Knight Rider disappointed fans and flopped hard, ultimately embarrassing the legacies of the originals.
+---------
+
+# Transformers' 40-Year-Old Decepticon Titan Returns With a Brand-New 2027 Release
+
+Anime, Transformers, merchandise
+
+Fri, 04 Dec 2026 15:00:12 GMT
+
+https://www.cbr.com/transformers-g1-trypticon-new-2027-release/
+
+The original Titan Class Decepticon giant is being reimagined as a much smaller toy, decades after he debuted in the Transformers franchise.
+---------
+
+# NCIS Is Officially No. 1 on Streaming
+
+TV News, NCIS, NCIS: Origins, NCIS: New York
+
+Fri, 04 Dec 2026 16:15:12 GMT
+
+https://collider.com/ncis-origins-new-york-fall-finale-streaming-success-paramount-plus-december-2026/
+
+Ahead of their fall finales, three NCIS shows, including the mothership series, are climbing streaming charts.
+---------
+
+# ‘Avengers: Doomsday’ Directors Reveal the Secret Behind Marvel’s Biggest Crossover
+
+Exclusives, Avengers: Doomsday, Collider Exclusive Preview, MCU, Russo Brothers
+
+Fri, 04 Dec 2026 16:00:12 GMT
+
+https://collider.com/avengers-doomsday-russo-brothers-cast-family-story/
+
+Avengers: Doomsday directors Anthony and Joe Russo exclusively reveal how family and trust bring Marvel's biggest superhero teams together.
+---------
+
+# Alan Ritchson Has a Brutal Warning for ‘Reacher’ Season 5 Fans
+
+TV News, Reacher, Alan Ritchson, Prime Video, Lee Child
+
+Fri, 04 Dec 2026 15:28:28 GMT
+
+https://collider.com/reacher-season-5-filming-status-alan-ritchson-update/
+
+Reacher star Alan Ritchson confirms Season 5 was nearing the end of filming and shares an exciting update on the Prime Video hit.
+---------
+
+# 'Abbott Elementary' Officially Recruits 2 TV Veterans for a Major Fall Finale Reveal
+
+TV News, Abbott Elementary, ABC, Kristin Davis, Dylan McDermott
+
+Fri, 04 Dec 2026 15:20:03 GMT
+
+https://collider.com/abbott-elementary-season-6-jacob-parents-kristin-davis-dylan-mcdermott/
+
+Sex and the City and FBI: Most Wanted stars will play Jacob's parents in the Abbott Elementary Season 6 fall finale on December 9.
+---------
+
+# Titus Welliver Says ‘Bosch’ Fans Were “Ripped Off” by ’Legacy’s Cancellation
+
+TV News, Bosch, Bosch: Legacy, Titus Welliver
+
+Fri, 04 Dec 2026 15:00:12 GMT
+
+https://collider.com/titus-welliver-bosch-legacy-cancellation-fans-ripped-off/
+
+Bosch star Titus Welliver says fans deserved a better ending to Bosch: Legacy and reveals his disappointment over the cancellation.
+---------
+
+# Jason Statham Officially Returns to the Hive in First Look at ‘The Beekeeper 2’
+
+Exclusives, The Beekeeper, The Beekeeper 2, Jason Statham, Collider Exclusive Preview
+
+Fri, 04 Dec 2026 15:00:12 GMT
+
+https://collider.com/the-beekeeper-2-jason-statham-image/
+
+Jason Statham returns as Adam Clay in Collider's exclusive new look at The Beekeeper 2, the sequel to his $162 million action hit.
+---------
+
+# ‘Tracker’ Officially Airs Final Episode of 2026 This Sunday, But There’s a Catch
+
+TV News, Tracker, Justin Hartley, Jensen Ackles, CBS
+
+Fri, 04 Dec 2026 14:55:56 GMT
+
+https://collider.com/tracker-season-4-fall-finale-december-6-2026-new-airtime-return-date/
+
+Tracker airs its 2026 fall finale this weekend. Find out when Justin Hartley’s CBS series returns with new episodes.
+---------
+
+# Tom Cruise’s Latest Movie Officially Becomes the Biggest Box Office Bomb in History
+
+Movie News, Digger, Tom Cruise, Box Office, Alejandro Gonzalez Inarritu
+
+Fri, 04 Dec 2026 14:00:12 GMT
+
+https://collider.com/digger-tom-cruise-biggest-box-office-bomb-250-million-loss/
+
+Tom Cruise’s Digger faces an estimated $245–250 million loss after grossing roughly $51 million worldwide, putting it near a box office record.
+---------
+
+# ‘Nocturne’ Stars Tease a “Big Reveal” in the Apple TV Thriller’s Final Episodes
+
+Interviews, Nocturne, Liev Schreiber, Zazie Beetz, Apple TV
+
+Fri, 04 Dec 2026 14:00:12 GMT
+
+https://collider.com/nocturne-apple-tv-finale-reveal-tease-liev-schreiber-zazie-beetz/
+
+Liev Schreiber and Zazie Beetz discuss Nocturne, Jonah and Saga's relationship, that Episode 7 twist, and the big reveal still to come in the finale.
+---------
+
+# 3 Elite Netflix Series to Binge This Weekend (Dec 5-6)
+
+TV, Percy Jackson & the Olympians, Pride and Prejudice, 2 Broke Girls, Netflix
+
+Fri, 04 Dec 2026 13:42:12 GMT
+
+https://collider.com/netflix-shows-binge-weekend-december-5-2026/
+
+Percy Jackson & the Olympians, Pride and Prejudice, and 2 Broke Girls make up our list of the best Netflix shows to binge this weekend.
+---------
+
+# 6 Ways Netflix’s 'Pride and Prejudice' Rewrites Jane Austen’s Novel
+
+TV Lists, Pride and Prejudice, Emma Corrin, Olivia Colman, Drama, Netflix
+
+Fri, 04 Dec 2026 16:00:17 GMT
+
+https://movieweb.com/pride-and-prejudice-netflix-book-changes/
+
+Netflix's new adaptation of Jane Austen's 'Pride and Prejudice' diverts from its source material only a little, but it's for the better.
+---------
+
+# Elizabeth Olsen & Julia Roberts Panic in First Trailer for New 'Silence of the Lambs'-Esque Thriller
+
+Movie News, Panic Carefully, Sam Esmail, Julia Roberts, Elizabeth Olsen, Brian Tyree Henry, Thriller
+
+Fri, 04 Dec 2026 15:54:37 GMT
+
+https://movieweb.com/panic-carefully-teaser-trailer/
+
+The new teaser trailer has just dropped online.
+---------
+
+# CBS' Perfect Drama Series Officially Renewed After Scoring Big With Audiences
+
+TV News, Cupertino, Drama, Thriller, Mike Colter
+
+Fri, 04 Dec 2026 15:45:57 GMT
+
+https://movieweb.com/cupertino-renewed-season-2/
+
+'Evil' star Mike Colter's new CBS legal drama is officially returning for another season.
+---------
+
+# J.K. Rowling’s Addictive HBO Thriller Series Officially Sets Return in Dark New Trailer
+
+TV News, C.B. Strike, thriller, Fantasy, HBO Max
+
+Fri, 04 Dec 2026 15:42:52 GMT
+
+https://movieweb.com/cb-strike-hbo-max-new-trailer/
+
+With a disturbing central mystery and the return of its long-running leads, the new season has plenty to hook longtime viewers.
+---------
+
+# Marvel Director Officially Removes 13 Titles From 'Avengers: Doomsday' Watch List
+
+Movie News, Avengers: Doomsday, Avengers: Endgame, Loki, Action, Adventure, Fantasy, Drama, Superhero, Joe Russo
+
+Fri, 04 Dec 2026 15:27:39 GMT
+
+https://movieweb.com/avengers-doomsday-joe-russo-watch-list/
+
+As it turns out, audiences may not need to dedicate nearly as much prep time for 'Avengers: Doomsday' as initially expected.
+---------
+
+# 'Avengers: Secret Wars' Officially Reaches Major Milestone Ahead of 'Doomsday'
+
+Movie News, Avengers: Doomsday, Avengers: Secret Wars, Action, Superhero
+
+Fri, 04 Dec 2026 15:21:06 GMT
+
+https://movieweb.com/avengers-secret-wars-begins-filming/
+
+The final chapter of the Multiverse Saga is officially coming to fruition.
+---------
+
+# It's Officially the End of an Era for 'The Diplomat' After 3 Years
+
+Features, The Diplomat, Netflix, Thriller
+
+Fri, 04 Dec 2026 15:00:17 GMT
+
+https://movieweb.com/the-diplomat-netflix-season-5-delay/
+
+Oh well, we had a good run. Still, the political thriller has a bright future.
+---------
+
+# Netflix’s 8-Part Revenge Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes
+
+Features, My Name, Netflix, Thriller
+
+Fri, 04 Dec 2026 14:31:18 GMT
+
+https://movieweb.com/my-name-netflix-recommendation/
+
+Netflix's eight-episode revenge TV thriller received 100% on Rotten Tomatoes, which few TV shows achieve, and it's worth watching.
+---------
+
+# 10 Years Later, Beloved Franchise's Long-Awaited Reboot Officially Sets Paramount+ Release Next Week
+
+TV News, Garfield, Comedy, Paramount Plus
+
+Fri, 04 Dec 2026 14:20:48 GMT
+
+https://movieweb.com/garfield-paramount-plus-release-date/
+
+Ten years after its last television series ended, a beloved franchise is returning with a new Paramount+ series and a holiday special.
+---------
+
+# Forget 'Lioness,' Taylor Sheridan's Action Thriller Spin-Off Is One of 2026's Biggest Streaming Hits
+
+TV News, Taylor Sheridan, Marshals, Action, Thriller, Hot on Streaming
+
+Fri, 04 Dec 2026 14:00:17 GMT
+
+https://movieweb.com/marshals-taylor-sheridan-streaming-paramount-plus-hit-2026/
+
+Taylor Sheridan is, without question, the king of streaming.
+---------
+
 # All 50 Episodes Of HBO Max's Sci-Fi Thriller Masterpiece Are Perfect From Start To Finish
 
 Streaming TV, Masked Recs
