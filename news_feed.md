@@ -1,3 +1,432 @@
+# Violent Night 2 Soundtrack Guide: Every Song & When It Plays
+
+Movies, Violent Night 2
+
+Fri, 04 Dec 2026 23:00:19 GMT
+
+https://screenrant.com/violent-night-2-movie-soundtrack-songs-guide/
+
+If three things are for certain, they are that Violent Night 2 is cheery, bloody, and musical. The new movie is filled with memorable songs.
+---------
+
+# 12 Most Rewatchable Sitcoms Of All Time, Ranked
+
+Classic TV
+
+Fri, 04 Dec 2026 23:00:19 GMT
+
+https://screenrant.com/most-rewatchable-sitcoms-of-all-time/
+
+These are the best sitcoms, groundbreaking classics to cult favorites, to rewatch, as they stay just as funny if not get funnier on multiple reruns.
+---------
+
+# Behemoth! Interview with Pedro Pascal, Eva Victor & Tony Gilroy
+
+Movies, Behemoth!, Pedro Pascal, Tony Gilroy
+
+Fri, 04 Dec 2026 22:56:37 GMT
+
+https://screenrant.com/video/behemoth-pedro-pascal-eva-victor-tony-gilroy-interview/
+
+Behemoth! stars Pedro Pascal and Eva Victor reveal the challenges that come with musical virtuosity, while director Tony Gilroy reveals how Andor influenced his approach to the film.
+---------
+
+# 3 Best Movies To Watch On Netflix This Weekend (December 5-6)
+
+Movies, Netflix, Recommendation
+
+Fri, 04 Dec 2026 22:45:31 GMT
+
+https://screenrant.com/best-netflix-movies-watch-weekend-december-5/
+
+The best movies to watch on Netflix this weekend are Benedict Cumberbatch's fantasy hit, Chris Pratt's video game adaptation, and an animated classic.
+---------
+
+# Titus Welliver’s R-Rated DC Return Debuts To Stellar Rotten Tomatoes Audience Score
+
+TV, Titus Welliver, DC Universe
+
+Fri, 04 Dec 2026 22:42:50 GMT
+
+https://screenrant.com/titus-welliver-dc-get-jiro-rotten-tomatoes-audience-score/
+
+Titus Welliver is back in the world of DC Comics, as the Bosch lead's R-rated crime show has officially landed its audience score on Rotten Tomatoes.
+---------
+
+# Move Over Ryan Gosling, Star Wars' 10/10 TV Series Returns In 2027
+
+Streaming TV, Star Wars: Maul - Shadow Lord, Star Wars, Star Wars: Starfighter
+
+Fri, 04 Dec 2026 22:31:19 GMT
+
+https://screenrant.com/star-wars-maul-shadow-lord-2027-return-beat-starfighter/
+
+Ryan Gosling's Star Wars: Starfighter is massively exciting, but there's another Star Wars TV show returning in 2027 that's even better.
+---------
+
+# The Gallerist's Ending Is More Than Just A Critique Of The Art World
+
+Movies, The Gallerist
+
+Fri, 04 Dec 2026 22:21:19 GMT
+
+https://screenrant.com/the-gallerists-ending-2026/
+
+Cathy Yan's The Gallerist gives Natalie Portman and Jenna Ortega's more to wrestle with than just criticism about the professional art scene.
+---------
+
+# Marshals Season 3 Chances Get New Update From Yellowstone Boss As New Episodes Wrap Filming
+
+TV, Marshals, Yellowstone
+
+Fri, 04 Dec 2026 22:06:18 GMT
+
+https://screenrant.com/yellowstone-marshals-season-3-chances-filming-update-spencer-hudnut/
+
+Exclusive: Showrunner Spencer Hudnut offers a new update on Marshals season 3's chances as production wraps up on the currently-airing season.
+---------
+
+# Marvel Unveils First Official Look At New Black Panther Replacement, And He’s Amazing
+
+Marvel Comics, Black Panther
+
+Fri, 04 Dec 2026 22:04:24 GMT
+
+https://screenrant.com/black-panther-replacement-first-look/
+
+T'Challa's Black Panther successor joins the Avengers to fight back against the incursions threatening their reality, clashing against other heroes.
+---------
+
+# 10 Classic PS1 Games Time Has Left Unplayable
+
+Games, PlayStation (Original), retro games
+
+Fri, 04 Dec 2026 23:15:12 GMT
+
+https://www.cbr.com/classic-ps1-games-unplayable-list/
+
+Not every game stands the test of time, and PS1 games like Gran Turismo are unplayable in the modern era.
+---------
+
+# Alyssa Milano's 178-Episode Fantasy Series Is a Global Streaming Hit 20 Years Later
+
+TV, Charmed, Disney+
+
+Fri, 04 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/alyssa-milano-charmed-disney-plus-success-december-2026/
+
+20 years after its end, Alyssa Milano's 178-episode fantasy series Charmed is an international streaming hit, topping the charts in several countries.
+---------
+
+# Dragon Ball Z characters Goku, Gohan, Piccolo, and more return in 2027 release
+
+Anime, Dragon Ball, Dragon Ball Z, Shonen Jump
+
+Fri, 04 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/dragon-ball-z-goku-gohan-2027-figure-release/
+
+New figurines of Goku, Gohan, Piccolo, Frieza, and Cell celebrate some of the biggest moments in Dragon Ball Z.
+---------
+
+# Charlie Brown's Life Philosophy is Still Genius, Over 70 Years Later
+
+Comics, Peanuts
+
+Fri, 04 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/charlie-browns-philosophy-genius-70-years-later/
+
+Many of Peanuts' greatest life lessons are absolutely timeless, and one of Charlie Brown's most profound still holds up today.
+---------
+
+# Netflix's New 8-Part Drama Following America's Most Iconic Dynasty Confirms Release Date
+
+TV, Netflix
+
+Fri, 04 Dec 2026 22:28:12 GMT
+
+https://www.cbr.com/netflix-kennedy-series-release-date/
+
+Netflix has revealed that its much-anticipated drama following the Kennedy family will premiere in March with all eight episodes.
+---------
+
+# No Man’s Sky Boss Says Light No Fire Is “The Most Ambitious Thing We’ve Ever Done”
+
+Games, No Man's Sky
+
+Fri, 04 Dec 2026 22:26:08 GMT
+
+https://www.cbr.com/light-no-fire-more-ambitious-no-mans-sky/
+
+No Man's Sky was infamous for being over-ambitious and unable to deliver, but Hello Games' Sean Murray says Light No Fire is even more impressive.
+---------
+
+# Zelda Brings Back 3 Classic Releases Starting Today
+
+Games, The Legend of Zelda, The Legend of Zelda: Tears of the Kingdom, Nintendo
+
+Fri, 04 Dec 2026 22:25:12 GMT
+
+https://www.cbr.com/zelda-brings-back-3-classic-releases-starting-today/
+
+Three discontinued pieces of The Legend of Zelda: Tears of the Kingdom merchandise are officially returning as new releases in December 2026.
+---------
+
+# 5 Anime With Worldbuilding Like Made in Abyss
+
+Anime, Made in Abyss, Land of the Lustrous, The Ancient Magus' Bride, From the New World, Heavenly Delusion, Magi: The Labyrinth of Magic, Innovation
+
+Fri, 04 Dec 2026 22:15:12 GMT
+
+https://www.cbr.com/anime-with-worldbuilding-like-made-in-abyss/
+
+Made in Abyss has one of anime's most fascinating worlds. These five series offer equally exciting settings filled with secrets and mysteries.
+---------
+
+# Julia Roberts & Elizabeth Olsen Unite in First Trailer for Mr. Robot Creator's New Thriller
+
+Movies, Panic Carefully, Mr. Robot
+
+Fri, 04 Dec 2026 22:13:02 GMT
+
+https://www.cbr.com/panic-carefully-teaser-trailer/
+
+Julia Roberts and Elizabeth Olsen are heading back to the silver screen for a whole new kind of cyber thriller in Panic Carefully.
+---------
+
+# 6 Perfect Fantasy Epics for Lord of the Rings Fans
+
+Movies, Fantasy, The Lord of the Rings
+
+Fri, 04 Dec 2026 22:00:12 GMT
+
+https://www.cbr.com/best-fantasy-epics-for-lord-of-the-rings-fans-list/
+
+Lord of the Rings is truly the best the fantasy genre can ever offer, but these 6 films can offer similar viewing experiences.
+---------
+
+# 6 Must-Read Books for Fans of Christopher Nolan
+
+Books and Comics, Christopher Nolan, Books, Philip K. Dick, Kurt Vonnegut
+
+Fri, 04 Dec 2026 23:21:12 GMT
+
+https://collider.com/books-for-christopher-nolan-fans/
+
+Nolan fans will enjoy these thought-provoking novels, including Recursion and Ubik, where reality is never straightforward.
+---------
+
+# Netflix’s ‘American Primeval’ Director Reveals How His Hit Western Led to a Massive New World War II Epic
+
+Exclusives, The Mosquito Bowl, Peter Berg, American Primeval, Call of Duty
+
+Fri, 04 Dec 2026 23:20:08 GMT
+
+https://collider.com/the-mosquito-bowl-peter-berg-interview/
+
+Peter Berg exclusively breaks down his new WWII thriller Mosquito Bowl and teases his process going into Taylor Sheridan's Call of Duty movie.
+---------
+
+# 'The X-Files' Forgotten Spin-Off Is Officially Getting a Revival
+
+TV News, The X-Files, Chris Carter, Sci-Fi, Lance Henriksen
+
+Fri, 04 Dec 2026 23:15:12 GMT
+
+https://collider.com/the-x-files-spin-off-millenium-reboot-chris-carter/
+
+The X-Files creator Chris Carter has revealed that his spin-off series, Millennium, is getting a revival.
+---------
+
+# Win Tickets to Our Early Screening of Robert Eggers' 'Werwulf' in NYC
+
+Exclusives, Screening, Werwulf, Robert Eggers, Aaron Taylor-Johnson
+
+Fri, 04 Dec 2026 23:00:55 GMT
+
+https://collider.com/werwulf-robert-eggers-screening/
+
+Details on how you can enter for your chance to win free tickets to this early screening of Robert Eggers' Werwulf in New York City.
+---------
+
+# Win Tickets to Our Early 'Pendulum' Screening With Cast and Director Q&A
+
+Exclusives, Screening, Pendulum, Jena Malone, Mark Heyman
+
+Fri, 04 Dec 2026 22:55:51 GMT
+
+https://collider.com/pendulum-screening-jena-malone-mark-heyman-q-and-a/
+
+Enter for your chance to win free tickets to our early screening of Pendulum and a Q&amp;A with star Jena Malone and writer-director Mark Heyman.
+---------
+
+# 3 Best Movies on Prime Video To Watch This Weekend (Dec 5-6)
+
+Movie, Bullet Train, Wonka, The Man with the Bag, Prime Video
+
+Fri, 04 Dec 2026 22:48:12 GMT
+
+https://collider.com/best-prime-video-movies-watch-weekend-december-5-2026/
+
+The Man with the Bag, Bullet Train, and Wonka make up our list of the best Prime Video movies to watch this weekend.
+---------
+
+# Tobey Maguire’s Spider-Man Officially Sets Return Ahead of ‘Avengers: Doomsday’
+
+Movie News, Spider-Man, Tobey Maguire, Lego, Avengers: Doomsday
+
+Fri, 04 Dec 2026 22:45:12 GMT
+
+https://collider.com/tobey-maguire-spider-man-sam-raimi-lego-2027-avengers-doomsday/
+
+Tobey Maguire's Spider-Man is officially returning in two new LEGO sets inspired by Sam Raimi's trilogy, including the long-awaited black suit.
+---------
+
+# ‘Rick and Morty’ Meets ‘Futurama’ in BritBox’s 12-Part Sci-Fi Cult Classic
+
+TV Features, Rick and Morty, Futurama, Sci-Fi, Red Dwarf
+
+Fri, 04 Dec 2026 22:41:12 GMT
+
+https://collider.com/red-dwarf-britbox-rick-and-morty-meets-futurama/
+
+Red Dwarf unexpectedly became a profound meditation on loneliness and human existence, influencing modern shows like Rick and Morty and Futurama.
+---------
+
+# Forget ‘The Odyssey,’ Spider-Verse Duo’s Sci-Fi Hit Is Officially the Best Movie of 2026
+
+Movie News, The Odyssey, Project Hail Mary, Christopher Nolan, Ryan Gosling
+
+Fri, 04 Dec 2026 22:15:12 GMT
+
+https://collider.com/project-hail-mary-best-film-of-2026-the-national-board-of-review/
+
+The National Board of Review has just announced the Best Film of 2026, and it's not The Odyssey. Find out more here.
+---------
+
+# 3 Best Fantasy-Adventure Movies To Watch on Netflix This Weekend (December 5-6)
+
+Movie, Netflix, Adventure, Fantasy, Nimona
+
+Fri, 04 Dec 2026 22:05:12 GMT
+
+https://collider.com/best-netflix-fantasy-adventure-movies-watch-weekend-december-5-2026/
+
+Oscar nominees like Nimona and international gems like Green Snake are among the best fantasy-adventure movies to watch on Netflix this weekend.
+---------
+
+# 6 ‘Lord of the Rings’ Weapons More Powerful Than the One Ring
+
+Features, The Lord of the Rings, Fantasy
+
+Fri, 04 Dec 2026 23:00:17 GMT
+
+https://movieweb.com/lotr-weapons-stronger-one-ring/
+
+Sauron's One Ring stands as one of the most potent weapons ever used in Arda, but several other divine items outmatch its sheer power.
+---------
+
+# Forget 'Endgame', This Is Now The Best Marvel Movie Since 'The Winter Soldier' | Review
+
+Movie Reviews, Spider-Man: Brand New Day, Superhero, Marvel Cinematic Universe, Tom Holland
+
+Fri, 04 Dec 2026 22:34:17 GMT
+
+https://movieweb.com/spider-man-brand-new-brand-new-day-review/
+
+There have been plenty of top-tier Marvel movies over the years, many existing within the MCU, but a new re-release makes a great film even better.
+---------
+
+# 'Spider-Man: Beyond the Spider-Verse' Teaser Trailer Officially Reveals Long-Awaited Superhero Conclusion
+
+Movie News, Spider-Man: Beyond the Spider-Verse, Animation, Action, Adventure, Superhero, Sci-Fi, Comedy
+
+Fri, 04 Dec 2026 22:29:42 GMT
+
+https://movieweb.com/spider-man-beyond-the-spider-verse-teaser-poster/
+
+The Spider-Verse is expanding its boundaries to new heights as 'Spider-Man: Beyond the Spider-Verse' gets ready for its first trailer.
+---------
+
+# 'Scream' Icon Breaks Bad as Notorious Serial Killer in New Netflix Thriller
+
+TV News, Courteney Cox, Netflix, Scream, Thriller
+
+Fri, 04 Dec 2026 22:18:51 GMT
+
+https://movieweb.com/dorothea-puente-courteney-cox-netflix/
+
+The upcoming series is set to take on the life story of an infamous criminal.
+---------
+
+# Christian Bale's Lowest-Rated Movie Ever Officially Dominates Streaming With 300M+ Views in 1 Week
+
+Movie News, Madden, Christian Bale, Nicolas Cage, Biography, Prime Video
+
+Fri, 04 Dec 2026 22:02:22 GMT
+
+https://movieweb.com/madden-nielsen-ratings-december-2026/
+
+The film clearly had enough draw to overcome its rough reception.
+---------
+
+# The "Best Movie Ever Made" Officially Locks Down New Free Release After 32 Years
+
+Movie News, The Shawshank Redemption, Tubi, Hot on Streaming
+
+Fri, 04 Dec 2026 22:01:17 GMT
+
+https://movieweb.com/the-shawshank-redemption-stream-free-tubi-december-2026/
+
+It's now easier than ever to watch the greatest movie ever made.
+---------
+
+# 10 Most Influential Martial Arts Movies of All Time
+
+Movie Lists, Martial Arts, Action
+
+Fri, 04 Dec 2026 22:01:17 GMT
+
+https://movieweb.com/influential-martial-arts-movies/
+
+From the genre's lost origins to the classics you know, these movies have drastically shaped the martial arts genre.
+---------
+
+# All 15 New 'Spider-Man: Brand New Day' Scenes In the Extended Cut
+
+Movie Lists, Spider-Man: Brand New Day, Marvel Cinematic Universe, Superhero
+
+Fri, 04 Dec 2026 21:53:55 GMT
+
+https://movieweb.com/spider-man-brand-new-day-extended-new-scenes/
+
+'Spider-Man: Brand New Day's new cut includes three returning MCU characters and some teases for the franchise's future.
+---------
+
+# 'Ahsoka' Season 2 Villain Theory Debunked Ahead of January 20 Premiere
+
+TV News, Ahsoka, Sci-Fi, Disney+
+
+Fri, 04 Dec 2026 21:41:30 GMT
+
+https://movieweb.com/ahsoka-season-2-marrok-lokan/
+
+It now appears unlikely that a certain second-season 'Ahsoka' character is a familiar face to fandom.
+---------
+
+# Author Behind Paramount's New Fantasy Epic Apologizes Over Boycott in "Grateful" New Statement
+
+Movie News, Children of Blood and Bone, Fantasy
+
+Fri, 04 Dec 2026 21:11:12 GMT
+
+https://movieweb.com/children-of-blood-and-bone-author-apology/
+
+The creator of the source material has decided to patch things up with the creative team behind the film.
+---------
+
 # Sherlock Has Nothing On This 154-Episode Arthur Conan Doyle Show
 
 Classic TV, Masked Recs
