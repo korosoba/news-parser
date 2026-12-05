@@ -1,3 +1,443 @@
+# 10 Vampires Who Could Easily Take Edward Cullen In a Fight
+
+Books, Twilight, Fantasy
+
+Sat, 05 Dec 2026 21:32:18 GMT
+
+https://screenrant.com/book-vampires-could-beat-twilight-edward-cullen/
+
+Edward may be impossibly fast and strong, but let's face it, these vampires easily have him beat.
+---------
+
+# Shogun Season 1 Ending Explained: What's Next For Toranaga
+
+Streaming TV, Shogun
+
+Sat, 05 Dec 2026 21:30:19 GMT
+
+https://screenrant.com/shogun-episode-10-ending-explained/
+
+Shōgun season 1's finale subverted expectations in the best way, revealing Lord Toranaga’s true goal and setting up a continuation of his story.
+---------
+
+# Solo Leveling Has Officially Crowned Its Biggest Rival With One Clever Reference
+
+Anime, Solo Leveling
+
+Sat, 05 Dec 2026 21:30:18 GMT
+
+https://screenrant.com/solo-leveling-crowns-omniscient-readers-viewpoint-biggest-rival/
+
+After years of endless debates on which series is truly its biggest rival, Solo Leveling has crowned its one true rival itself.
+---------
+
+# Why NYPD Blue’s Reboot Was Canceled By ABC
+
+Classic TV, NYPD Blue
+
+Sat, 05 Dec 2026 21:15:18 GMT
+
+https://screenrant.com/nypd-blue-reboot-canceled-abc-reason/
+
+ABC's NYPD Blue revival fell short and was canceled after just an episode in production, leaving many confused on what happened.
+---------
+
+# All 8 Episodes Of Prime Video's Dungeons & Dragons Masterpiece Have Flawless Character Creation
+
+Streaming TV, Dungeons & Dragons
+
+Sat, 05 Dec 2026 21:15:18 GMT
+
+https://screenrant.com/the-mighty-nein-perfect-character-creation/
+
+The fantasy genre allows for all kinds of weird and wonderful characters, but no series utilizes this better than Prime Video's flawless D&amp;D show.
+---------
+
+# 29 Years Later, Iron Man’s Epic Black And Gold Armor Officially Returns
+
+Marvel Comics, Iron Man, Marvel
+
+Sat, 05 Dec 2026 21:00:19 GMT
+
+https://screenrant.com/iron-man-yellow-black-armor-returns/
+
+Iron Man's black armor returns to help Tony Stark and the Avengers survive the collapse of the multiverse in Marvel's upcoming crossover.
+---------
+
+# 5 Best Co-Op Games To Play Over The Holiday Season
+
+Gaming, It Takes Two, PC
+
+Sat, 05 Dec 2026 21:00:19 GMT
+
+https://screenrant.com/best-co-op-games-holiday-season-2026/
+
+The holiday season is often a period that brings people together, and during that time, it’s usually a great idea to play co-op games together.
+---------
+
+# Jensen Ackles Will Officially Replace Dean Winchester In 2027
+
+Streaming TV, Jensen Ackles
+
+Sat, 05 Dec 2026 20:45:18 GMT
+
+https://screenrant.com/jensen-ackles-replace-dean-winchester-soldier-boy-vought-rising/
+
+Jensen Ackles will always be associated with Supernatural's iconic Dean Winchester, but another role is about to become his defining character.
+---------
+
+# Alan Ritchson’s New Fantasy Crime Hit Debuts To Disappointing Rotten Tomatoes Audience Score
+
+Movies, The Man with the Bag
+
+Sat, 05 Dec 2026 20:33:25 GMT
+
+https://screenrant.com/alan-ritchson-the-man-with-the-bag-rotten-tomatoes-audience-score/
+
+Alan Ritchson's new fantasy crime movie on Prime Video has just received its audience verdict on Rotten Tomatoes as the action film tops charts.
+---------
+
+# Original Chicago Med Star Marlyne Barrett Dies At 48
+
+TV, Marlyne Barrett
+
+Sat, 05 Dec 2026 20:32:34 GMT
+
+https://screenrant.com/marlyne-barrett-death-obituary/
+
+Marlyne Barrett, best known for her longtime role as Maggie Lockwood in NBC's hit series Chicago Med, has died at the age of 48 years old.
+---------
+
+# The Rings of Power Broke Tolkien’s Rules to Make Sauron & Galadriel Better Than the Movies
+
+TV, The Lord of the Rings: The Rings of Power, The Lord of the Rings, Prime Video
+
+Sat, 05 Dec 2026 21:30:11 GMT
+
+https://www.cbr.com/lotr-the-rings-of-power-sauron-galadriel-celeborn-love-triangle/
+
+It might not technically be a love triangle, but Sauron, Galadriel and Celeborn have the ferocity of one.
+---------
+
+# One Chicago Star Marlyne Barrett Dies at 48
+
+TV, obituary, Chicago Med
+
+Sat, 05 Dec 2026 21:17:34 GMT
+
+https://www.cbr.com/marlyne-barrett-dead/
+
+The actress was part of the Chicago Med cast, with crossovers in other One Chicago shows.
+---------
+
+# 7 Masterpiece Anime Like Fullmetal Alchemist With Better Magic Systems
+
+Anime, Fullmetal Alchemist, Innovation
+
+Sat, 05 Dec 2026 21:15:11 GMT
+
+https://www.cbr.com/anime-like-fullmetal-alchemist-with-better-magic-systems/
+
+Fullmetal Alchemist makes magic interesting by giving it rules nobody can escape, but some fantasy worlds take the idea even further.
+---------
+
+# WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown
+
+Anime, webtoon
+
+Sat, 05 Dec 2026 21:00:12 GMT
+
+https://www.cbr.com/webtoon-manga-piracy-138-sites-crackdown/
+
+Fan-favorite vertical-scrolling comics platform WEBTOON takes aim at more than 100 Cloudflare sites in a new anti-piracy effort.
+---------
+
+# Power Rangers Is Officially Bringing Back Every Ranger Ever For Ambitious New Story
+
+Comics, Power Rangers, boom! studios
+
+Sat, 05 Dec 2026 21:00:12 GMT
+
+https://www.cbr.com/power-rangers-unlimited-always-a-ranger-release-date-confirmed/
+
+The impossibly expansive team of Power Rangers Unlimited are finally getting their very first collection, and it's coming sooner than fans expected.
+---------
+
+# 5 2026 Movies That Are Already 10/10 Masterpieces
+
+Movies, The Odyssey, Spider-Man: Brand New Day, Project Hail Mary
+
+Sat, 05 Dec 2026 21:00:12 GMT
+
+https://www.cbr.com/2026-movies-already-masterpiece-list/
+
+2026 has been one of the best years for movies in recent memory, but there are only a handful that are truly deserving to be called masterpieces.
+---------
+
+# 7 Dragon Ball Characters Akira Toriyama Gradually Phased Out of the Manga
+
+Anime, Dragon Ball, Akira Toriyama, Innovation, Manga
+
+Sat, 05 Dec 2026 20:15:11 GMT
+
+https://www.cbr.com/dragon-ball-characters-akira-toriyama-phased-out/
+
+Dragon Ball is filled with unforgettable characters, but some of Toriyama's most interesting individuals have slowly been pushed to the sidelines.
+---------
+
+# PlayStation & Xbox Game Begins Official Shutdown December 18
+
+Games, PlayStation 5, Xbox Series X (1), PlayStation (Original)
+
+Sat, 05 Dec 2026 20:10:11 GMT
+
+https://www.cbr.com/playstation-xbox-game-official-shutdown-december-18/
+
+PlayStation 5 and Xbox Series X/S fans need to say goodbye before a shared title shuts down forever.
+---------
+
+# Stephen Amell's 8-Season Superhero Series Surges on Streaming Ahead of Baywatch Reboot
+
+TV, Arrow, The CW, Apple TV
+
+Sat, 05 Dec 2026 20:00:11 GMT
+
+https://www.cbr.com/stephen-amell-arrow-apple-tv-success-december-2026/
+
+Ahead of Stephen Amell's return to television with the new Baywatch reboot, the actor's superhero drama Arrow is dominating streaming.
+---------
+
+# 6 Best British Detective Shows of All Time
+
+TV, Mystery, bbc, Sherlock
+
+Sat, 05 Dec 2026 20:00:11 GMT
+
+https://www.cbr.com/best-british-detective-shows-of-all-time/
+
+When it comes to settling in for a good old-fashioned murder mystery, it's pretty hard to beat the best detective shows British TV has to offer.
+---------
+
+# It’s Officially the End of an Era for HBO’s 10/10 Historical Series
+
+TV News, The Gilded Age, HBO, Drama, Julian Fellowes
+
+Sat, 05 Dec 2026 21:30:12 GMT
+
+https://collider.com/hbo-the-gilded-age-season-5-davita-scarlett-showrunner/
+
+The Gilded Age Season 5 is officially making a major change to the hit HBO show's winning formula. Read on for more.
+---------
+
+# Apple TV’s 5-Episode Spielberg Reboot Is a Masterclass in Wasting a Great Premise
+
+TV Features, Apple TV, Steven Spielberg, Disclosure Day, Amazing Stories (1985)
+
+Sat, 05 Dec 2026 21:24:12 GMT
+
+https://collider.com/apple-tv-amazing-stories-steven-spielberg-reboot-failure/
+
+Apple TV attempted to revive Steven Spielberg’s Amazing Stories, but the result is the very definition of hit-or-miss.
+---------
+
+# ‘Chicago Med’ Star Marlyne Barrett Dead at 48
+
+TV News, Chicago Med, NBC, Chicago Fire, Chicago P.D.
+
+Sat, 05 Dec 2026 21:14:43 GMT
+
+https://collider.com/chicago-med-marlyne-barrett-dead-at-48/
+
+Chicago Med star Marlyne Barrett has sadly passed away at the age of 48. Read on for more details.
+---------
+
+# 8 Thriller Books That Are Perfect From Cover to Cover
+
+Books and Comics, Thriller, Books, Gillian Flynn, John Le Carre
+
+Sat, 05 Dec 2026 21:04:12 GMT
+
+https://collider.com/thriller-books-perfect-cover-to-cover/
+
+These thrillers explore human nature's darkest corners, with Gone Girl and The Day of the Jackal making every tense page count.
+---------
+
+# Prime Video’s Official ‘Reacher’ Rival Won’t Return in 2026
+
+TV News, Cross, Reacher, Prime Video, Aldis Hodge
+
+Sat, 05 Dec 2026 21:00:12 GMT
+
+https://collider.com/prime-video-cross-season-3-release-window-2027/
+
+Prime Video's official replacement for Reacher has been renewed for another season, but it won't make it back to streaming before the end of 2026.
+---------
+
+# Netflix’s ‘Yellowstone’ Replacement Officially Plummets After Clocking 25 Million Views
+
+Movie News, Heartland, Jessica Chastain, Netflix, Yellowstone
+
+Sat, 05 Dec 2026 20:30:12 GMT
+
+https://collider.com/heartland-yellowstone-replacement-streaming-drop-netflix-december-2026/
+
+The neo-Western mystery movie Heartland, starring Jessica Chastain in the lead role, seems to be running out of steam on Netflix's viewership charts.
+---------
+
+# The 8 Most Epic Movies Since ‘Gladiator’
+
+Movie, The Lord of the Rings: The Fellowship of the Ring, Interstellar, There Will Be Blood, Gladiator
+
+Sat, 05 Dec 2026 20:17:12 GMT
+
+https://collider.com/most-epic-movies-since-gladiator/
+
+Interstellar and There Will Be Blood are among the best, grandest epic movies released since Ridley Scott's Gladiator reinvigorated the genre in 2000.
+---------
+
+# Every First-Age Tale of Middle-earth, Ranked
+
+Books and Comics, Books, Fantasy, The Lord of the Rings, J.R.R. Tolkien
+
+Sat, 05 Dec 2026 20:09:12 GMT
+
+https://collider.com/tolkien-first-age-middle-earth-tales-ranked/
+
+Each of Tolkien's great tales set during Middle-earth's First Age is an epic saga against the forces of evil, but only one can be declared the best.
+---------
+
+# The Chilling Classic Quentin Tarantino Compared to ‘The Passion of the Christ’ Officially Hits Prime Video
+
+Movie News, The Passion of the Christ, The Night of the Hunter, Quentin Tarantino, Robert Mitchum
+
+Sat, 05 Dec 2026 20:00:12 GMT
+
+https://collider.com/night-of-the-hunter-streaming-prime-video-december-2026/
+
+One of the most influential thrillers of all time, a movie that Quentin Tarantino compared to The Passion of the Christ, is streaming on Prime Video.
+---------
+
+# Forget ‘Silo,’ This 7-Part Sci-Fi Series Is Now Surging on Streaming
+
+TV, The 100, Science Fiction
+
+Sat, 05 Dec 2026 19:38:12 GMT
+
+https://collider.com/the-100-post-apocalyptic-sci-fi-streaming-charts/
+
+The 100 is a must-watch dystopian sci-fi series, especially for fans of post-apocalyptic shows like Silo.
+---------
+
+# One of the Greatest Sci-Fi Shows of All Time Officially Returns to TV With Star Wars Lead
+
+Features, Daisy Ridley, Voyage to the Bottom of the Sea, Sci-Fi, Action, Adventure, Thriller, Star Wars
+
+Sat, 05 Dec 2026 21:30:16 GMT
+
+https://movieweb.com/voyage-to-the-bottom-of-the-sea-daisy-ridley-reboot/
+
+The beloved TV series that ran for four seasons is getting a star-studded reboot.
+---------
+
+# Tom Cruise's 116-Minute Remake of 128-Year-Old Sci-Fi Thriller Classic Becomes Global Streaming Hit
+
+Movie News, Tom Cruise, War of The Worlds, Sci-Fi, Thriller, HBO Max, Hot on Streaming
+
+Sat, 05 Dec 2026 21:30:16 GMT
+
+https://movieweb.com/war-of-the-worlds-tom-cruise-stream-hbo-max-december-2026/
+
+The film features some of the most mind-blogging visual effects in modern science fiction.
+---------
+
+# Netflix’s 7-Part Sci-Fi Thriller Is So Good, Even Its Weakest Episodes Beat Every Show in the Genre
+
+Features, Black Mirror, Netflix, Sci-Fi, Thriller
+
+Sat, 05 Dec 2026 21:00:17 GMT
+
+https://movieweb.com/black-mirror-better-sci-fi-thrillers/
+
+One Netflix sci-fi TV thriller has seven compelling seasons with thought-provoking storylines, and it maintains its high quality throughout.
+---------
+
+# Jason Momoa Is Officially Ready to Face Robert Pattinson's James Bond in Amazon's 007 Reboot
+
+Movie News, James Bond, James Bond 26, Jason Momoa, Action, Thriller
+
+Sat, 05 Dec 2026 20:20:13 GMT
+
+https://movieweb.com/james-bond-jason-momoa-007-villain/
+
+Fresh off 'Dune: Part Three,' Jason Momoa weighs in on squaring off with Robert Pattinson’s 007 in Denis Villeneuve’s 'Bond' reboot.
+---------
+
+# 20 Years in the Making, Audiences Officially Hail New Near-Perfect R-Rated Movie as a "Masterpiece"
+
+Movie News, Andrew Scott, Drama, Elsinore
+
+Sat, 05 Dec 2026 20:06:04 GMT
+
+https://movieweb.com/elsinore-audience-hit/
+
+The biopic boasts a 96% audience score on Rotten Tomatoes.
+---------
+
+# Alan Ritchson Vows to Adapt Fan-Favorite 'Reacher' Book "Before I Die"
+
+Exclusives, Alan Ritchson, Reacher, Prime Video, Action
+
+Sat, 05 Dec 2026 20:00:51 GMT
+
+https://movieweb.com/reacher-die-trying-book/
+
+The actor has a very specific story in mind that he wants to bring to life.
+---------
+
+# Netflix Scores Big With New $790 Million Fantasy Action Epic That's Taking Over on Streaming
+
+Movie News, Demon Slayer: Kimetsu no Yaiba Infinity Castle, Netflix, Hot on Streaming, Demon Slayer: Kimetsu no Yaiba, Action, Fantasy, Anime
+
+Sat, 05 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/demon-slayer-infinity-castle-stream-netflix-december-2026/
+
+One of the biggest action movies of the decade is even bigger on Netflix.
+---------
+
+# Patrick Stewart's 10 Greatest Star Trek Episodes, Officially Ranked
+
+TV Lists, Star Trek, Star Trek: The Next Generation, Patrick Stewart, Sci-Fi
+
+Sat, 05 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/star-trek-best-patrick-stewart-episodes/
+
+From 'The Next Generation' and beyond, the beloved Star Trek icon has some essential outings.
+---------
+
+# Netflix's (Very) R-Rated Thriller Officially Sets Streaming on Fire With Nearly 1 Billion Views in a Week
+
+TV News, The Body, Netflix, Thriller
+
+Sat, 05 Dec 2026 19:50:51 GMT
+
+https://movieweb.com/the-body-nielsen-ratings-december-2026/
+
+The thriller is rapidly climbing past some of the platform's biggest competition.
+---------
+
+# HBO's Greatest Crime Thriller Has Only 7 Episodes and Is Already Aging Like Fine Wine
+
+Features, Crime, Thriller, HBO Max, Task
+
+Sat, 05 Dec 2026 19:00:17 GMT
+
+https://movieweb.com/task-streaming-recommendation/
+
+From its brilliant ensemble to a finale that stays with you, this HBO drama gets everything right. Season 2 should be even more interesting.
+---------
+
 # How The Cornetto Trilogy Masterfully Switches Genres With Every Movie
 
 Movies, Shaun of the Dead, Hot Fuzz, Simon Pegg, Edgar Wright, The World's End
