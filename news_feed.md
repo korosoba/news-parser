@@ -1,3 +1,399 @@
+# 3 Best New Prime Video Series To Binge-Watch This Weekend (December 4–6, 2026)
+
+Streaming TV, Prime Video, What to Watch on Prime Video
+
+Sat, 05 Dec 2026 03:30:18 GMT
+
+https://screenrant.com/best-new-prime-video-shows-to-binge-weekend-december-4-2026/
+
+What new shows to watch on Prime Video this weekend, December 4–6, 2026: The Devil's Hour season 3, Blade Runner 2099, and The Chosen season 6 finale.
+---------
+
+# The Big Reveal In Pedro Pascal And Tony Gilroy’s Behemoth!, Explained
+
+Movies, Behemoth!
+
+Sat, 05 Dec 2026 03:30:18 GMT
+
+https://screenrant.com/behemoth-movie-ending-alex-viviana-reveal-explained/
+
+Tony Gilroy's Behemoth! finds Pedro Pascal play an accomplished cellist confronting a complicated past and breaking his father's damaging legacy.
+---------
+
+# Disney+’s Percy Jackson Officially Embraces Rick Riordan’s Most Overlooked Book Formula
+
+Streaming TV, Percy Jackson & the Olympians, Percy Jackson & The Olympians
+
+Sat, 05 Dec 2026 03:00:28 GMT
+
+https://screenrant.com/disney-percy-jackson-comedy-rick-riordan-books/
+
+Percy Jackson & the Olympians season 3 has fully embraced one of the critical elements of Rick Riordan's books that past adaptations have overlooked.
+---------
+
+# Hannah Montana Could Make A Comeback After Original Star's Cryptic Post
+
+TV, Hannah Montana
+
+Sat, 05 Dec 2026 02:56:09 GMT
+
+https://screenrant.com/hannah-montana-revival-billy-ray-cyrus-tease/
+
+One of the original stars of the iconic Disney Channel series, Hannah Montana, sparks hopes for a reboot after a cryptic social media post.
+---------
+
+# The Witcher Successfully Recast Geralt Twice Before The Final Season
+
+Streaming TV, The Witcher
+
+Sat, 05 Dec 2026 02:30:18 GMT
+
+https://screenrant.com/the-witcher-geralt-recast-successful/
+
+Recasting a major role can easily kill a franchise, but The Witcher has officially gotten away with it twice ahead of its ending on Netflix.
+---------
+
+# 3 Best New Netflix Series To Binge-Watch This Weekend (December 4–6, 2026)
+
+Streaming TV, Netflix, What to Watch on Netflix
+
+Sat, 05 Dec 2026 02:15:18 GMT
+
+https://screenrant.com/best-new-netflix-shows-to-binge-weekend-december-4-2026/
+
+Looking for what to watch on Netflix this weekend, December 4–6, 2026? Pride and Prejudice, The Hunting Wives, and Trinity are the best new shows.
+---------
+
+# 10-Part Ambitious Sci-Fi Series On HBO Max Only Takes A Weekend To Binge
+
+Classic TV, Masked Recs
+
+Sat, 05 Dec 2026 02:00:18 GMT
+
+https://screenrant.com/station-eleven-short-watch-hbo-max-sci-fi-series/
+
+HBO Max's dystopian sci-fi series might be tough to watch at times, but with ten episodes and perfect worldbuilding, it is a perfect weekend binge
+---------
+
+# GTA 6: How To Open The Portal To 2002 Vice City
+
+Gaming, Grand Theft Auto 6, PC
+
+Sat, 05 Dec 2026 02:00:18 GMT
+
+https://screenrant.com/gta-6-portal-to-2002-vice-city-guide/
+
+There's a secret portal to the retro version of 2002 Vice City hidden in GTA 6, but unlocking it is anything but straightforward.
+---------
+
+# Elijah Wood Teases Lord Of The Rings: The Hunt For Gollum Plot Details
+
+Movies, The Lord of the Rings: The Hunt for Gollum
+
+Sat, 05 Dec 2026 01:56:31 GMT
+
+https://screenrant.com/elijah-wood-lord-of-the-rings-the-hunt-for-gollum-plot/
+
+Elijah Wood dropped a few details about the highly anticipated film, Lord of the RIngs: The Hunt for Gollum after reprising his role as Frodo.
+---------
+
+# Prime Video's 8-Part Sci-Fi Noir Is The Star Wars Series George Lucas Wanted To Make
+
+Streaming TV, Star Wars: Underworld, George Lucas, Star Wars
+
+Sat, 05 Dec 2026 01:46:18 GMT
+
+https://screenrant.com/blade-runner-2099-star-wars-underworld-series-george-lucas/
+
+George Lucas had some big plans for Star Wars before Disney took the reins, but thankfully, Prime Video has put out a similar new sci-fi noir story.
+---------
+
+# 10 Best Calvin and Hobbes Comics Featuring Moe, Ranked
+
+Comics, Calvin and Hobbes
+
+Sat, 05 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/best-calvin-and-hobbes-comics-featuring-moe-ranked/
+
+Physical comedy is a prime source of humor in Bill Watterson's Calvin and Hobbes, and Calvin's bully, Moe, is an excellent outlet for that device.
+---------
+
+# 6 Near-Perfect Hard Fantasy Shows Nobody Remembers
+
+TV, Fantasy, Warrior Nun, Merlin
+
+Sat, 05 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/best-forgotten-hard-fantasy-shows-list/
+
+Hard fantasy shows like Warrior Nun and Atlantis might be near-perfect for fans, but they fell through the cracks and were forgotten.
+---------
+
+# Starfighter Ends a Problematic Star Wars Design Trend
+
+Movies, Star Wars, Star Wars: Starfighter, Sci-Fi
+
+Sat, 05 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/star-wars-starfighter-new-ship-design-fix-problem/
+
+The upcoming Star Wars: Starfighter has already fixed a major problem from the Star Wars sequel trilogy.
+---------
+
+# 10 Best Solo TTRPGs for When You Want to Play Alone
+
+Games, Tabletop, RPG, Fallout, Call of Cthulu
+
+Sat, 05 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/best-solo-ttrpgs-to-play-alone/
+
+Not every quest needs a full party of adventurers to get the job done, and these TTRPGs have the best mechanics for solo adventuring.
+---------
+
+# Zelda Movie Confirms Book Adaptation Ahead of First Trailer Reveal
+
+Games, The Legend of Zelda, Nintendo
+
+Sat, 05 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/zelda-movie-book-releases-trailer-december/
+
+Amid rumors of the Zelda movie's first trailer coming later this month, book-sellers have confirmed a series of releases for the movie dropping 2027.
+---------
+
+# 5 Times Jinwoo Almost Died In Solo Leveling, Ranked
+
+Anime, Solo Leveling
+
+Sat, 05 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/solo-leveling-times-jinwoo-almost-died/
+
+Do-or-die situations are routine for Solo Leveling's Sung Jinwoo, but there were some rare times that the unstoppable hero nearly died.
+---------
+
+# 5 Weakest Konoha 11 Members in Naruto, Ranked
+
+Anime, Naruto
+
+Sat, 05 Dec 2026 03:30:11 GMT
+
+https://www.cbr.com/weakest-konoha-11-members-naruto-ranked-list/
+
+Some of Naruto's Konoha 11 members, like Shikamaru, are weaker than their counterparts.
+---------
+
+# 5 Allomancers More Powerful Than Kelsier in the Mistborn Franchise
+
+Books, Mistborn
+
+Sat, 05 Dec 2026 03:30:11 GMT
+
+https://www.cbr.com/mistborn-allomancer-more-powerful-than-kelsier-fantasy-book-list/
+
+Although Kelsier shows the audience how powerful Allomancy can be in the Mistborn series, there are others even more powerful than him.
+---------
+
+# Ridley Scott's 118-Minute Sci-Fi Thriller Is a  Streaming 3 Months After Flopping in Theaters
+
+Movies, The Dog Stars, Sci-Fi, Disney+
+
+Sat, 05 Dec 2026 03:00:22 GMT
+
+https://www.cbr.com/the-dogs-stars-sci-fi-disney-plus-success-december-2026/
+
+Ridley Scott's sci-fi flop has found redemption on streaming.
+---------
+
+# 25 Years Later, One of Japan's Most Notorious Cult Classics Is Getting a New AI-Powered Anime
+
+Anime, Ichi the Killer
+
+Sat, 05 Dec 2026 03:00:22 GMT
+
+https://www.cbr.com/ichi-the-killer-new-ai-anime-adaptation/
+
+One of Japan's most controversial yakuza thrillers is returning to the world of animation with the help of generative AI technology.
+---------
+
+# Brendan Fraser’s 112-Minute Cult Classic Sci-Fi Mashup Is Perfect From Start to Finish
+
+Movie Features, Blast from the Past, Brendan Fraser, Alicia Silverstone, Christopher Walken
+
+Sat, 05 Dec 2026 04:29:12 GMT
+
+https://collider.com/brendan-fraser-blast-from-the-past/
+
+1999's Blast From the Past brought together Brendan Fraser, Alicia Silverstone and Christopher Walken for a sci-fi mashup that still holds up.
+---------
+
+# Stephen King Calls This Short-Lived Crime Thriller Series “Atrocious”
+
+TV Features, Stephen King, Kolchak: The Night Stalker, Horror, Thriller
+
+Sat, 05 Dec 2026 04:18:12 GMT
+
+https://collider.com/kolchak-the-night-stalker-stephen-king-comments-atrocious/
+
+Stephen King loved The Night Stalker TV movie but called the Kolchak series “atrocious.” Here’s what he saw in the movie and why the show endured.
+---------
+
+# 8 Years Later, This is Still Henry Cavill’s Greatest Movie
+
+Movie Features, Henry Cavill, Action, Tom Cruise, Mission: Impossible - Fallout
+
+Sat, 05 Dec 2026 04:09:12 GMT
+
+https://collider.com/henry-cavill-mission-impossible-fallout-streaming-paramount-plus-december-2026/
+
+Ex-Superman Henry Cavill made the perfect foil for Tom Cruise in 2018's spy thriller Mission Impossible — Fallout, now on Paramount+.
+---------
+
+# We Officially Ranked Every James Bond Movie
+
+Movie, James Bond, Casino Royale, GoldenEye, Goldfinger
+
+Sat, 05 Dec 2026 03:44:12 GMT
+
+https://collider.com/every-james-bond-movie-ranked/
+
+From Goldfinger, to Casino Royale, to Skyfall, we officially ranked every James Bond movie from worst to best.
+---------
+
+# Netflix's Best Fantasy Adaptation Team Is Officially Taking On Brandon Sanderson's Sci-Fi Saga
+
+TV Features, Brandon Sanderson, Skyward, Sci-Fi, One Piece
+
+Sat, 05 Dec 2026 03:24:12 GMT
+
+https://collider.com/brandon-sanderson-skyward-sci-fi-adaptation-one-piece-tomorrow-studios/
+
+Brandon Sanderson's Skyward is getting the TV adaptation treatment from Tomorrow Studios, best known for their work on Netflix's One Piece.
+---------
+
+# J.K. Rowling Officially Returns to HBO Max Nearly 3 Weeks Early
+
+TV News, J.K. Rowling, C.B. Strike, Drama, Thriller
+
+Sat, 05 Dec 2026 03:00:22 GMT
+
+https://collider.com/jk-rowling-cb-strike-running-grave-hbo-max-december-2026/
+
+J.K. Rowling's C.B. Strike: The Running Grave premieres on HBO Max on December 7, nearly three weeks before the arrival of the new Harry Potter series
+---------
+
+# Netflix’s 8-Episode Sci-Fi Masterpiece Is Taking a Big Risk With Its Winning Formula
+
+TV Features, 3 Body Problem, Netflix, David Benioff, D.B. Weiss
+
+Sat, 05 Dec 2026 02:55:12 GMT
+
+https://collider.com/netflix-3-body-problem-season-2-episode-count-formula/
+
+With a shorter Season 2, will there be enough time for Netflix's 3 Body Problem to really capture the complexities of the story?
+---------
+
+# 6 Years Later, Robert Pattinson's Mindbending Thriller Is Still His Best Bond Audition
+
+Movie Features, Tenet, James Bond, Robert Pattinson, Christopher Nolan
+
+Sat, 05 Dec 2026 02:41:12 GMT
+
+https://collider.com/robert-pattinson-tenet-christopher-nolan-james-bond-streaming-december-2026/
+
+Those wonderinf what kind of 007 Robert Pattinson would be need only look to this 2020 thriller Tenet.
+---------
+
+# Taylor Sheridan’s First Movie in 6 Years Officially Sets 2027 Release Date
+
+Movie News, F.A.S.T., Taylor Sheridan, Sicario, Jason Clarke
+
+Sat, 05 Dec 2026 02:30:12 GMT
+
+https://collider.com/taylor-sheridan-sicario-replacement-fast-release-date-may-2027/
+
+Taylor Sheridan's official replacement to Sicario is coming to theaters in 2027. Find out more details about the film here.
+---------
+
+# 'Bad Monkey' Is Officially Returning to Its Original Formula for Season 3
+
+TV Features, Bad Monkey, Apple TV, Vince Vaughn, Bill Lawrence
+
+Sat, 05 Dec 2026 02:14:12 GMT
+
+https://collider.com/bad-monkey-season-3-apple-tv-original-formula-book-adaptation/
+
+Apple TV’s Bad Monkey has officially been renewed for a third season that will return to the source material of Carl Hiaasen’s novels.
+---------
+
+# 8 Long-Running Sci-Fi Series With No Bad Seasons, Ranked
+
+TV Lists, Sci-Fi, The Expanse
+
+Sat, 05 Dec 2026 03:00:27 GMT
+
+https://movieweb.com/sci-fi-best-long-running/
+
+These sci-fi TV series lasted for five seasons or more and have impressive world-building and smart character arcs.
+---------
+
+# Forget 'One Piece' Live-Action as Netflix Finds the Perfect Replacement
+
+Features, One Piece, The One Piece, Netflix, Fantasy
+
+Sat, 05 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/the-one-piece-netflix-replacement/
+
+Netflix's upcoming 'One Piece' replacement is poised to blend the best parts of the classic anime series and the live-action adaptation.
+---------
+
+# Jason Statham's 'John Wick Meets Taken' Action Thriller Sequel Unleashes New Look Ahead of 2027 Debut
+
+Movie News, The Beekeeper 2, Jason Statham, Action
+
+Sat, 05 Dec 2026 00:45:00 GMT
+
+https://movieweb.com/the-beekeeper-2-first-look-image/
+
+An exclusive image sees Jason Statham back in action in 'The Beekeeper 2.'
+---------
+
+# Denzel Washington's New Amazon Thriller Officially Assembles a Killer Cast Ahead of 2027 Debut
+
+Movie News, Denzel Washington, Action, Thriller
+
+Sat, 05 Dec 2026 00:19:05 GMT
+
+https://movieweb.com/denzel-washington-compassionate-release-cast/
+
+Christopher McQuarrie's upcoming film has recruited stars from 'The Walking Dead', 'Sinners' and the MCU.
+---------
+
+# Netflix's New 4-Part Josh Brolin World War II Series Is Already a Global Streaming Hit
+
+TV News, Netflix, Hot on Streaming, Josh Brolin, War
+
+Sat, 05 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/world-war-2-behind-enemy-lines-stream-netflix-december-2026/
+
+Josh Brolin's brand-new World War 2 series is officially one of the biggest shows on streaming right now.
+---------
+
+# David Harbour's New R-Rated 110-Minute Action Sequel Stumbles at the Box Office
+
+Movie News, David Harbour, Violent Night 2, Action, Box Office Milestones
+
+Fri, 04 Dec 2026 23:56:52 GMT
+
+https://movieweb.com/violent-night-2-november-2026-box-office/
+
+The sequel’s early signs are less than merry.
+---------
+
 # Violent Night 2 Soundtrack Guide: Every Song & When It Plays
 
 Movies, Violent Night 2
