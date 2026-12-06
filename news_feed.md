@@ -1,3 +1,443 @@
+# 2 Years Ago, 9-1-1 Predicted Buck's Season 10 Fate
+
+Network TV, 9-1-1
+
+Sun, 06 Dec 2026 02:32:18 GMT
+
+https://screenrant.com/911-season-10-buck-fate-predicted/
+
+Oliver Stark's Buck has always been pivotal to 9-1-1, but season 10 of the ABC drama is steering his character in a troubling new direction.
+---------
+
+# The Hunger Games Got Nothing On Netflix's 3-Part Battle Royale Masterpiece
+
+Classic TV, Masked Recs
+
+Sun, 06 Dec 2026 02:15:18 GMT
+
+https://screenrant.com/alice-in-borderland-netflix-hunger-games/
+
+The Hunger Games is great, but it has nothing on one incredible Battle Royale show on Netflix that delivers one gripping survival game after another.
+---------
+
+# 350-Episode Sherlockian Murder Mystery Series Has One Of TV's All-Time Best Detectives
+
+Network TV, Masked Recs
+
+Sun, 06 Dec 2026 02:00:18 GMT
+
+https://screenrant.com/murdoch-mysteries-best-tv-detective-william-murdoch/
+
+CBC's long-running murder mystery series doesn't just tell fun, compelling stories. It also features one of TV's most iconic and best detectives.
+---------
+
+# Dragon Quest & The Legend Of Zelda Collide In New Fantasy RPG
+
+Gaming, Dragon Quest, The Legend of Zelda, tabletop games
+
+Sun, 06 Dec 2026 02:00:18 GMT
+
+https://screenrant.com/twilight-sword-rpg-zelda-meets-dragon-quest/
+
+Dragon Quest and The Legend of Zelda laid the foundation for so many games, but the latest to cite them as inspiration diverts from the norm.
+---------
+
+# Star Trek: Lower Decks Coming Back Would Be Skydance’s Smartest Move
+
+TV, Star Trek, Star Trek: Lower Decks, Op-Ed
+
+Sun, 06 Dec 2026 01:30:18 GMT
+
+https://screenrant.com/star-trek-lower-decks-return-skydance-smart/
+
+While "whispers" of Star Trek: Lower Decks returning may come to nothing, Skydance bringing back this fan favorite series would be a great decision.
+---------
+
+# Isaac Asimov Meets Black Mirror In This 16-Part Existential Sci-Fi Masterpiece
+
+Classic TV, Masked Recs
+
+Sun, 06 Dec 2026 01:15:48 GMT
+
+https://screenrant.com/isaac-asimov-black-mirror-pantheon-existential-sci-fi-masterpiece/
+
+One of the greatest existential sci-fi shows is reminiscent of an Isaac Asimov story and scales Black Mirror’s sci-fi concepts to a whole new degree.
+---------
+
+# 2026 Transforms The Lord Of The Rings Into A Ghost Story
+
+Streaming TV, The Lord of the Rings: The Rings of Power, The Lord of the Rings
+
+Sun, 06 Dec 2026 01:00:18 GMT
+
+https://screenrant.com/the-rings-of-power-ghost-horror-celebrimbor-corpse/
+
+Lord of the Rings reaches a new level of grittiness in Rings of Power season 3, shifting to a haunting tone to prepare for more darkness to come.
+---------
+
+# GTA 6 Player Discovers Exactly How Many Buildings You Can Explore In Leonida
+
+Gaming, Grand Theft Auto 6, Triple-A Games
+
+Sun, 06 Dec 2026 01:00:18 GMT
+
+https://screenrant.com/gta-6-map-enter-buildings-player-discovery/
+
+There's a lot to explore in GTA 6, but the map is not just massive, it's also dense, as this new discovery explains in detail.
+---------
+
+# 7 Most Iconic Antiheroes In Classic Literature
+
+Books
+
+Sun, 06 Dec 2026 01:00:18 GMT
+
+https://screenrant.com/iconic-antiheroes-classic-literature-books/
+
+The antihero is an iconic archetype, and these classic novels feature the complicated, tortured protagonists we're still obsessed with today.
+---------
+
+# Oscar-Winning Actor Begs To Join Robert Pattinson's New James Bond Era As Key MI6 Official
+
+Movies, James Bond, Bond 26
+
+Sun, 06 Dec 2026 01:00:18 GMT
+
+https://screenrant.com/robert-pattinson-james-bond-m-role-olivia-colman-begs/
+
+As Hollywood A-listers state their interest in joining the James Bond franchise alongside Robert Pattinson, one excellent choice for M comes up.
+---------
+
+# 7 American Sci-Fi Anime That Can Be Called Masterpieces
+
+Anime, Voltron, Cartoon Network
+
+Sun, 06 Dec 2026 02:45:11 GMT
+
+https://www.cbr.com/american-sci-fi-anime-can-be-called-masterpieces/
+
+America has produced some of the greatest sci-fi anime of all time.
+---------
+
+# 10 Sega Genesis Platformers That Are 10/10, No Notes
+
+Games, Sega Genesis, Video Games
+
+Sun, 06 Dec 2026 02:25:11 GMT
+
+https://www.cbr.com/sega-genesis-platformers-flawless-masterpieces/
+
+Disney's Aladdin and Earthworm Jim are just two top-tier Sega Genesis platformers.
+---------
+
+# 5 Longest-Running Book Series of All Time
+
+Books, books
+
+Sun, 06 Dec 2026 02:15:11 GMT
+
+https://www.cbr.com/longest-running-book-series-list/
+
+Spanning decades upon decades, these five book franchises are currently the longest-running in the literary world.
+---------
+
+# 10 Forgotten Anime Masterpieces That Deserve Jujutsu Kaisen-Level Hype
+
+Anime, Jujutsu Kaisen, Innovation
+
+Sun, 06 Dec 2026 01:45:11 GMT
+
+https://www.cbr.com/forgotten-anime-that-deserve-jujutsu-kaisen-level-hype/
+
+Jujutsu Kaisen set a new standard in anime, but it's not the only series that deserves fan hype and recognition.
+---------
+
+# 10 Unplayable SNES Games That Were Once Considered Masterpieces
+
+Games, Nintendo, Doom, Mortal Kombat
+
+Sun, 06 Dec 2026 01:30:11 GMT
+
+https://www.cbr.com/unplayable-snes-games-once-considered-masterpieces/
+
+These SNES games were once considered masterpieces, but are now unplayable for modern gamers looking for nostalgic trips.
+---------
+
+# Anime to Watch If You Love Hunter x Hunter's Chimera Ant Arc
+
+Anime, Hunter x Hunter, Attack On Titan, Devilman Crybaby, Innovation
+
+Sun, 06 Dec 2026 01:15:11 GMT
+
+https://www.cbr.com/hunter-x-hunter-anime-to-watch-if-you-love-chimera-ant-arc/
+
+The Chimera Ant Arc set a high standard for anime storytelling. These series offer similarly gripping narratives and character development.
+---------
+
+# CBS Quietly Seals Tony DiNozzo’s NCIS Fate in Season 24
+
+TV, CBS, NCIS
+
+Sun, 06 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/ncis-season-24-michael-weatherly-tony-dinozzo-return-status/
+
+CBS quietly seals Tony DiNozzo's fate in NCIS Season 24, Episode 7, "Lucky Shot," after Michael Weatherly's character was made NCIS director.
+---------
+
+# Crunchyroll Quietly Removes the First 48 Episodes of Fairy Tail
+
+Anime, Fairy Tail, Crunchyroll
+
+Sun, 06 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/crunchyroll-fairy-tail-first-48-episodes-removed/
+
+Crunchyroll just removed the first 48 episodes of one of its biggest fantasy anime franchises.
+---------
+
+# David Harbour's 4-Year-Old Christmas Action Movie Is a Global Streaming Hit as Sequel Debuts
+
+Movies, Violent Night, Violent Night 2
+
+Sun, 06 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/david-harbour-violent-night-hbo-max-success-december-2026/
+
+The most violent Christmas action fest of the decade is lighting up the streaming charts as its hotly-anticipated sequel tears into the box office.
+---------
+
+# DC’s Booster Gold: Heroic Legend or Overhyped Fraud?
+
+Comics, Booster Gold, Justice League, Darkseid
+
+Sun, 06 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/dc-comics-booster-gold-heroic-legend-or-overhyped-fraud/
+
+Superhero or super conman, DC's Booster Gold has a growing fanbase and knows how to get attention, but is he in the game only for the glory?
+---------
+
+# 6 Modern Westerns That Are 10/10 Masterpieces, Ranked
+
+Movie, Western, True Grit, The Power of the Dog, Hell or High Water
+
+Sun, 06 Dec 2026 02:33:12 GMT
+
+https://collider.com/best-modern-westerns-last-25-years-ranked/
+
+These films find life beyond the showdown, with No Country for Old Men and The Power of the Dog among the best modern Westerns of the last 25 years.
+---------
+
+# 7 Prime Video Fantasy Shows With No Bad Seasons, Ranked
+
+TV, Prime Video, Fantasy, The Lord of the Rings: The Rings of Power, Hazbin Hotel
+
+Sun, 06 Dec 2026 02:03:12 GMT
+
+https://collider.com/prime-video-fantasy-shows-no-bad-seasons-ranked/
+
+From the animated cult classic Hazbin Hotel to the prequel series The Rings of Power, these Prime Video fantasy shows don’t have a single bad season.
+---------
+
+# Taylor Sheridan’s ‘Yellowstone’ Spin-Offs Beat the Original Show at Its Own Game
+
+TV Features, Yellowstone, Marshals, Dutton Ranch, The Madison
+
+Sun, 06 Dec 2026 02:01:12 GMT
+
+https://collider.com/yellowstone-marshals-dutton-ranch-madison-casting/
+
+High-profile, A-List actors have joined the various Yellowstone spin-offs in the works, surpassing the original show's star power.
+---------
+
+# Jason Statham’s $1.5 Billion Action Blockbuster Officially Returns to Streaming
+
+Movie News, Jason Statham, Furious 7, Peacock, Fast and Furious
+
+Sun, 06 Dec 2026 02:00:12 GMT
+
+https://collider.com/jason-statham-furious-7-streaming-peacock-december-2027/
+
+The beloved blockbuster Furious 7, which happens to be the highest-grossing film of Jason Statham's career, is now streaming on Peacock.
+---------
+
+# ‘Top Gun: Maverick’ Meets ‘Saving Private Ryan’ in Tom Hanks’ 170-Day Streaming Super Hit
+
+TV News, Masters of the Air, Tom Hanks, Steven Spielberg, Apple TV
+
+Sun, 06 Dec 2026 01:45:12 GMT
+
+https://collider.com/tom-hanks-masters-of-the-air-streaming-success-apple-tv-december-2026/
+
+Tom Hanks' WWII epic with shades of Saving Private Ryan and Top Gun: Maverick officially hits 170 days on Apple TV streaming charts.
+---------
+
+# 8 Detective Books To Read Before Kicking the Bucket
+
+Books and Comics, Mystery, The Maltese Falcon, Agatha Christie, Sherlock
+
+Sun, 06 Dec 2026 01:34:12 GMT
+
+https://collider.com/detective-books-to-read-bucket-list/
+
+Agatha Christie’s The Murder of Roger Ackroyd and Dashiell Hammett’s The Maltese Falcon are detective books you must add to your reading bucket list.
+---------
+
+# Netflix’s 2-Part Heist Thriller Series Is a Masterpiece From Start to Finish
+
+TV Features, Money Heist, Berlin, Netflix, Thriller
+
+Sun, 06 Dec 2026 01:26:12 GMT
+
+https://collider.com/berlin-netflix-heist-thriller-masterpiece/
+
+Netflix's heist thriller series Berlin is a great weekend binge even if you haven't watched Money Heist first.
+---------
+
+# 10 Recent Disney Animated Movies That Were Painfully Mid
+
+Movie, Disney, Animation, Hexed, Wish
+
+Sun, 06 Dec 2026 01:11:12 GMT
+
+https://collider.com/recent-disney-animated-movies-painfully-mid/
+
+Despite the studio's historic reputation, several recent Disney animated movies, from Wish to Hexed, were painfully mediocre and forgettable.
+---------
+
+# ‘The White Lotus’ Is Officially Breaking Its Original Formula in Season 4
+
+TV Features, The White Lotus, HBO, HBO Max, Mike White
+
+Sun, 06 Dec 2026 00:52:12 GMT
+
+https://collider.com/the-white-lotus-season-4-new-formula-location-change/
+
+The White Lotus Season 4 is heading to France, with two distinct filming locations set to keep the anthology series fresh.
+---------
+
+# Taylor Sheridan’s #1 ‘Yellowstone’ Spin-Off Officially Eyes 2027 Return
+
+TV News, Dutton Ranch, Taylor Sheridan, Cole Hauser, Kelly Reilly
+
+Sun, 06 Dec 2026 00:45:12 GMT
+
+https://collider.com/taylor-sheridan-yellowstone-spin-off-dutton-ranch-season-2-2027-release-window/
+
+Taylor Sheridan's #1 Yellowstone spin-off officially eyes 2027 as its return date for Season 2. Find out more details here.
+---------
+
+# LEGO Fan Creates the 'Lord of the Rings' Set That LEGO Never Made
+
+Movie News, The Lord of the Rings, LEGO, Fantasy
+
+Sun, 06 Dec 2026 02:00:29 GMT
+
+https://movieweb.com/lord-of-the-rings-lego-fan-advent-calendar/
+
+This LOTR fan is taking matters into their own hands this holiday season.
+---------
+
+# 12 Most Powerful Elves in 'Lord of the Rings' Canon
+
+Features, The Lord of the Rings, The Lord of the Rings: The Rings of Power
+
+Sun, 06 Dec 2026 02:00:16 GMT
+
+https://movieweb.com/lord-of-the-rings-most-powerful-elves/
+
+J.R.R. Tolkien's immortal, mystical beings have shaped Middle-earth since the beginning of time, but there are some who have played a greater role.
+---------
+
+# Disney’s Canceled 8-Episode Space Opera Deserved to Be as Big as ‘Andor’
+
+Features, The Acolyte, Andor, Star Wars, Sci-Fi, Disney
+
+Sun, 06 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/the-acolyte-andor-comparison/
+
+The other 'Star Wars' series demonstrated so much potential in its first season, and it should have been afforded the chance to build on it.
+---------
+
+# New Near-Perfect ‘Hunger Games’ Prequel Officially Loses 400+ Theaters After Just 2 Weeks
+
+Movie News, The Hunger Games: Sunrise on the Reaping, Sci-Fi
+
+Sat, 05 Dec 2026 23:38:51 GMT
+
+https://movieweb.com/sunrise-on-the-reaping-box-office-december-2026/
+
+'Sunrise on the Reaping' is scaling back its theater count ahead of December's intimidating movie slate.
+---------
+
+# 9 Funniest ‘Peanuts’ Comics Set at School
+
+Movie Lists, comics, Peanuts
+
+Sat, 05 Dec 2026 23:30:16 GMT
+
+https://movieweb.com/peanuts-funniest-school-comics/
+
+Peppermint Patty’s classroom disasters paired with Marcie’s patience made for some of the funniest Peanuts strips set at school.
+---------
+
+# Jason Statham's 92-Minute R-Rated Action Thriller Officially Leaves Streaming
+
+Movie News, Jason Statham, Wild Card, Action, Thriller, Coming/Leaving Streaming
+
+Sat, 05 Dec 2026 23:19:11 GMT
+
+https://movieweb.com/wild-card-prime-video-december-2026/
+
+The crime thriller carved out a reputation as a more offbeat entry in his action catalog.
+---------
+
+# 6 Great Ancient Roman War Movies Hated By Historians
+
+Movie Lists, War, Gladiator, Gladiator II, Spartacus, Ben-Hur
+
+Sat, 05 Dec 2026 23:01:17 GMT
+
+https://movieweb.com/ancient-roman-war-movies-hated-by-historians/
+
+These lavish spectacles trade authenticity for drama, and they frustrated experts with their shifting timelines and inaccurate battle scenes.
+---------
+
+# 'The Boys' Returns in Explosive New Trailer for 'Vought Rising'
+
+TV News, Vought Rising, Prime Video, The Boys, Jensen Ackles, Action
+
+Sat, 05 Dec 2026 23:00:08 GMT
+
+https://movieweb.com/vought-rising-trailer/
+
+A new look at the highly anticipated spin-off is here.
+---------
+
+# Idris Elba's New 87-Minute Hard Sci-Fi Thriller Officially Makes Rotten Tomatoes History
+
+Movies, Above the Below, Sci-Fi, Idris Elba
+
+Sat, 05 Dec 2026 22:43:06 GMT
+
+https://movieweb.com/above-the-below-idris-elba/
+
+Elba's latest sci-fi outing has plunged his directorial career into unfamiliar territory.
+---------
+
+# Netflix's New Twist on a Disney Classic Takes Over Streaming in 3 Days With Half a Billion Views
+
+Movie News, Steps, Netflix, Animation
+
+Sat, 05 Dec 2026 22:16:16 GMT
+
+https://movieweb.com/steps-netflix-hit/
+
+It turns out audiences were more than ready for a fresh take on one of the most iconic fairy tales ever told.
+---------
+
 # 10 Vampires Who Could Easily Take Edward Cullen In a Fight
 
 Books, Twilight, Fantasy
