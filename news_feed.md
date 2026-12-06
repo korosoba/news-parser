@@ -1,3 +1,355 @@
+# Who Killed Emberus' Son In Dungeon Crawler Carl? (Every Clue So Far)
+
+Books, Dungeon Crawler Carl, PC
+
+Sun, 06 Dec 2026 11:00:18 GMT
+
+https://screenrant.com/dungeon-crawler-carl-emerus-son-death-quest-theories/
+
+One of the most intriguing and long-running mysteries in Dungeon Crawler Carl is none other than the murder of Emberus' son.
+---------
+
+# Transformers: Danger At Dinobot Island Is Out Now
+
+Gaming, Transformers
+
+Sun, 06 Dec 2026 11:00:18 GMT
+
+https://screenrant.com/transformers-rpg-danger-dinobot-island-play-now/
+
+We might be waiting a while for the next Transformers movie, but there are other adaptations that continue to keep the franchise alive.
+---------
+
+# The Legend Of Zelda: Hero Of Time Is The Perfect 40th Anniversary Release
+
+Gaming, The Legend of Zelda, The Legend of Zelda: Ocarina of Time, The Legend of Zelda: Majora's Mask
+
+Sun, 06 Dec 2026 10:30:19 GMT
+
+https://screenrant.com/legend-of-zelda-hero-of-time-40th-anniversary-release/
+
+The Hero of Time is one of the most iconic forms of Link that we have seen, and a new release celebrates that further.
+---------
+
+# Xbox Game Pass Adds Another Day-One Game For Free On December 9
+
+Gaming, Xbox Game Pass, Indie Games, PC
+
+Sun, 06 Dec 2026 10:00:18 GMT
+
+https://screenrant.com/xbox-game-pass-day-one-game-no-ghosts-grand/
+
+Xbox Game Pass has already received quite a few day-one releases this month, but it’s getting yet another day-one game for free on December 9.
+---------
+
+# 10 Great Movies Where The Final Shot Is More Important Than The Last Line, Including Inception
+
+Movies, Inception, Warrior, The Searchers, Heat, Men in Black, The Thing, The Graduate, The Truman Show, The Dark Knight Rises, Scarface
+
+Sun, 06 Dec 2026 09:30:17 GMT
+
+https://screenrant.com/best-movies-final-shot-more-important-than-last-line/
+
+Inception has a jaw-dropping final shot, but it's not the only movie with a brilliant ending that doesn't need dialogue to be effective.
+---------
+
+# Hogwarts Legacy: Darker Nights Turns The RPG Into A Horror Game
+
+Gaming, Hogwarts Legacy
+
+Sun, 06 Dec 2026 09:00:18 GMT
+
+https://screenrant.com/hogwarts-legacy-darker-nights-mod/
+
+Explore the Darker Nights mod for Hogwarts Legacy that enhances the game's atmosphere with realistic lighting and shadows.
+---------
+
+# Star Wars Episode 10 Is Replacing Rey Skywalker
+
+Movies, Star Wars
+
+Sun, 06 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/star-wars-episode-10-rey-skywalker-main-character-replacement/
+
+Star Wars Episode X is reportedly in the works at Lucasfilm, and a casting report indicates that Daisy Ridley's Rey won't be the lead character.
+---------
+
+# Steam Drops 4 Free Games To End Your Weekend On A High Note (December 6)
+
+Gaming, Steam, PC
+
+Sun, 06 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/steam-free-games-play-weekend-december-6/
+
+Four completely free games are being released on Steam this weekend, offering the perfect way to spend a cozy Sunday.
+---------
+
+# Star Trek Has Nothing On Prime Video's Ambitious 6-Part Sci-Fi Series
+
+TV, Masked Recs
+
+Sun, 06 Dec 2026 07:59:18 GMT
+
+https://screenrant.com/the-expanse-better-than-star-trek/
+
+From noir detective roots to geopolitical stakes, Prime Video's iconic sci-fi masterpiece expands its scope while grounding drama in personal loss.
+---------
+
+# All 103 Episodes Of Prime Video's Sci-Fi Crime Masterpiece Are Perfect From Start To Finish
+
+Streaming TV, Masked Recs
+
+Sun, 06 Dec 2026 07:31:19 GMT
+
+https://screenrant.com/person-of-interest-prime-video-sci-fi-crime-masterpiece-103-episodes-watch/
+
+J.J. Abrams & Jonathan Nolan's Person of Interest is a 103-episode sci-fi crime thriller on Prime Video, starring Jim Caviezel in an AI mystery.
+---------
+
+# 10 Thought-Provoking Far Side Comics That'll Make You Rethink Human Civilization
+
+Comics, The Far Side
+
+Sun, 06 Dec 2026 11:00:12 GMT
+
+https://www.cbr.com/best-thought-provoking-far-side-comics/
+
+Gary Larson's The Far Side comic strip has been making readers laugh for decades, often making them question everything about life itself
+---------
+
+# 10 Most Unwatchable Animated Disney Movies Of All Time, Ranked
+
+Movies, Disney, Family
+
+Sun, 06 Dec 2026 11:00:12 GMT
+
+https://www.cbr.com/unwatchable-animated-disney-movies-list/
+
+Disney has produced some of the greatest animated movies of all time, but these 10 animated disasters are absolutely unwatchable today.
+---------
+
+# Kevin Costner's 'Violent & Gritty' 3-Part Western Is Becoming a Modern Classic
+
+TV, Hatfields & McCoys, Western, Yellowstone
+
+Sun, 06 Dec 2026 11:00:12 GMT
+
+https://www.cbr.com/kevin-costner-hatfield-and-mccoys-modern-western-classic/
+
+The History Channel's Hatfields & McCoys is a gritty Western miniseries starring Kevin Costner and Bill Paxton that unpacks an iconic American feud.
+---------
+
+# Sony Bets Millions on Tickle Monster as the Next Low-Budget Horror Hit
+
+Movies, Wednesday, Horror
+
+Sun, 06 Dec 2026 04:57:17 GMT
+
+https://www.cbr.com/tickle-monster-horror-movie-sony-bidding-war/
+
+After Obsession and Backrooms, major studios are now going all-in on low-budget horror movies.
+---------
+
+# 10 Greatest Open-World Games of the Last 5 Years (#1 Is a 10/10 Masterpiece)
+
+Games, open world
+
+Sun, 06 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/greatest-open-world-games-last-5-years-list/
+
+RPGs like Elden Ring prove that open-world games keep getting better and better.
+---------
+
+# 7 Strongest Anime Weapons Wielded by Heroes, Ranked
+
+Anime, Demon Slayer: Kimetsu no Yaiba, Black Clover, Inuyasha
+
+Sun, 06 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/strongest-anime-weapons-wielded-by-heroes/
+
+Many powerful weapons exist in anime, but these are the strongest to be wielded specifically by heroes.
+---------
+
+# Every Spider-Man Movie Suit, Ranked By Comic Accuracy
+
+Movies, Spider-Man, MCU, Marvel
+
+Sun, 06 Dec 2026 04:40:11 GMT
+
+https://www.cbr.com/most-accurate-spider-man-movie-costumes-list/
+
+Across his nearly 25 years on the big screen, which of Spider-Man's live-action costumes most closely matched the comic books?
+---------
+
+# Animal Crossing Meets Persona in New '90s-Inspired Adventure Game Coming January 2027
+
+Anime, Animal Crossing, Persona, Steam
+
+Sun, 06 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/animal-crossing-persona-come-to-my-party/
+
+An upcoming indie game drops players into an Animal Crossing-esque world for a classroom popularity contest that can unfold in 12 different ways.
+---------
+
+# 10 Smartest Calvin and Hobbes Comic Strips, Ranked
+
+Comics, Calvin and Hobbes
+
+Sun, 06 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/smartest-calvin-and-hobbes-comic-strips-ranked/
+
+Bill Watterson's Calvin and Hobbes has always been one of the smartest comic strips around, but some issues even stand out above that crowd.
+---------
+
+# 5 Perfect Netflix Miniseries the Algorithm Buried
+
+TV, Netflix, Godless, Maniac
+
+Sun, 06 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/perfect-netflix-miniseries-hidden-gems-list/
+
+Overlooked Netflix miniseries like Godless and Maniac deliver complete, satisfying stories without the commitment of a full series binge.
+---------
+
+# 5 Fantasy Books Under 200 Pages You’ll Want To Read Again and Again
+
+Books and Comics, Peter Pan, Brandon Sanderson, Fantasy, Worlds of Ursula K. Le Guin
+
+Sun, 06 Dec 2026 11:01:12 GMT
+
+https://collider.com/perfect-fantasy-books-under-200-pages/
+
+Short on time? These fantasy books, from the minds of Nghi Vo, Brandon Sanderson, and Jorge Luis Borges, pack whole worlds into one sitting.
+---------
+
+# ‘In Waves’ Creator Reveals How One Promise Turned a Real-Life Love Story Into a Netflix Movie
+
+Exclusives, In Waves, Stephanie Hsu, Will Sharpe, Netflix
+
+Sun, 06 Dec 2026 11:01:12 GMT
+
+https://collider.com/netflix-in-waves-stephanie-hsu-will-sharpe/
+
+The team behind Netflix's stirring new animated film, In Waves, discusses the emotional impact of the story and the movie magic behind the scenes.
+---------
+
+# Dove Cameron Officially Joins Netflix’s Steamy ‘Yellowstone’ Replacement for Season 3
+
+TV News, The Hunting Wives, Dove Cameron, Yellowstone, Netflix
+
+Sun, 06 Dec 2026 11:00:12 GMT
+
+https://collider.com/the-hunting-wives-season-3-cast-dove-cameron/
+
+Schmigadoon! star Dove Cameron joins Netflix's steamy thriller series The Hunting Wives for Season 3. Read on for more!
+---------
+
+# ‘John Wick’ Meets ‘RRR’ in the Action-Packed Crime Thriller Officially Taking Over Streaming
+
+Movie News, Monkey Man, Dev Patel, Jordan Peele, John Wick
+
+Sun, 06 Dec 2026 10:40:12 GMT
+
+https://collider.com/dev-patel-monkey-man-streaming-peacock-december-2026/
+
+The critically acclaimed and considerably controversial film Monkey Man, directed by Dev Patel, is officially streaming on Peacock this month.
+---------
+
+# Mel Gibson’s Survival Thriller Officially Becomes a Streaming Juggernaut
+
+Movie News, Mel Gibson, Hunting Season, Action, Drama
+
+Sun, 06 Dec 2026 10:20:12 GMT
+
+https://collider.com/mel-gibson-hunting-season-prime-video-nielsen-ratings-december-2026/
+
+Mel Gibson's 2025 survival thriller Hunting Season has become one of the most-watched movies on streaming, according to Nielsen's latest figures.
+---------
+
+# Alan Ritchson’s ‘Reacher’ Officially Dethroned as Prime Video’s Biggest Series of 2026
+
+TV News, Alan Ritchson, Prime Video, Reacher, Off Campus
+
+Sun, 06 Dec 2026 10:00:12 GMT
+
+https://collider.com/alan-ritchson-reacher-off-campus-prime-video-streaming-success/
+
+Prime Video's biggest series of 2026 has been unveiled with Off Campus topping the global series charts for 2026.
+---------
+
+# WB’s New Box-Office Misfire Officially Removed From More Than 2,000 Theaters
+
+Movie News, Warner Bros., Bill Hader, Box Office, The Cat in the Hat
+
+Sun, 06 Dec 2026 09:40:12 GMT
+
+https://collider.com/bill-harder-cat-in-the-hat-removed-from-2000-theaters-box-office/
+
+The Warner Bros. animated movie The Cat in the Hat has grossed less than Coyote vs. Acme, which the studio offloaded earlier this year.
+---------
+
+# Quentin Tarantino’s Netflix Sequel Officially Closes the Book on Its Box Office Run
+
+Movie News, The Further Mis-Adventures of Cliff Booth, Netflix, Brad Pitt, Box Office
+
+Sun, 06 Dec 2026 09:20:12 GMT
+
+https://collider.com/quentin-tarantino-the-further-mis-adventures-of-cliff-booth-box-office-5-million/
+
+Brad Pitt returns as Cliff Booth in Netflix's Once Upon a Time in Hollywood sequel, which has officially reached its final box office milestone.
+---------
+
+# Taylor Sheridan’s ‘Yellowstone’ Officially Hits Free Streaming
+
+TV News, Yellowstone, Taylor Sheridan, Kevin Costner, Pluto TV
+
+Sun, 06 Dec 2026 09:00:12 GMT
+
+https://collider.com/taylor-sheridan-yellowstone-season-5-streaming-free-pluto-tv-marathon-channel/
+
+The fifth and final season of Taylor Sheridan's Yellowstone is available to stream for free, but there's a catch.
+---------
+
+# The Violent, Hilarious Coen Brothers Movie That Changed Their Careers Forever
+
+Movie Features, Blood Simple, Coen Brothers, Joel Coen, Frances McDormand
+
+Sun, 06 Dec 2026 05:29:12 GMT
+
+https://collider.com/blood-simple-changed-coen-brothers-forever/
+
+The Coen brothers first film, the neo-noir Blood Simple, set the template for the duos entire career going forward.
+---------
+
+# Scarlett Johansson's (Very) R-Rated 108-Minute Sci-Fi Thriller Officially Coming To Free Streaming
+
+Movie News, Under the Skin, Scarlett Johansson, Sci-Fi, Thriller, Coming/Leaving Streaming, Tubi
+
+Sun, 06 Dec 2026 11:00:16 GMT
+
+https://movieweb.com/under-the-skin-scarlett-johansson-tubi-stream-january-2027/
+
+This has one of Johansson's best (and most bizarre) performances.
+---------
+
+# All 6 Alan Ritchson Movies & TV Shows of 2026, Ranked
+
+Movie Lists, Alan Ritchson, Reacher
+
+Sun, 06 Dec 2026 03:00:27 GMT
+
+https://movieweb.com/alan-ritchson-2026-ranked/
+
+From silent noir thrills to buddy comedy chaos Ritchson delivers brutal fights and surprising emotional beats.
+---------
+
 # 2 Years Ago, 9-1-1 Predicted Buck's Season 10 Fate
 
 Network TV, 9-1-1
