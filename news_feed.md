@@ -1,3 +1,443 @@
+# The Matrix Sequels Have Nothing On Netflix's Mind-Bending 24-Episode Sci-Fi Series
+
+Classic TV, Masked Recs
+
+Mon, 07 Dec 2026 01:15:18 GMT
+
+https://screenrant.com/sense8-netflix-sci-fi-series-better-than-matrix-sequels/
+
+A mind-bending sci-fi series on Netflix is so incredibly ambitious that it is arguably far more compelling and memorable than The Matrix’s sequels.
+---------
+
+# How Zootopia 2's Gary The Snake Subverts A Classic Disney Villain Tradition
+
+Movies, Zootopia 2
+
+Mon, 07 Dec 2026 01:10:19 GMT
+
+https://screenrant.com/zootopia-2-gary-snake-disney-villain-tradition/
+
+Zootopia 2 was a great movie for many reasons, but one of the most significant was its subversion of one Disney villain character type.
+---------
+
+# Sonic The Hedgehog 4 Star Offers Reassuring Message Ahead Of The Sequel's Release
+
+Movies, Sonic the Hedgehog 4
+
+Mon, 07 Dec 2026 01:09:29 GMT
+
+https://screenrant.com/sonic-the-hedgehog-4-ben-schwartz-message/
+
+One of the stars of Sonic the Hedgehog 4 offered audiences some more insight about the upcoming video game adaptation and its progress.
+---------
+
+# How Big Elden Ring's Map Actually Is
+
+Gaming, Elden Ring, PC
+
+Mon, 07 Dec 2026 01:00:18 GMT
+
+https://screenrant.com/elden-ring-open-world-map-how-big/
+
+Elden Ring, the latest game by FromSoftware, features a massive open world map, but its true size is hidden in the early portions of the story.
+---------
+
+# Disney's 24-Episode Sci-Fi Thriller Is One Of The Best Prequel Series Ever Made
+
+Star Wars
+
+Mon, 07 Dec 2026 00:45:18 GMT
+
+https://screenrant.com/andor-star-wars-best-prequel-shows-ever-made/
+
+Disney's two-season, 24-episode sci-fi thriller masterpiece is one of the best prequel TV shows ever made. It changed an entire franchise.
+---------
+
+# Netflix’s 13-Episode Steampunk Masterpiece Is A Streaming Must-Watch
+
+Anime, Netflix
+
+Mon, 07 Dec 2026 00:30:18 GMT
+
+https://screenrant.com/netflix-sparks-tomorrow-13-episode-steampunk-masterpiece/
+
+Netflix's best steampunk series delivers an fresh perspective on a familiar period of human history through the eyes of two young outsiders.
+---------
+
+# 26 Best Classic Mystery Novels Of All Time
+
+Books
+
+Mon, 07 Dec 2026 00:30:18 GMT
+
+https://screenrant.com/best-classic-mystery-books-all-time/
+
+Go in a journey through time and space in this compilation of the best mystery books from the 1900s and 1800s, from classic whodunnits to howdunnits.
+---------
+
+# 5 Best New Netflix Series To Binge-Watch This Week (December 7–11, 2026)
+
+Streaming TV, Netflix, What to Watch on Netflix
+
+Mon, 07 Dec 2026 00:15:18 GMT
+
+https://screenrant.com/best-new-netflix-shows-to-watch-week-december-7-11-2026/
+
+Best new shows to watch on Netflix this week, December 7–11, 2026: The Riot, Tantara, Pride and Prejudice, Trinity, and The Murder of JonBenét Ramsey.
+---------
+
+# 6 Classic Game Bosses Link Should Fight In The Legend Of Zelda Movie (Besides Ganondorf)
+
+Movies, The Legend of Zelda
+
+Mon, 07 Dec 2026 00:15:18 GMT
+
+https://screenrant.com/legend-of-zelda-movie-game-bosses-fights/
+
+For a proper adaptation of the franchise, The Legend of Zelda's live-action movie should revive some classic bosses from the video game series.
+---------
+
+# Star Trek: Lower Decks Comeback Rumors Officially Addressed By Series Creator
+
+TV, Star Trek, Star Trek: Lower Decks
+
+Mon, 07 Dec 2026 00:08:22 GMT
+
+https://screenrant.com/star-trek-lower-decks-rumors-mike-mcmahan-response/
+
+Star Trek: Lower Decks creator and showrunner Mike McMahan answers the "whispers" about whether his beloved animated series is coming back.
+---------
+
+# 23 Best BL Anime & Where to Watch Them
+
+Anime, Romance, yaoi, LGBTQ
+
+Mon, 07 Dec 2026 01:15:12 GMT
+
+https://www.cbr.com/best-boys-love-anime-to-watch/
+
+These BL anime are at the top of their game in terms of depicting and developing relationships that are real and emotionally complex. Prepare tissues!
+---------
+
+# 10 Greek Mythology Books to Read If You Love Percy Jackson
+
+Books, books, Percy Jackson & The Olympians
+
+Mon, 07 Dec 2026 01:15:11 GMT
+
+https://www.cbr.com/greek-mythology-books-for-percy-jackson-fans-list/
+
+Perfect for fans of the books and TV series Percy Jackson & the Olympians, these novels give a modern take on the gods and monsters from Greek myths
+---------
+
+# Anne Hathaway's $1B Franchise Is 1 of the Most-Watched Films on Streaming
+
+Movies, The Devil Wears Prada 2, The Devil Wears Prada, Disney+
+
+Mon, 07 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/the-devil-wears-prada-2-second-disney-most-watched-2026/
+
+Anne Hathaway had one of the best years of her career in 2026, and The Devil Wears Prada 2 was among the most-watched movies of the year.
+---------
+
+# 10 Perfect NES Games That Slipped Out of Everyone's Memory
+
+Games, Nintendo, nes, RPG
+
+Mon, 07 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/perfect-nes-games-everyone-forgot/
+
+While the NES catalog contains some of the most inventive games ever created, these ten titles managed to fade from the memory banks of players.
+---------
+
+# Chainsaw Man's Power Officially Returns With 6 Wild New Designs for 2027
+
+Anime, Chainsaw Man
+
+Mon, 07 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/chainsaw-man-power-sega-figures-2027/
+
+Power is back as the face of a brand-new Chainsaw Man collectibles collection, and she has never looked better in so many different ways.
+---------
+
+# 8 Stephen King Books Better Than The Shining
+
+Books, Stephen King, The Shining, Thriller
+
+Mon, 07 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/best-stephen-king-books-better-than-the-shining-list/
+
+Few horror novels are as famous as The Shining, but Stephen King's long career has produced plenty of books that are every bit as memorable.
+---------
+
+# Is Anyone Going To Tell Marvel That Secret Wars Is Basically DC’s Crisis on Infinite Earths?
+
+Comics, Secret Wars, Crisis On Infinite Earths, Avengers: Doomsday
+
+Mon, 07 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/marvel-secret-wars-crisis-on-infinite-earths-dc-comics-comparison/
+
+The startling comparison to Marvel and DC's biggest "event" books couldn't be more obvious, yet they ultimately play out in stark contrast.
+---------
+
+# 8 Addictive HBO Miniseries You Can Binge in a Weekend
+
+TV, HBO Max, TV Miniseries, The Penguin
+
+Mon, 07 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/most-addictive-hbo-miniseries-list/
+
+Some of the best HBO series are the ones that are short-lived.
+---------
+
+# 5 Most Unwatchable Modern Action Anime, Ranked
+
+Anime, The Seven Deadly Sins, Tokyo Ghoul, Innovation
+
+Mon, 07 Dec 2026 00:45:11 GMT
+
+https://www.cbr.com/unwatchable-modern-action-anime-ranked/
+
+Modern action anime have delivered plenty of hits, but these five series struggle to make their fights and stories enjoyable.
+---------
+
+# Zelda: Ocarina of Time Drops New Holiday Release Available Now
+
+Games, The Legend of Zelda, The Legend of Zelda: Ocarina of Time
+
+Mon, 07 Dec 2026 00:40:12 GMT
+
+https://www.cbr.com/zelda-ocarina-of-time-new-holiday-release-available-now/
+
+Nintendo is officially celebrating the holiday season with a new Ocarina of Time release available now.
+---------
+
+# The 10 Best TV Miniseries of the '90s, Ranked
+
+TV, TV Miniseries, Freaks and Geeks, Cowboy Bebop, Pride and Prejudice
+
+Mon, 07 Dec 2026 01:02:11 GMT
+
+https://collider.com/best-90s-miniseries-ranked/
+
+From all-time classics like Pride and Prejudice to underrated gems like Freaks and Geeks, these miniseries present '90s television at its best.
+---------
+
+# Taylor Sheridan’s 107-Minute Neo-Western Officially Becomes a Streaming Hit
+
+Movie News, Wind River, Taylor Sheridan, Netflix, Elizabeth Olsen
+
+Mon, 07 Dec 2026 01:00:12 GMT
+
+https://collider.com/taylor-sheridan-wind-river-streaming-success-netflix-december-2026/
+
+Taylor Sheridan's 107-minute Western with shades of Bosch and Yellowstone is officially back in the streaming spotlight.
+---------
+
+# Netflix’s New Political Thriller Officially Surges to No. 1 After Just One Day
+
+TV News, Trinity, Netflix, Thriller, Action
+
+Mon, 07 Dec 2026 00:45:12 GMT
+
+https://collider.com/trinity-netflix-streaming-success-december-2026/
+
+After just one day, Netflix's new political thriller has become the world's number-one show. Get more details here.
+---------
+
+# Michael Fassbender’s 8-Part Netflix Drama Gives ‘The Crown’ an American Spin
+
+TV Features, Michael Fassbender, Netflix, The Crown, Nick Robinson
+
+Mon, 07 Dec 2026 00:42:12 GMT
+
+https://collider.com/michael-fassbender-the-crown-replacement-kennedy-netflix/
+
+Netflix takes on the Kennedy dynasty before JFK’s presidency in its American replacement for The Crown, led by Michael Fassbender as patriarch Joe Sr.
+---------
+
+# Brad Pitt’s Near-Perfect Survival Thriller Officially Hits a Major Streaming Milestone
+
+Movie News, Brad Pitt, Heart of the Beast, Thriller, STARZ
+
+Mon, 07 Dec 2026 00:30:12 GMT
+
+https://collider.com/brad-pitt-heart-of-the-beast-streaming-hit-20-days-itunes-december-2026/
+
+Brad Pitt's new survival thriller, Heart of the Beast, has hit a 20-day streaming milestone. Read on for more.
+---------
+
+# One of the Greatest Western Authors Never Missed an Episode of ‘Yellowstone’
+
+TV Features, Yellowstone, Taylor Sheridan, Cormac McCarthy, Western
+
+Mon, 07 Dec 2026 00:27:12 GMT
+
+https://collider.com/cormac-mccarthy-yellowstone-fan-taylor-sheridan/
+
+According to Taylor Sheridan, No Country for Old Men author Cormac McCarthy was a big fan of Yellowstone, and it’s easy to see why.
+---------
+
+# 9 Greatest Animated Shows on Netflix That Are 10/10, No Notes
+
+TV, Netflix, Animation, Avatar: The Last Airbender, Arcane
+
+Mon, 07 Dec 2026 00:21:12 GMT
+
+https://collider.com/best-animated-shows-netflix-perfect/
+
+From the beloved fantasy show Avatar: The Last Airbender to the action-packed Arcane, we highlight the best animated series streaming now on Netflix.
+---------
+
+# John Wick Officially Leaves Keanu Reeves Behind With New Movie
+
+Movie News, Caine, John Wick, Donnie Yen, Keanu Reeves
+
+Mon, 07 Dec 2026 00:15:12 GMT
+
+https://collider.com/caine-next-john-wick-movie-no-keanu-reeves/
+
+The John Wick franchise is officially leaving Keanu Reeves behind, as it's been confirmed he will not be featured in the next movie.
+---------
+
+# ‘Landman’ Star Officially Takes Over Prime Video With a Holiday Romance Hit
+
+TV News, Michelle Randolph, Landman, Prime Video, Romance
+
+Mon, 07 Dec 2026 00:00:12 GMT
+
+https://collider.com/michelle-randolph-clashing-through-the-snow-prime-video-streaming-success-december-2026/
+
+Landman Season 3 is in production, but one of its stars is already seeing success on Prime Video. Get more details here.
+---------
+
+# Prime Video’s 3-Part Sci-Fi Series Fills the Void Left by ‘Outlander’
+
+TV Features, Ashes to Ashes, Prime Video, Outlander, Sci-Fi
+
+Sun, 06 Dec 2026 23:46:12 GMT
+
+https://collider.com/ashes-to-ashes-sci-fi-prime-video-outlander/
+
+Sam Heughan and Caitriona Balfe might've made a time-travel romance popular with Outlander, but Ashes to Ashes did it first.
+---------
+
+# Forget 'Mobland', Apple TV's Epic New British Crime Saga Is the Perfect Replacement
+
+Features, MobLand, Apple TV, The Wanted Man, Crime
+
+Mon, 07 Dec 2026 00:45:16 GMT
+
+https://movieweb.com/the-wanted-man-mobland-replacement/
+
+Apple TV is kicking off 2027 with a new crime drama starring a TV favorite, and it may fill the void left by 'MobLand' following Season 2.
+---------
+
+# 8 Greatest Chuck Norris Martial Arts Movies, Ranked
+
+Movie Lists, Chuck Norris, Martial Arts, Action
+
+Mon, 07 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/chuck-norris-martial-arts-movies/
+
+Chuck Norris is known for bombastic gunplay, but these movies prioritize his martial arts skills to deliver the action thrills.
+---------
+
+# Netflix's Near-Perfect 2-Part Action Epic Officially Returns to Streaming Next Month
+
+TV News, Blue Eye Samurai, Netflix, Hot on Streaming, Action
+
+Sun, 06 Dec 2026 23:30:17 GMT
+
+https://movieweb.com/blue-eye-samurai-season-2-stream-netflix-january-2026/
+
+After three years, the best action series on Netflix returns with a whole new season.
+---------
+
+# 10 Action Thrillers Better Than Guy Ritchie's 'The Gentlemen'
+
+Movie Lists, Action, Thriller, Guy Ritchie, The Gentlemen
+
+Sun, 06 Dec 2026 23:00:17 GMT
+
+https://movieweb.com/action-thrillers-gentlemen-comparison/
+
+If you love Guy Ritchie's 'The Gentlemen,' these thrillers deliver even better gangster stories, sharper writing, and more exciting action.
+---------
+
+# Chris Hemsworth Officially Addresses Doctor Doom Theory With Less Than 2 Weeks Until 'Avengers: Doomsday'
+
+Movie News, Avengers: Doomsday, Chris Hemsworth, Cillian Murphy, Superhero
+
+Sun, 06 Dec 2026 22:30:17 GMT
+
+https://movieweb.com/avengers-doomsday-cillian-murphy-doctor-doom/
+
+Chris Hemsworth responds to viral rumors that someone else is behind Doctor Doom's mask.
+---------
+
+# Netflix's 'One Piece' Live-Action Hit Officially Gets Verdict From Original Creator Ahead of New Season
+
+TV News, One Piece, Netflix, Anime
+
+Sun, 06 Dec 2026 22:26:38 GMT
+
+https://movieweb.com/one-piece-netflix-creator-verdict/
+
+Creator Oda Eiichiro shared his strong emotional reaction to the show with his fans.
+---------
+
+# Near-Perfect 6-Part Spy Thriller Officially Becomes a 700-Day Streaming Smash Hit
+
+TV News, Slow Horses, Thriller, Hot on Streaming, Apple TV
+
+Sun, 06 Dec 2026 22:00:54 GMT
+
+https://movieweb.com/slow-horses-apple-tv-december-2026/
+
+The spy series remains in especially strong shape heading into its next chapter.
+---------
+
+# 8 Near-Perfect '80s Sci-Fi Movies That Deserve To Be Considered Classics
+
+Movie Lists, 1980s, Sci-Fi
+
+Sun, 06 Dec 2026 22:00:17 GMT
+
+https://movieweb.com/80s-sci-fi-almost-classics/
+
+From cult hits that were intended to be 'Twilight Zone' entries to franchise starters that never got a sequel, these movies deserve better.
+---------
+
+# Justin Hartley's Hit CBS Crime Thriller Addresses Cast Future After Multiple Major Departures
+
+TV News, Justin Hartley, Tracker, Crime
+
+Sun, 06 Dec 2026 21:31:18 GMT
+
+https://movieweb.com/tracker-justin-hartley-cast-departures/
+
+It's always possible that more characters could be written out, but the showrunner is excited to make use of the newer arrivals.
+---------
+
+# Warner Bros.' $90 Million Flop Officially Exits 1,300+ Theaters In Just 2 Weeks
+
+Movie News, The Cat in the Hat, Box Office Milestones, Fantasy
+
+Sun, 06 Dec 2026 21:18:42 GMT
+
+https://movieweb.com/the-cat-in-the-hat-box-office-december-2026/
+
+The movie’s commercial outlook remains difficult to ignore.
+---------
+
 # Godzilla Minus Zero Removed From 1,610 Theaters After Thanksgiving Crash
 
 Movies, Box Office, Godzilla, Godzilla Minus Zero
