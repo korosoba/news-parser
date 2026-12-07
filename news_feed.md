@@ -1,3 +1,377 @@
+# Spider-Man: Beyond The Spider-Verse Trailer Breakdown - Every Scene & Secret Explained
+
+Superheroes, Spider-Man: Beyond the Spider-Verse, Spider-Verse, Spider-Man
+
+Mon, 07 Dec 2026 09:45:58 GMT
+
+https://screenrant.com/spider-man-beyond-the-spider-verse-trailer-breakdown/
+
+The brilliant first trailer for Spider-Man: Beyond the Spider-Verse is finally here ahead of its 2027 release, and here's everything we learned.
+---------
+
+# All 4 Seasons Of Alan Tudyk's Best Sci-Fi Role Since Firefly Are Perfect From Start To Finish
+
+TV, Masked Recs
+
+Mon, 07 Dec 2026 09:00:19 GMT
+
+https://screenrant.com/resident-alien-alan-tudyk-best-sci-fi-role-firefly/
+
+With offbeat warmth and surprising emotional depth, Alan Tudyk anchors a small town comedy with inventive sci fi plotting and cultural insight.
+---------
+
+# 5 Best New Paramount+ Series To Binge-Watch This Week (December 7–11, 2026)
+
+Streaming TV, Paramount Plus, What to Watch on Paramount+
+
+Mon, 07 Dec 2026 09:00:19 GMT
+
+https://screenrant.com/best-new-paramount-plus-shows-to-watch-week-december-7-11-2026/
+
+New shows to watch on Paramount+ this week: The Elite: Army Rangers, Who the Hell Is Hamish?, Yellowjackets, Dexter: Resurrection, and Tulsa King.
+---------
+
+# Harry Potter Fans Shouldn’t Get Their Hopes Up About Rowling’s New Ilvermorny Book
+
+Books, Harry Potter, J.K. Rowling
+
+Mon, 07 Dec 2026 09:00:19 GMT
+
+https://screenrant.com/rowling-harry-potter-ilvermorny-book-rumors/
+
+Rumors have recently been circulating about a potential new J.K. Rowling Harry Potter book set in the US-based Ilvermorny school.
+---------
+
+# Miles Morales Collapses The Marvel Multiverse In New Spider-Man: Beyond The Spider-Verse Look
+
+Movies, Spider-Man: Beyond the Spider-Verse, Spider-Verse, Marvel Cinematic Universe, Spider-Man
+
+Mon, 07 Dec 2026 08:04:24 GMT
+
+https://screenrant.com/spider-man-beyond-the-spider-verse-official-trailer/
+
+The first official Spider-Man: Beyond the Spider-Verse trailer has finally been released by Sony, showing Miles Morales' upcoming trilogy finale.
+---------
+
+# Check Out This Iconic Crime Series Before Netflix Adapts The Next Book
+
+Books, Masked Recs, Dept. Q
+
+Mon, 07 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/dept-q-jussi-adler-olsen-netflix/
+
+Netflix is known for incredible literary adaptations, and this nine-episode crime show is a hidden gem audiences must watch before season 2.
+---------
+
+# Elden Ring's Malenia & Radahn Are Back In New December Collection
+
+Gaming, Elden Ring, Triple-A Games, PC
+
+Mon, 07 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/elden-ring-magnet-mascot-collection-december-2026/
+
+Malenia, Starscourge Radahn, and several other iconic Elden Ring characters are making an official comeback with a new collection this December.
+---------
+
+# HBO's 93-Episode Dark Fantasy Adaptation Is So Good, It Has 6 Different Spinoffs
+
+TV, Masked Recs
+
+Mon, 07 Dec 2026 07:45:19 GMT
+
+https://screenrant.com/tales-from-the-crypt-hbo-series-many-spinoffs/
+
+HBO's dark fantasy series adapted an intriguing concept, creating one of the most unique and suspenseful franchises among movies and TV.
+---------
+
+# Disney+'s 12-Episode Sci-Fi Masterpiece Is Officially The Perfect Binge This Week
+
+Streaming TV, Masked Recs
+
+Mon, 07 Dec 2026 07:30:19 GMT
+
+https://screenrant.com/loki-binge-before-avengers-doomsday/
+
+There's no better time to watch Disney+'s 12-episode, two-season masterpiece time-travel sci-fi series. Its sequel is coming very soon.
+---------
+
+# Steam Drops 3 Free Games To Kickstart Your Monday (December 7)
+
+Gaming, Steam
+
+Mon, 07 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/steam-free-games-play-weekend-december-7/
+
+Steam continues to add exciting free games to its already extensive roster, and there are a few that could make the perfect start to the week.
+---------
+
+# The Walking Dead Star Confirms Surprise Role in GTA 6: 'Yes, That Was Me'
+
+Games, The Walking Dead, Grand Theft Auto 6
+
+Mon, 07 Dec 2026 04:58:28 GMT
+
+https://www.cbr.com/grand-theft-auto-gta-6-emily-kinney-role/
+
+The Walking Dead fans will hear a very familiar voice when playing Grand Theft Auto 6.
+---------
+
+# Star Trek's Nyota Uhura Officially Met Martin Luther King in This Special One-Shot Story
+
+Comics, Star Trek
+
+Mon, 07 Dec 2026 04:56:35 GMT
+
+https://www.cbr.com/star-trek-nyota-uhura-martin-luther-king/
+
+Earlier this year, Star Trek celebrated Black History Month by having Nyota Uhura officially meet Martin Luther King in a bold alternate reality story
+---------
+
+# 10 Greatest '80s Anime Series, Ranked Once and for All
+
+Anime, Fist of the North Star, Legend Of The Galactic Heroes
+
+Mon, 07 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/best-80s-anime-series-ranked-list/
+
+These legendary '80s anime became classics that shaped an entire generation's passions and continue to influence new releases decades later.
+---------
+
+# Animal Crossing Meets Frieren in New Cozy Fantasy RPG Coming January 2027
+
+Anime, Frieren: Beyond Journey's End, Animal Crossing
+
+Mon, 07 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/hawthorn-animal-crossing-frieren-cozy-fantasy-rpg-release-date/
+
+Fans of Animal Crossing-style cozy experiences and slow-paced fantasy epics like Frieren: Beyond Journey's End have a new game to look forward to soon
+---------
+
+# The History of Calvin and Hobbes Author Bill Watterson, Explained
+
+Comics, Calvin and Hobbes
+
+Mon, 07 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/the-history-of-calvin-and-hobbes-author-explained/
+
+Calvin and Hobbes was one of the most groundbreaking strips of all time, and its history is just as fascinating as its creator, Bill Watterson.
+---------
+
+# Jeffrey Dean Morgan's 8-Part Prime Video Show Gets Almost Everything Right
+
+TV, Sterling Point, Drama, Prime Video
+
+Mon, 07 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/prime-video-jeffrey-dean-morgan-sterling-point-mystery-drama/
+
+Megan Park's new coming-of-age mystery drama, Sterling Point, is one of the genre's best and features some career-best performances.
+---------
+
+# 7 Cult Classic '80s Games That Never Went Mainstream
+
+Games, retro games
+
+Mon, 07 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/best-1980s-games-deserved-more-fans-list/
+
+Some '80s games, like Ultima, have sadly been forgotten over time.
+---------
+
+# 7 Masterpiece Shrek Games, Ranked
+
+Games, Shrek
+
+Mon, 07 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/masterpiece-shrek-games-ranked/
+
+From swamp brawls to kart chaos, these are the greatest Shrek games to ever come forth from the swamp and onto consoles.
+---------
+
+# 7 Biggest Anime Letdowns of 2026
+
+Anime, Rent-A-Girlfriend, Fist Of The North Star
+
+Mon, 07 Dec 2026 03:30:11 GMT
+
+https://www.cbr.com/biggest-anime-letdowns-2026-list/
+
+2026 has been a breakout year for anime, but titles like Hell Mode, Dead Account, and Red River are all frustrating disappointments.
+---------
+
+# Netflix's Scooby-Doo Star Refused to Give Up on Daphne Role After Being Told She Was 'Too Old'
+
+TV, Scooby-Doo, Scooby-Doo: Origins
+
+Mon, 07 Dec 2026 03:03:50 GMT
+
+https://www.cbr.com/mckenna-grace-scooby-doo-daphne-role/
+
+Mckenna Grace was repeatedly denied for the role of Daphne in the Scooby-Doo reboot before  ultimately landing the role.
+---------
+
+# ‘Band of Brothers’ Fans Officially Have a New World War II Series to Stream
+
+TV News, Netflix, Band of Brothers, World War II, Josh Brolin
+
+Mon, 07 Dec 2026 10:00:12 GMT
+
+https://collider.com/josh-brolin-world-war-ii-behind-enemy-lines-streaming-netflix-december-2026/
+
+Netflix's new four-part documentary World War II: Behind Enemy Lines, narrated by Josh Brolin, revisits the history of the 101st Airborne Division.
+---------
+
+# Forget ‘Landman,’ Billy Bob Thornton’s 135-Minute Thriller 'Sling Blade' Is His Greatest Masterclass
+
+Movie Features, Billy Bob Thornton, Thriller, Sling Blade, Dwight Yoakam
+
+Mon, 07 Dec 2026 05:14:12 GMT
+
+https://collider.com/billy-bob-thornton-sling-blade-streaming-december-2026/
+
+The 1996 Southern thriller, written, directed by and starring Billy Bob Thornton, was his breakthrough, and is now streaming on Red Coral Universe.
+---------
+
+# Forget Bond, This 4-Season Spy Drama Is Even Better Than Its Modern Remake
+
+TV Features, The Man from U.N.C.L.E., NBC, Action, Drama
+
+Mon, 07 Dec 2026 04:59:12 GMT
+
+https://collider.com/the-man-from-uncle-tv-show-better-than-movie-remake/
+
+The 1960s spy series The Man from U.N.C.L.E. was a family-friendly answer to James Bond that set the standard for espionage thrillers on TV.
+---------
+
+# 10 Elite Thriller Books That Are Perfect From Start to Finish
+
+Books and Comics, Thriller, Books, Gillian Flynn, Thomas Harris
+
+Mon, 07 Dec 2026 04:48:12 GMT
+
+https://collider.com/elite-thriller-books-perfect/
+
+For readers who love suspense that gets under their skin, these novels deliver tension, from The Spy Who Came in from the Cold to Gone Girl.
+---------
+
+# 5 Greatest HBO Miniseries That Are Worth Watching Over and Over, Ranked
+
+TV, HBO, TV Miniseries, Band of Brothers, Chernobyl
+
+Mon, 07 Dec 2026 04:22:12 GMT
+
+https://collider.com/best-hbo-miniseries-worth-watching-over-and-over-ranked/
+
+From the war masterpiece Band of Brothers to the crime drama The Night Of, these HBO miniseries are absolutely worth returning to for a rewatch.
+---------
+
+# 21 Years Later, This War Drama Is a Forgotten Christmas Masterpiece
+
+Movie Features, Joyeux Noël, Christmas Movies, Daniel Brühl, Diane Kruger
+
+Mon, 07 Dec 2026 04:19:12 GMT
+
+https://collider.com/joyeaux-noel-christmas-war-movie-streaming-free-tubi-december-2026/
+
+The 2005 war drama Joyeux Noël,' currently streaming on Tubi, is a forgotten Christmas classic starring Diane Kruger and Daniel Brühl.
+---------
+
+# Netflix’s 7-Episode Fantasy Remake Could Beat the Live-Action Series at Its Own Game
+
+TV Features, One Piece, The One Piece, Netflix
+
+Mon, 07 Dec 2026 03:29:12 GMT
+
+https://collider.com/netflix-the-one-piece-fantasy-remake-story-compression/
+
+Next year, Netflix will release The One Piece, which takes a unique approach to adapting the iconic anime.
+---------
+
+# ’Tracker’s Thrilling Mid-Season Finale Nearly Kills Colter Shaw | Review
+
+TV Reviews, Tracker, Justin Hartley, CBS, Action
+
+Mon, 07 Dec 2026 03:00:22 GMT
+
+https://collider.com/tracker-season-4-episode-9-recap-review/
+
+Tracker reaches a thrilling mid-season conclusion that takes Colter Shaw to the very brink before a well-earned break for the rewardist.
+---------
+
+# 10 Most Lovable MCU Characters of All Time, Ranked
+
+Movie, MCU, Marvel, Iron Man, Black Widow
+
+Mon, 07 Dec 2026 02:23:12 GMT
+
+https://collider.com/mcu-characters-immediately-loved/
+
+Natasha Romanoff, Mantis, Groot, Bucky Barnes, and more make up our list of MCU characters who immediately won us over.
+---------
+
+# The 8 Best Conspiracy Thriller Shows of All Time, Ranked
+
+TV, Thriller, True Detective, Severance, Mr. Robot
+
+Mon, 07 Dec 2026 02:22:12 GMT
+
+https://collider.com/best-conspiracy-thriller-shows-ranked/
+
+From decades-old gems like The Prisoner to modern masterpieces like Severance, these conspiracy thrillers are the very best that television has seen.
+---------
+
+# 33 Years Later, ’Calvin and Hobbes’s Wisest Quote on Mortality Remains Unbeaten
+
+Features, Calvin and Hobbes, comics, Comedy
+
+Mon, 07 Dec 2026 03:32:52 GMT
+
+https://movieweb.com/calvin-hobbes-best-quote-mortality/
+
+'Calvin and Hobbes' isn't afraid to reflect on the nature of life, and one of Calvin's greatest quotes gets philosophical and terribly sad.
+---------
+
+# Netflix's $790 Million Fantasy Action Epic Officially Sets New Long-Awaited Deluxe Release
+
+Movie News, Demon Slayer: Kimetsu no Yaiba, Netflix, Anime
+
+Mon, 07 Dec 2026 02:44:22 GMT
+
+https://movieweb.com/demon-slayer-movie-home-release/
+
+Fans can finally enjoy this animated theatrical adventure entirely on their own terms.
+---------
+
+# 'Lord of the Rings': All 9 Members of the Fellowship, Ranked by Intelligence
+
+Features, The Lord of the Rings: The Fellowship of the Ring, The Lord of the Rings, Fantasy
+
+Mon, 07 Dec 2026 02:00:17 GMT
+
+https://movieweb.com/lord-of-the-rings-fellowship-intelligence/
+
+The nine members of the Fellowship of the Ring were charged with bringing the One Ring to Mordor, and they each brought their own strengths.
+---------
+
+# Scarlett Johansson's (Very) R-Rated Thriller on Netflix Deserves a Second Chance
+
+Features, Don Jon, Scarlett Johansson, Netflix, Thriller
+
+Mon, 07 Dec 2026 01:30:16 GMT
+
+https://movieweb.com/don-jon-scarlett-johansson-streaming-recommendation/
+
+If you're looking for something outside Netflix's usual romantic comedy lineup, this 90-minute movie is worth a look.
+---------
+
 # The Matrix Sequels Have Nothing On Netflix's Mind-Bending 24-Episode Sci-Fi Series
 
 Classic TV, Masked Recs
