@@ -1,3 +1,443 @@
+# God Of War Is Officially Bringing Kratos And Atreus Back For New 2027 Game
+
+Gaming, God of War, PC
+
+Wed, 09 Dec 2026 06:00:18 GMT
+
+https://screenrant.com/god-of-war-board-game-2027-kratos-atreus-return/
+
+Kratos and Atreus are being reunited one more time for a brand-new, official God of War game releasing in 2027
+---------
+
+# Fallout 5 Official Setting Leaves Gamers Split
+
+Gaming, Fallout 5, Fallout
+
+Wed, 09 Dec 2026 05:30:18 GMT
+
+https://screenrant.com/fallout-5-setting-gamer-hopes-fears/
+
+Fallout 5 might still be years away at this point, but that hasn't stopped fans debating exactly where the next game might take us.
+---------
+
+# Game Of Thrones Unveils Official New Aegon's Conquest Release Ahead Of Theatrical Debut
+
+Gaming, Game of Thrones, Game of Thrones: Conquest, Aegon's Conquest, House of the Dragon, PC, Game Of Thrones
+
+Wed, 09 Dec 2026 05:00:18 GMT
+
+https://screenrant.com/game-of-thrones-aegons-conquest-december-arc-update/
+
+Aegon's Conquest is one of the most highly anticipated Game of Thrones releases of all time, but fans won't have to wait until 2029.
+---------
+
+# One Of Netflix's Best Sci-Fi Shows Of The Decade Is Officially Returning For Season 2
+
+Streaming TV, Masked Recs
+
+Wed, 09 Dec 2026 04:50:51 GMT
+
+https://screenrant.com/3-body-problem-netflix-season-2-return-january-2027/
+
+One of the greatest science fiction TV series of the decade on Netflix’s massive catalog is all set to return for another season in January 2027.
+---------
+
+# Desperate Housewives Ending, Explained
+
+Classic TV, Desperate Housewives
+
+Wed, 09 Dec 2026 04:15:18 GMT
+
+https://screenrant.com/desperate-housewives-ending-explained/
+
+After a dramatic eight seasons, the popular drama TV Desperate Housewives has a memorable series finale that lives up to the show's quality.
+---------
+
+# Attack On Titan's Official Return Met With Mixed Reviews
+
+Gaming, Attack on Titan, Attack on Titan 3, PC
+
+Wed, 09 Dec 2026 04:00:18 GMT
+
+https://screenrant.com/attack-on-titan-3-review-roundup/
+
+Despite the original series garnering critical acclaim, Attack on Titan's latest project has been met with mixed reviews from critics and fans alike.
+---------
+
+# 5 Christmas Movie Villains Who Actually Had A Point, Including Scrooge & The Grinch
+
+Movies, Christmas, How The Grinch Stole Christmas
+
+Wed, 09 Dec 2026 04:00:18 GMT
+
+https://screenrant.com/christmas-movie-villains-who-were-actually-right/
+
+These Christmas movie villains took things too far, but their complaints about holiday cheer and the people spreading it weren’t entirely wrong.
+---------
+
+# GTA 6: Three Easiest Trading Card Sets For “Don’t Touch My Deck”
+
+Gaming, Grand Theft Auto 6, PC
+
+Wed, 09 Dec 2026 03:58:05 GMT
+
+https://screenrant.com/gta-6-dont-touch-my-deck-trophy/
+
+If you're looking to find the easiest trading card sets in GTA 6, there are three pretty straightforward decks for the Don't Touch My Deck trophy.
+---------
+
+# Netflix's 6-Episode Sci-Fi Series Successfully Adapts One Of The Greatest Graphic Novels Of All Time
+
+Streaming TV, Masked Recs
+
+Wed, 09 Dec 2026 03:45:23 GMT
+
+https://screenrant.com/the-eternaut-netflix-sci-fi-graphic-novel-adaptation/
+
+Netflix is the streaming home of a six-episode sci-fi TV series that successfully manages to adapt one of the greatest graphic novels of all time.
+---------
+
+# Power Ending Explained: Why Tariq Killed Ghost
+
+Classic TV, Power
+
+Wed, 09 Dec 2026 03:36:18 GMT
+
+https://screenrant.com/power-season-6-ending-explained/
+
+After six acclaimed seasons, Power came to an end in 2020 by resolving its season-long whodunit premise. But why did Tariq kill Ghost in the finale?
+---------
+
+# Grand Theft Auto 6 Is Now Officially Playable Without a Console
+
+Games, Grand Theft Auto 6, Grand Theft Auto
+
+Wed, 09 Dec 2026 04:56:57 GMT
+
+https://www.cbr.com/gta-grand-theft-auto-6-no-console/
+
+As modern gaming tech continues to evolve, a physical console is no longer required to play GTA 6.
+---------
+
+# Legendary Space Opera Finally Heads to Steam 1 Year After Launch
+
+Games, Steam, Sci-Fi
+
+Wed, 09 Dec 2026 04:55:11 GMT
+
+https://www.cbr.com/foundation-galactic-frontier-steam-new-release-space-opera/
+
+The Foundation series is back with a new story now that Galactic Frontier is available on Steam.
+---------
+
+# Rescued Looney Tunes Movie With 95% RT Score Sets Streaming Release Date
+
+Movies, Coyote Vs. Acme, Looney Tunes
+
+Wed, 09 Dec 2026 04:49:50 GMT
+
+https://www.cbr.com/coyote-vs-acme-paramount-plus-streaming-release-date/
+
+The highly acclaimed Looney Tunes movie that Warner Bros. almost flushed away is now coming to streaming.
+---------
+
+# Most Unwatchable Superhero Anime of All Time, Ranked
+
+Anime, Zetman, Innovation, Marvel
+
+Wed, 09 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/most-unwatchable-superhero-anime-all-time-ranked/
+
+These superhero anime fail to live up to the exciting potential of the genre.
+---------
+
+# Jesse Eisenberg Says He Owes the Internet Nothing After Lex Luthor Death Threats
+
+Movies, Batman v Superman: Dawn of Justice, Lex Luthor, jesse eisenberg
+
+Wed, 09 Dec 2026 04:30:28 GMT
+
+https://www.cbr.com/jesse-eisenberg-lex-luthor-role-death-threats/
+
+Jesse Eisenberg says he owes the internet fans nothing after the harsh things they said about his Lex Luthor casting.
+---------
+
+# Netflix's 6-Part Psychological Thriller Is the Perfect Weekend Binge
+
+TV, Unchosen, Netflix, Thriller
+
+Wed, 09 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/netflix-unchosen-perfect-weekend-binge/
+
+Netflix's 6-part psychological thriller Unchosen is a captivating, character-driven story and the perfect weekend binge.
+---------
+
+# 10 Creepiest Calvin and Hobbes Comic Strips, Ranked
+
+Comics, Calvin and Hobbes
+
+Wed, 09 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/creepiest-calvin-and-hobbes-comic-strips-ranked/
+
+Calvin and Hobbes comics inspire laughter, sadness, compassion, and critical thought. They also present some wonderfully creepy material.
+---------
+
+# 5 JRPGs With Job Systems That Reward Experimentation
+
+Games, JRPG, Role Playing Game, Final Fantasy, Nintendo
+
+Wed, 09 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/jrpgs-job-systems-reward-experimentation/
+
+Experimentation is one of the most rewarding parts of JRPGs, and these games more than encourage it with their job systems.
+---------
+
+# Robert Downey Jr. Teases Doctor Doom & Sue Storm's "History" in Avengers: Doomsday
+
+Movies, Avengers: Doomsday, MCU, Fantastic Four
+
+Wed, 09 Dec 2026 04:00:11 GMT
+
+https://www.cbr.com/avengers-doomsday-doctor-doom-sue-storm-reed-richards-history-mcu/
+
+There might be a closer connection between Doctor Doom and Sue Storm than we thought in Avengers: Doomsday.
+---------
+
+# 5 Hardest Strategy RPGs of the 2020s
+
+Games, RPG, Strategy, Video Games
+
+Wed, 09 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/hardest-strategy-rpgs-of-the-2020s/
+
+Strategy role-playing games are some of the most challenging yet rewarding types of games for a modern gamer.
+---------
+
+# Sorry, Batman Fans, Robert Pattinson's Best Work Is in a Netflix Thriller You Skipped
+
+Movie, Robert Pattinson, The Batman, The Devil All The Time, Tom Holland
+
+Wed, 09 Dec 2026 05:34:12 GMT
+
+https://collider.com/netflix-thriller-the-devil-all-the-time-best-robert-pattinson-performance/
+
+Robert Pattinson stars in Netflix’s The Devil All the Time as a villainous preacher in a performance of a lifetime.
+---------
+
+# 10 Best Action Books of 2026, Ranked
+
+Books and Comics, Action, Lee Child, Reacher, Michael Connelly
+
+Wed, 09 Dec 2026 05:27:12 GMT
+
+https://collider.com/best-action-books-2026-ranked/
+
+From Andrew and Lee Child's Chain Reaction to Kim Sherwood's Hurricane Room, here are the best action books of 2026.
+---------
+
+# This 1 Line Completely Reframes the Way We Read Bram Stoker’s ‘Dracula’
+
+Books and Comics, Books, Horror, Bram Stoker's Dracula, Bram Stoker
+
+Wed, 09 Dec 2026 05:07:12 GMT
+
+https://collider.com/dracula-bram-stoker-one-line-changes-everything/
+
+Dracula is a seminal work of literature, but while you might think you know everything about it, one line by Van Helsing reframes the entire story.
+---------
+
+# This Bold, Trippy Sci-Fi Thriller From the ’80s Did ‘Mickey 17’ First
+
+Movie Features, Anna to the Infinite Power, Bong Joon Ho, Mickey 17, Robert Pattinson
+
+Wed, 09 Dec 2026 04:19:12 GMT
+
+https://collider.com/anna-to-the-infinite-power-scifi-cloning-mickey-17/
+
+Robert Wiemer's Anna to the Infinite Power took on the perils of human cloning 40 years before Bong Joon Ho's Mickey 17.
+---------
+
+# TV’s Most Offensive Sitcom Is Officially a 500-Day Streaming Juggernaut
+
+TV News, South Park, Paramount Plus, Streaming, Sitcom
+
+Wed, 09 Dec 2026 02:45:12 GMT
+
+https://collider.com/south-park-streaming-milestone-500-days-paramount-plus-december-2026/
+
+South Park hits 500 days in Paramount+'s U.S. Top 10 as the hit animated comedy returns to HBO Max with all 29 seasons.
+---------
+
+# Alan Ritchson’s 4-Part Series Is Officially Impossible to Beat
+
+TV News, Alan Ritchson, Reacher, Action, Prime Video
+
+Wed, 09 Dec 2026 02:30:12 GMT
+
+https://collider.com/reacher-streaming-milestone-100-days-prime-video-december-2026/
+
+Alan Ritchson's Reacher surpasses 100 days in Prime Video's U.S. Top 10, nearly three months after Season 4, as Season 5 takes shape.
+---------
+
+# Jason Statham’s $1.5 Billion Action Blockbuster Officially Returns to Streaming
+
+Movie News, Furious 7, Jason Statham, STARZ, Streaming
+
+Wed, 09 Dec 2026 02:15:12 GMT
+
+https://collider.com/jason-statham-furious-7-streaming-on-starz-december-2026/
+
+A $1.5 billion blockbuster starring Jason Statham has become the latest title added to Starz. Read on for more.
+---------
+
+# ’Star Trek’s 22-Episode Sequel Series Just Complicated Kirk’s Timeline
+
+TV Features, Star Trek: The Original Series, Star Trek: Strange New Worlds, Star Trek: The Animated Series, Paramount Plus
+
+Wed, 09 Dec 2026 02:12:12 GMT
+
+https://collider.com/star-trek-the-animated-series-kirk-timeline-strange-new-worlds/
+
+Throughout Star Trek: The Original Series and Star Trek: Strange New Worlds, Jim Kirk’s crew remained fairly steady…until now
+---------
+
+# Billy Bob Thornton’s Psychological Crime Thriller Officially Returns to Streaming
+
+Movie Features, Bandits, Bruce Willis, Cate Blanchett, Billy Bob Thornton
+
+Wed, 09 Dec 2026 02:12:12 GMT
+
+https://collider.com/billy-bob-thornton-landman-bandits-crime-thriller-streaming-free-tubi-december-2026/
+
+In 2001's Bandits, now streaming on Tubi, Billy Bob Thornton joined up with Bruce Willis and Cate Blanchett to craft an Ocean's Eleven-style heist.
+---------
+
+# Netflix’s 2-Part Crime Thriller Is Officially the Most-Watched Series on Streaming Right Now
+
+TV News, Thriller, Crime, The Hunting Wives, Netflix
+
+Wed, 09 Dec 2026 02:00:12 GMT
+
+https://collider.com/the-hunting-wives-season-2-netflix-streaming-charts-december-2026/
+
+Both seasons of The Hunting Wives have returned to Netflix's U.S. Top 10, with the second season racking up 32 million hours watched in four days.
+---------
+
+# 10 Classic Sci-Fi Books That Haven't Aged Well
+
+TV Lists, Sci-Fi
+
+Wed, 09 Dec 2026 03:00:27 GMT
+
+https://movieweb.com/classic-sci-fi-books-aged-poorly/
+
+Frank Herbert's 'Dune' is still a classic that has stood the test of time, but these science-fiction books have dated technology and characters.
+---------
+
+# Godzilla’s Monsterverse Officially Replaces Ghidorah After 7 Years
+
+Features, Godzilla x Kong: Supernova, Godzilla
+
+Wed, 09 Dec 2026 02:00:17 GMT
+
+https://movieweb.com/godzilla-monsterverse-ghidorah-replacement/
+
+'Godzilla X Kong: Supernova' introduces an element to the Monsterverse that was conspicuously absent in the previous 'Godzilla X Kong' installment.
+---------
+
+# 10 Best Frank Miller Comic Book Runs
+
+Movie Lists, Frank Miller, Superhero, 300, Sin City
+
+Wed, 09 Dec 2026 01:00:17 GMT
+
+https://movieweb.com/best-frank-miller-comics/
+
+From his work on Batman and Daredevil to original titles like '300' and 'Sin City,' Frank Miller redefined comics forever.
+---------
+
+# Denzel Washington Takes on ‘Watchmen’ Icon in New Crime Thriller From ‘Mission: Impossible’ Director
+
+Movie News, Patrick Wilson, Denzel Washington, Thriller, Amazon
+
+Wed, 09 Dec 2026 00:30:33 GMT
+
+https://movieweb.com/compassionate-release-adds-patrick-wilson/
+
+Christopher McQuarrie's new thriller is rapidly coming together.
+---------
+
+# Jon Bernthal's Record-Breaking Blockbuster Makes Box Office Comeback in 2,000+ Theaters
+
+Movie News, Spider-Man: Brand New Day, Spider-Man, Box Office Milestones, Superhero, Jon Bernthal
+
+Wed, 09 Dec 2026 00:30:16 GMT
+
+https://movieweb.com/spider-man-brand-new-day-december-2026-box-office/
+
+Jon Bernthal’s biggest blockbuster of 2026 just shocked the charts with a massive rebound.
+---------
+
+# Fox's 5-Part Sci-Fi Deserved To Be as Big as 'The X-Files'
+
+Features, Fringe, The X-Files, Sci-Fi, Comparison Recommendation
+
+Wed, 09 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/fringe-x-files-comparison/
+
+The cases are just as intense and engrossing, and the show even has its own distinct mythology that rivals 'The X-Files'.
+---------
+
+# Netflix's Action Masterpiece Officially Confirms 4 Marvel Stars for Season 2
+
+TV News, Blue Eye Samurai, Netflix, Anime
+
+Tue, 08 Dec 2026 23:56:23 GMT
+
+https://movieweb.com/netflix-blue-eye-samurai-season-2/
+
+A gripping revenge story continues in this animated epic.
+---------
+
+# Al Pacino's R-Rated '90s Cult Classic Officially Sets Historical New Release 27 Years Later
+
+Movie News, Any Given Sunday, Al Pacino, Blu-ray, Drama, Sports
+
+Tue, 08 Dec 2026 23:30:16 GMT
+
+https://movieweb.com/any-given-sunday-blu-ray-release/
+
+The movie capped off an impressive decade of standout releases for the Hollywood icon.
+---------
+
+# Netflix's New Fantasy Epic Brings Classic Villain to Life With 182-Year-Old Inspiration
+
+Movie News, Netflix, Narnia: The Magician's Nephew, Fantasy, Emma Mackey
+
+Tue, 08 Dec 2026 23:09:22 GMT
+
+https://movieweb.com/narnia-netflix-white-witch-costume/
+
+Oscar-winning costume designer Jacqueline Durran revealed that a classic fairy tale inspired the look of Emma Mackey's White Witch.
+---------
+
+# 'Harry Potter’s Book Accurate Version of Cut Movie Character Compared to J.K. Rowling's Old Concept Art
+
+Features, Harry Potter, Fantasy
+
+Tue, 08 Dec 2026 22:30:18 GMT
+
+https://movieweb.com/harry-potter-remake-peeves-book-accurate/
+
+The 'Harry Potter' remake is introducing Peeves the Poltergeist, and his design has a connection to J.K. Rowling's old concept art.
+---------
+
 # Spider-Man Beyond The Spider-Verse Trailer Sets Global View Record
 
 Movies, Spider-Man: Beyond the Spider-Verse, Spider-Verse, Spider-Man, Marvel Cinematic Universe
