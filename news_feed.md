@@ -1,3 +1,443 @@
+# Netflix’s Black Doves’ Season 3 Fate Officially Revealed
+
+TV, Black Doves
+
+Thu, 10 Dec 2026 09:01:08 GMT
+
+https://screenrant.com/netflix-black-doves-season-3-renewal/
+
+Netflix officially decided the fate of the Keira Knightley thriller Black Doves' third season after season 2 landed on the streaming giant.
+---------
+
+# 7 ‘90s Sci-Fi Books That Predicted The Future
+
+Books, Sci-Fi
+
+Thu, 10 Dec 2026 09:00:19 GMT
+
+https://screenrant.com/90s-sci-fi-books-predict-the-future/
+
+Science fiction has always predicted the future more than readers would like to admit, and these '90s books had a window into modern society.
+---------
+
+# All Signs In GTA 6 Point To A GTA 4 Remake In 2028
+
+Gaming, Grand Theft Auto 6, PC, Grand Theft Auto 4
+
+Thu, 10 Dec 2026 09:00:19 GMT
+
+https://screenrant.com/gta-6-liberty-city-platypus-ship-street-trash-gta-4-remake/
+
+Grand Theft Auto 6 players have found several hints at a return to Liberty City for GTA 4's 20th anniversary, with signs pointing to a full remake.
+---------
+
+# Major MCU Disney+ Hero Seemingly Confirmed For Avengers: Doomsday Return After 3 Years Absence
+
+Movies, Avengers: Doomsday, The Avengers, Marvel Cinematic Universe
+
+Thu, 10 Dec 2026 08:26:02 GMT
+
+https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return/
+
+As Avengers: Doomsday opens this month, another beloved Marvel Cinematic Universe superhero has been seemingly confirmed to return for the film.
+---------
+
+# Melissa McCarthy & Clive Owen Shine In Netflix’s Mostly Unnecessary JonBenét Ramsey Series | Review
+
+Streaming TV, The Murder of JonBenét Ramsey
+
+Thu, 10 Dec 2026 08:01:20 GMT
+
+https://screenrant.com/the-murder-of-jonbenet-ramsey-netflix-review/
+
+Netflix's miniseries on JonBenét Ramsey's case offers a stellar bunch of performances, even though it's unclear in its perspectives.
+---------
+
+# Pokémon Evergreen Takes Players Back To Kanto January 10, 2027
+
+Gaming, Pokemon, PC, Nintendo
+
+Thu, 10 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/pokemon-evergreen-kanto-new-romhack-january-2027/
+
+Pokémon fans who love all things Kanto should definitely check out the upcoming Pokémon Evergreen.
+---------
+
+# HBO’s 6-Part Crime Thriller Masterpiece Is Not An Easy Binge, But It’s Worth Every Minute
+
+Streaming TV, Masked Recs
+
+Thu, 10 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/hbo-we-own-this-city-crime-thriller-masterpiece-worth-binge-watch/
+
+HBO’s We Own This City delivers a devastating yet binge-worthy exploration of police corruption through 6 episodes of exceptional crime storytelling.
+---------
+
+# Game Of Thrones Is Officially Replacing Jon Snow In War For Westeros
+
+Gaming, Game of Thrones, Game of Thrones: War for Westeros, PC
+
+Thu, 10 Dec 2026 07:30:18 GMT
+
+https://screenrant.com/game-of-thrones-war-for-westeros-jon-snow-character-replaced/
+
+Jon Snow fans should prepare themselves, as the upcoming War for Westeros is replacing him with a brand-new protagonist.
+---------
+
+# Prime Video’s 40-Episode Dystopian Sci-Fi Thriller Reinvents Chris Evans’ Movie Masterpiece
+
+Streaming TV, Masked Recs
+
+Thu, 10 Dec 2026 07:15:18 GMT
+
+https://screenrant.com/prime-video-snowpiercer-dystopian-sci-fi-reinvents-chris-evans-movie/
+
+Prime Video’s 40-episode Snowpiercer brilliantly expands the dystopian universe of Bong Joon Ho’s acclaimed sci-fi movie starring Chris Evans.
+---------
+
+# Star Trek: Rediscovered Officially Returns To The Deep Space Nine Era This Month
+
+Gaming, Star Trek, Star Trek: Deep Space Nine, PC
+
+Thu, 10 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/star-trek-deep-space-nine-rediscovered/
+
+Star Trek is officially returning to the DS9 era this December, with a new release celebrating one of the most important periods in franchise history.
+---------
+
+# The Murder of JonBenét Ramsey Review: Melissa McCarthy Elevates Netflix’s Uneven True Crime Drama
+
+TV, The Murder of JonBenét Ramsey
+
+Thu, 10 Dec 2026 08:00:11 GMT
+
+https://www.cbr.com/the-murder-of-jonbenet-ramsey-review/
+
+The series revisits JonBenét Ramsey’s 1996 murder in Boulder, tracing how two detectives came to radically different conclusions about the same case.
+---------
+
+# The Most Hilarious Far Side Comics from 1981, Ranked
+
+Comics, The Far Side
+
+Thu, 10 Dec 2026 04:58:25 GMT
+
+https://www.cbr.com/funniest-far-side-comics-from-1981-ranked/
+
+1981 was a terrific year for The Far Side, with comics about dogs, car wash monsters, and much more.
+---------
+
+# Star Trek: The Next Generation Star Plots Picard-Style Return for 40th Anniversary
+
+TV, Star Trek, Star Trek: The Next Generation
+
+Thu, 10 Dec 2026 04:57:37 GMT
+
+https://www.cbr.com/star-trek-captain-worf-update/
+
+The 40th anniversary of Star Trek: The Next Generation would be the perfect time for the next Picard-style spinoff.
+---------
+
+# Legendary Cartoon Network Anime Officially Returns With All 26 Episodes
+
+Anime, Cartoon Network
+
+Thu, 10 Dec 2026 04:55:11 GMT
+
+https://www.cbr.com/cartoon-network-big-o-complete-series-blu-ray-release/
+
+One of the most beloved anime from Cartoon Network's Toonami block is returning with a new Blu-ray release.
+---------
+
+# 10 Game Boy Games Remembered as Classics That Are Unplayable Today
+
+Games, Nintendo, retro games
+
+Thu, 10 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/game-boy-games-unplayable-today-list/
+
+Gamers have fond memories of Game Boy games like Pokémon Red and Blue, but these titles are hard to return to today.
+---------
+
+# 10 Best Comic Strips You Can Read Online (& Where)
+
+Comics, comic strips
+
+Thu, 10 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/best-comic-strips-you-can-read-online-where-to-read/
+
+Newspapers are no longer as available as they were a few decades ago, but comic strips are always available if you know where to find them.
+---------
+
+# 10 RPGs So Good They Deserve a Perfect Score
+
+Games, RPG, Persona 5
+
+Thu, 10 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/perfect-rpgs-no-notes-ranked-list/
+
+The best RPGs, like Persona 5 and Baldur's Gate 3, deserve a 10/10 by any metric.
+---------
+
+# 17 Years Later, Scar's Best Fullmetal Alchemist Line Hits Harder Than Ever
+
+Anime, Fullmetal Alchemist: Brotherhood, Innovation
+
+Thu, 10 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/scar-best-fullmetal-alchemist-quote/
+
+Fullmetal Alchemist: Brotherhood tells entire stories through its greatest quotes, and Scar delivers a banger
+---------
+
+# Every Game At Day of the Devs: Game Awards Edition 2026
+
+Games, the game awards, Video Games
+
+Thu, 10 Dec 2026 03:30:12 GMT
+
+https://www.cbr.com/day-of-the-devs-game-awards-edition-2026/
+
+Before the Game Awards, Day of the Devs has a slew of updates regarding indie games from cozy fighters to soulslike.
+---------
+
+# Best Fantasy Anime Ever Made, Ranked
+
+Anime, Frieren: Beyond Journey's End, Fullmetal Alchemist: Brotherhood, Innovation
+
+Thu, 10 Dec 2026 03:15:11 GMT
+
+https://www.cbr.com/best-fantasy-anime-ever-made-ranked/
+
+The fantasy genre has produced countless classics, but these five anime stand above the competition.
+---------
+
+# From ‘The Boys’ to ‘Mindhunter,’ These Stars Thought They’d Seen It All — Then Came ‘The Fox’
+
+Exclusives, Screening, The Fox, Emily Browning, Claudia Doumit
+
+Thu, 10 Dec 2026 09:01:12 GMT
+
+https://collider.com/the-fox-movie-emily-browning-claudia-doumit-damon-herriman-interview/
+
+The cast of The Fox discusses their unusual character inspiration, the absurd script, and Emily Browning teases the upcoming Prison Break reboot.
+---------
+
+# ‘Mix Tape’ Is a Timeless, Bittersweet Ode to the Power of First Love and Great Music | Review
+
+TV Reviews, Mix Tape, Teresa Palmer, Jim Sturgess, AMC+
+
+Thu, 10 Dec 2026 08:01:13 GMT
+
+https://collider.com/mix-tape-show-review-amc-teresa-palmer-jim-sturgess/
+
+AMC+'s Mix Tape is a bittersweet romantic drama about first love, second chances, and the power of a really great soundtrack.
+---------
+
+# Netflix’s ‘The Murder of JonBenét Ramsey’ Examines an Infamous Investigation From a New Perspective | Review
+
+TV Reviews, The Murder of JonBenét Ramsey, Netflix, Clive Owen, Melissa McCarthy
+
+Thu, 10 Dec 2026 08:01:13 GMT
+
+https://collider.com/the-murder-of-jonbenet-ramsey-netflix-review/
+
+Netflix's The Murder of JonBenét Ramsey is a gripping but occasionally frustrating dramatization of one of America's most infamous unsolved cases.
+---------
+
+# Robert Downey Jr.’s Classic Thriller Is Still His Greatest Movie 19 Years Later
+
+Movie Features, Zodiac, Robert Downey Jr, David Fincher, Avengers: Doomsday
+
+Thu, 10 Dec 2026 05:26:12 GMT
+
+https://collider.com/robert-downey-jr-zodiac-doomsday-streaming-free-pluto-tv-december-2026/
+
+Before he was Iron Man, Robert Downey Jr. starred in David Fincher's 2007 crime thriller classic Zodiac, now streaming free on Pluto TV.
+---------
+
+# 30 Years Later, Tim Burton’s Sci-Fi Epic Officially Gets HBO Max Release
+
+Movie Features, Mars Attacks!, Tim Burton, Jack Nicholson, Natalie Portman
+
+Thu, 10 Dec 2026 04:53:12 GMT
+
+https://collider.com/tim-burton-mars-attacks-sci-fi-hbo-max-streaming-december-2026/
+
+Though it was a flop during its 1996 release, Tim Burton's sci-fi epic Mars Attacks!, now streaming on HBO Max, has turned out to be quite prescient.
+---------
+
+# Paramount+’s 6-Season Legal Drama Is So Good, Even Stephen King Praised It
+
+TV Features, the good fight, Stephen King, Paramount Plus, CBS
+
+Thu, 10 Dec 2026 04:52:12 GMT
+
+https://collider.com/paramount-plus-legal-drama-the-good-fight-stephen-king/
+
+In 2017, CBS released The Good Fight, a spin-off of The Good Wife starring Christine Baranski and recommended by Stephen King.
+---------
+
+# Forget ‘The Boys,’ Prime Video’s Grittier Spin-off Is Officially Beating the Show at Its Own Game
+
+TV Features, Vought Rising, The Boys, Prime Video, Jensen Ackles
+
+Thu, 10 Dec 2026 04:15:12 GMT
+
+https://collider.com/the-boys-spinoff-vought-rising-trailer-grittier-original-series/
+
+The first official trailer for The Boys spin-off Vought Rising reveals an even darker, grittier tone, signaling a new era of storytelling.
+---------
+
+# Forget 'The Searchers,' John Wayne's Best Performance Is in This Masterpiece
+
+Movie Features, John Wayne, Rio Bravo, Howard Hawks, The Searchers
+
+Thu, 10 Dec 2026 04:04:12 GMT
+
+https://collider.com/john-wayne-rio-bravo-best-western-movie-streaming-december-2026/
+
+In 1959's Rio Bravo, John Wayne and Howard Hawks teamed up to create a Western that Quentin Tarantino would call one of the greatest of all time.
+---------
+
+# 8 Modern Books To Read Before Kicking the Bucket
+
+Books and Comics, Books, The Road, Never Let Me Go, The Underground Railroad
+
+Thu, 10 Dec 2026 04:01:12 GMT
+
+https://collider.com/modern-books-to-read-bucket-list/
+
+From the coming-of-age novel The Kite Runner to the post-apocalyptic story The Road, you should add these modern books to your reading bucket list.
+---------
+
+# 'Marshals' Is Making Its Biggest Mistake Since Killing Off Monica
+
+TV Features, Marshals, Yellowstone, Luke Grimes, Spencer Hudnut
+
+Thu, 10 Dec 2026 03:59:12 GMT
+
+https://collider.com/marshals-season-2-kayce-dutton-romance-arc/
+
+Kayce's new romance in Marshals Season 2 is just another sign that the show is trying to move on way too quickly after Monica's untimely death.
+---------
+
+# 'Werwulf' First Reactions Hail The Film as a "Knockout" and "Best Picture" Worthy
+
+Movie News, Werwulf, Robert Eggers, Horror
+
+Thu, 10 Dec 2026 05:40:41 GMT
+
+https://movieweb.com/werwulf-first-reactions/
+
+The first reactions to 'Werwulf' say it makes "'Nosferatu' look like a rom-com," and "most metal movie Robert Eggers has made."
+---------
+
+# 10 Movies With a Perfect Opening Scene That the Rest of the Film Never Matched
+
+Movie Lists, X-Men Origins: Wolverine, Ghost Ship, Final Destination 2, 28 Weeks Later, Mission Impossible 2
+
+Thu, 10 Dec 2026 03:00:26 GMT
+
+https://movieweb.com/movies-with-strong-openings-weak-endings/
+
+A killer opening doesn't mean a movie will be good, and sometimes, it sets an impossible bar to clear.
+---------
+
+# 'Scrubs' Season 2's Finale Repeats a 17-Year-Old Cliffhanger
+
+Features, Scrubs, Comedy
+
+Thu, 10 Dec 2026 01:30:16 GMT
+
+https://movieweb.com/scrubs-finale-jd-elliot-cliffhanger/
+
+"My Finale" now doesn't seem so unique, but 'Scrubs' has the chance to actually stick the landing forever this time.
+---------
+
+# Goodbye 'MobLand,' Apple TV's Crime Thriller Kicks Off 2027 With a Vengeance in New Trailer
+
+TV News, The Wanted Man, Apple TV, Crime
+
+Thu, 10 Dec 2026 00:00:43 GMT
+
+https://movieweb.com/the-wanted-man-new-trailer/
+
+Between its all-star cast and some pretty impressive production values, crime drama fans won't want to miss this one.
+---------
+
+# 10 Near Perfect Miniseries With Five Episodes Or Less
+
+TV Lists, TV Miniseries, Lord of the Flies, And Then There Were None, Chernobyl
+
+Thu, 10 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/miniseries-5-episodes-or-less-instant-hook/
+
+These masterpieces prove that less really is more, offering television that's compact and can be finished in a single day.
+---------
+
+# Jenna Ortega's New R-Rated Movie Officially Stumbles at the Box Office After Landing Rotten RT Score
+
+Movie News, The Gallerist, Jenna Ortega, Box Office Milestones, Comedy, Drama
+
+Wed, 09 Dec 2026 23:30:16 GMT
+
+https://movieweb.com/the-gallerist-december-2026-box-office/
+
+Jenna Ortega's latest indie swing hit theaters after divisive Sundance reviews, and the opening weekend did not go well.
+---------
+
+# 'Dune 3' Rotten Tomatoes Score Officially Revealed
+
+Movie News, Dune: Part Three, Rotten Tomatoes, Action, Sci-Fi, Adventure, Fantasy, Thriller
+
+Wed, 09 Dec 2026 22:43:39 GMT
+
+https://movieweb.com/dune-3-rotten-tomatoes-score/
+
+"Dune: Part Three' is less than two weeks away from hitting theaters, as audiences wait to find out how good it is compared to the first two films.
+---------
+
+# JK Rowling's R-Rated 7-Part Crime Thriller Is One of the Biggest Shows on Streaming
+
+TV News, Strike, HBO Max, Hot on Streaming, J.K. Rowling, Crime, Thriller, Harry Potter
+
+Wed, 09 Dec 2026 22:30:17 GMT
+
+https://movieweb.com/strike-jk-rowling-stream-hbo-december-2026/
+
+Harry Potter, who? J.K. Rowling's 'Reacher' rip-off is taking over streaming.
+---------
+
+# 8 Early Netflix Series That Still Hold Up Better Than Today's Streaming Hits
+
+TV Lists, Netflix
+
+Wed, 09 Dec 2026 22:00:17 GMT
+
+https://movieweb.com/early-netflix-series-beat-modern-streaming/
+
+From a high school true-crime parody to a wildly entertaining zombie comedy, here's to a time when Netflix was still taking big creative swings.
+---------
+
+# Before Scarlett Johansson's Sequel, Essential 2-Part Spin-Off of a 70s Classic Becomes Streaming Hit
+
+TV News, The Exorcist, Apple TV, Hot on Streaming
+
+Wed, 09 Dec 2026 21:30:18 GMT
+
+https://movieweb.com/the-exorcist-series-stream-apple-december-2026/
+
+It's one of the most underrated TV spin-offs ever made, and fortunately, it has found a new audience.
+---------
+
 # 45 Strongest Female Characters In The DC Universe
 
 Comics, DC Universe
