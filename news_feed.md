@@ -1,3 +1,443 @@
+# The Expanse Creators' New Sci-Fi Release Officially Set For May 2027
+
+Books, The Expanse
+
+Sat, 12 Dec 2026 10:00:17 GMT
+
+https://screenrant.com/silence-james-corey-may-2027-release/
+
+If you've been looking for a new sci-fi fix to scratch your Expanse itch, there's a brand-new release set for May 2027 from the Expanse creators.
+---------
+
+# Next Legend Of Zelda Game After Ocarina Remake Is Officially A Prequel
+
+Gaming, The Legend of Zelda, The Legend of Zelda: Ocarina of Time
+
+Sat, 12 Dec 2026 10:00:17 GMT
+
+https://screenrant.com/legend-of-zelda-game-ocarina-remake-follow-up-prequel/
+
+Discover what Hyrule Warriors: Age of Calamity Definitive Edition offers for Zelda fans on Nintendo Switch 2.
+---------
+
+# Invincible: The Flaxan Foothold Officially Releases In 2027
+
+Gaming, Invincible, PC
+
+Sat, 12 Dec 2026 09:00:18 GMT
+
+https://screenrant.com/invincible-flaxan-foothold-2027-release/
+
+Invincible is making an official return in 2027 with the release of The Flaxan Foothold, bringing back iconic heroes from across the franchise.
+---------
+
+# Apple TV’s 8-Part Sci-Fi Thriller Delivers A Perfect Time-Travel Twist On The Serial Killer Genre
+
+Streaming TV, Masked Recs
+
+Sat, 12 Dec 2026 08:45:18 GMT
+
+https://screenrant.com/apple-tv-shining-girls-8-part-sci-fi-time-travel-serial-killer-thriller-watch/
+
+Apple TV’s 8-part Shining Girls reinvents the serial killer thriller through an inventive time-travel premise and a powerful exploration of trauma.
+---------
+
+# Game Of Thrones Legends: House Of The Dragon Officially Releases December 24
+
+Gaming, Game of Thrones, House of the Dragon, Game of Thrones: Legends
+
+Sat, 12 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/game-of-thrones-legends-house-of-dragon-december-2026/
+
+Game Of Thrones: Legends is one of the most popular ongoing adaptations of the franchise, and there's plenty of new releases on the way.
+---------
+
+# Paul Rudd’s 8-Part Netflix Sci-Fi Masterpiece Is The Perfect One-Night Weekend Binge
+
+Streaming TV, Masked Recs
+
+Sat, 12 Dec 2026 07:45:18 GMT
+
+https://screenrant.com/netflix-living-with-yourself-paul-rudd-8-part-sci-fi-masterpiece-weekend-binge/
+
+Netflix’s Living With Yourself stars Paul Rudd in an inventive 8-part sci-fi comedy that explores identity & self-acceptance that's perfect to binge.
+---------
+
+# Alien Franchise Returns To The Original Trilogy Era In New 2026 Game
+
+Gaming, Alien, Aliens, Alien 3, PC
+
+Sat, 12 Dec 2026 07:30:18 GMT
+
+https://screenrant.com/alien-frontier-war-campaign-original-trilogy-return-2026/
+
+Alien is making a return to the original trilogy era in Frontier War, a brand-new release that fans of the franchise will not want to miss.
+---------
+
+# Apple TV's 20-Episode Kaiju Show Is An S-Tier Sci-Fi Series
+
+TV, Masked Recs
+
+Sat, 12 Dec 2026 07:30:18 GMT
+
+https://screenrant.com/monarch-legacy-of-monsters-apple-tv-kaiju-sci-fi-show/
+
+A sprawling, multigenerational kaiju saga, Apple TV's unmissable sci-fi show blends intimate family drama with colossal creature spectacle and action.
+---------
+
+# All 40 Episodes Of Apple TV’s Psychological Thriller Masterpiece Are Perfect From Start To Finish
+
+Streaming TV, Masked Recs
+
+Sat, 12 Dec 2026 07:15:18 GMT
+
+https://screenrant.com/apple-tv-servant-40-episode-psychological-thriller-masterpiece-watch/
+
+Apple TV’s Servant sustains an extraordinary sense of psychological tension and supernatural dread throughout its exceptional 40-episode run.
+---------
+
+# All 47 Episodes Of Jensen Ackles's Crime Thriller Series Are Worth Watching
+
+TV, Masked Recs
+
+Sat, 12 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/big-sky-tv-show-every-episode-worth-watching/
+
+Jensen Ackles brings restrained, haunted depth to a taut ABC thriller where moral ambiguity and small town secrets slowly upend expectations.
+---------
+
+# Hulu Pulls the Plug on Rebooting Jim Carrey's 30-Year-Old Cult Classic
+
+TV, The Cable Guy, Jim Carrey
+
+Sat, 12 Dec 2026 04:57:17 GMT
+
+https://www.cbr.com/the-cable-guy-reboot-scrapped/
+
+For better or for worse, the Jim Carrey cult classic is not being rebooted after all.
+---------
+
+# Greatest Adventure Anime of All Time, Ranked
+
+Anime, One Piece, Dragon Ball, Innovation
+
+Sat, 12 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/greatest-adventure-anime-all-time-ranked/
+
+With expansive worlds and thrilling journeys, these anime capture everything that makes adventure stories special.
+---------
+
+# 5 Strongest Armies in Star Wars, Ranked
+
+Movies, Star Wars, Sci-Fi
+
+Sat, 12 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/star-wars-strongest-armies-list/
+
+Both in canon and in the Legends continuity, the Star Wars franchise has included immensely powerful fighting forces.
+---------
+
+# Marvel's X-Force Writer Talks Officially Bringing the Team Into Its 'Fugitive' Era
+
+Comics, X-Force
+
+Sat, 12 Dec 2026 04:40:34 GMT
+
+https://www.cbr.com/marvel-xforce-fugitive-era-interview-tim-seeley/
+
+In a CBR exclusive interview, Tim Seeley talks about relaunching Inglorious X-Force as the Fugitive X-Force, with Boom Boom as the new leader!
+---------
+
+# The Wheel of Time Star Hasn't Given Up on Season 4 With New Idea to Rescue the Canceled Series
+
+TV, Rosamund Pike, The Wheel of Time
+
+Sat, 12 Dec 2026 04:37:32 GMT
+
+https://www.cbr.com/the-wheel-of-time-season-4-rosamund-pike/
+
+Rosamund Pike opens up on Amazon axing The Wheel of Time too soon with a hopeful idea on how to save the series.
+---------
+
+# The 8-Part Netflix Gothic Horror Series Stephen King Called a 10/10 Masterpiece
+
+TV, Netflix, The Fall of the House of Usher, Horror
+
+Sat, 12 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/netflix-the-fall-of-the-house-of-usher-stephen-king-recommended-masterpiece/
+
+Even horror legend Stephen King thinks Netflix's adaptation of Edgar Allan Poe's classic gothic horror story is too good to miss.
+---------
+
+# Must-Read Comic Strip Collections Every Fan Needs to Own
+
+Comics, comic strips
+
+Sat, 12 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/must-read-comic-strip-collections-every-fan-needs-to-own/
+
+The best comic strip collections are just that because of what the material accomplished in terms of presence, consistency, and artistic design.
+---------
+
+# 5 Single-Player RPGs With Virtually Perfect Dialogue Systems
+
+Games, Role Playing Game, Video Games
+
+Sat, 12 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/single-player-rpgs-perfect-dialogue-systems/
+
+The best single-player RPGs feature perfect dialogue systems that force players to make tough choices that have memorable consequences
+---------
+
+# Up-Inspired Balloon House Takes Flight in World Record Attempt
+
+Movies, Up, Pixar
+
+Sat, 12 Dec 2026 04:05:44 GMT
+
+https://www.cbr.com/up-real-life-house-world-record-attempt/
+
+Footage of the Up-style host floating in the air has gone viral online.
+---------
+
+# 7 Best Anime Reboots of All Time, Ranked Once and for All
+
+Anime, Devilman Crybaby, The Ghost in the Shell, Innovation
+
+Sat, 12 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/all-time-best-anime-reboots-ranked-once-and-for-all/
+
+Anime reboots and remakes still receive a lot of derision, but titles like Dororo, Devilman Crybaby, and Ghost in the Shell are exceptions to the rule
+---------
+
+# ‘Reacher’ Meets ‘Jason Bourne’ in Denzel Washington’s $62 Million Action Masterpiece That's Free To Stream
+
+Movie News, The Equalizer 2, Denzel Washington, Pedro Pascal, Pluto TV
+
+Sat, 12 Dec 2026 10:00:12 GMT
+
+https://collider.com/denzel-washington-the-equalizer-2-streaming-free-december-2026/
+
+Denzel Washington's $62 million action masterpiece with shades of Reacher and Jason Bourne is officially free to stream.
+---------
+
+# The Creator of ‘Will Trent’ Officially Returns With Another Crime Thriller Hit
+
+TV News, The Good Daughter, HBO Max, Will Trent, Streaming
+
+Sat, 12 Dec 2026 09:40:12 GMT
+
+https://collider.com/the-good-daughter-streaming-hit-hbo-max-december-2026/
+
+The creator of Will Trent's latest hit, The Good Daughter, is taking over global streaming on HBO Max. Read on for more.
+---------
+
+# ‘Spider-Man: Brand New Day’ Swings Onto Netflix This Month
+
+Movie News, Spider-Man: Brand New Day, Tom Holland, Netflix, Avengers: Doomsday
+
+Sat, 12 Dec 2026 09:20:12 GMT
+
+https://collider.com/spider-man-brand-new-day-netflix-release-date-december-29-2026/
+
+Spider-Man: Brand New Day is getting the official streaming release fans have been waiting for on December 29.
+---------
+
+# Netflix Officially Says Goodbye to Anya Taylor-Joy’s Very R-Rated Psychological Thriller
+
+Movie News, The Menu, Ralph Fiennes, Netflix, Anya Taylor-Joy
+
+Sat, 12 Dec 2026 09:00:12 GMT
+
+https://collider.com/anya-taylor-joy-the-menu-leaving-netflix-january-2027/
+
+The director of HBO's new Harry Potter series made an acclaimed dark comedy that's about to be removed from Netflix. Find out more.
+---------
+
+# The 5 Greatest Rock and Roll Holiday Music Videos
+
+Music Features, David Bowie, The Kinks, Music, Christmas
+
+Sat, 12 Dec 2026 04:48:12 GMT
+
+https://collider.com/best-holiday-music-videos-rock-and-roll/
+
+Holiday/ Christmas rock and roll music videos, The Darkness, The Kinks, Ramones, David Bowie, Bing Crosby, Band Aid
+---------
+
+# 4 Years Later, Kevin Costner’s Best ‘Yellowstone’ Line Still Hasn’t Been Beaten
+
+TV Features, Yellowstone, Kevin Costner, Paramount, Taylor Sheridan
+
+Sat, 12 Dec 2026 04:48:12 GMT
+
+https://collider.com/yellowstone-kevin-costner-best-john-dutton-quote/
+
+Kevin Costner’s most iconic Yellowstone quote still hasn’t been topped by any other franchise series 4 years later.
+---------
+
+# ABC Gave a Masterclass in ‘A Christmas Carol’ in Just 25 Minutes
+
+TV Features, A Christmas Carol, Charles Dickens, ABC, Christmas
+
+Sat, 12 Dec 2026 04:41:12 GMT
+
+https://collider.com/abc-a-christmas-carol-1971-masterclass/
+
+The haunting allure of the 1971 animated A Christmas Carol makes it a must-watch this holiday season.
+---------
+
+# Batman’s 100-Episode Prequel Series Is Officially Climbing Apple TV’s Charts
+
+TV, Gotham, Batman, Comics, Apple TV
+
+Sat, 12 Dec 2026 04:12:12 GMT
+
+https://collider.com/batman-best-series-gotham-apple-tv-streaming-charts/
+
+Gotham is charting on Apple TV Store, proving that audiences still love the fresh stories about Batman's origins and his iconic cast of villains.
+---------
+
+# 52 Years Later, ’Chinatown’s Best Line Is Still the Greatest Quote in Detective Movie History
+
+Movie Features, Chinatown, John Huston, Roman Polanski, Jack Nicholson
+
+Sat, 12 Dec 2026 04:09:20 GMT
+
+https://collider.com/chinatown-best-quote-detective-crime-movie/
+
+1974's Chinatown is considered by many to be one of the greatest detective movies of all time, and this quote redefined the entire genre.
+---------
+
+# Apple TV’s Forgotten 10/10 Thriller Miniseries Gets Under Your Skin in 3 Hours
+
+TV Features, Calls, Apple TV, Riley Keough, Pedro Pascal
+
+Sat, 12 Dec 2026 03:43:12 GMT
+
+https://collider.com/apple-tv-calls-fede-alvarez-thriller-miniseries/
+
+Fede Álvarez’s Calls is a nine-episode Apple TV thriller starring Pedro Pascal and Riley Keough that builds a mystery through phone conversations.
+---------
+
+# 'Yellowstone': 10 Beth Dutton Quotes That Live Rent-Free In Our Heads
+
+TV Lists, Yellowstone, Western, Taylor Sheridan, Kelly Reilly
+
+Sat, 12 Dec 2026 03:00:26 GMT
+
+https://movieweb.com/yellowstone-beth-dutton-best-quotes/
+
+These memorable 'Yellowstone' lines put Beth Dutton's loyalty and ferocity on full display.
+---------
+
+# 9 Most Influential Martial Arts Movies of the 21st Century
+
+Movie Lists, Martial Arts, Action, 2000s, 2010s, 2020s
+
+Sat, 12 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/influential-martial-arts-movies-21st-century/
+
+From the franchises that became new benchmarks to stars who rivaled Bruce Lee, these movies changed the genre forever.
+---------
+
+# Goodbye 'Band of Brothers,' This 2-Part War Masterpiece Is Streaming on Netflix Ahead of New Season
+
+TV News, SAS: Rogue Heroes, War, Coming/Leaving Streaming, Netflix
+
+Fri, 11 Dec 2026 23:30:16 GMT
+
+https://movieweb.com/sas-rogue-heroes-stream-netflix-december-2026/
+
+The series boasts a perfect score of 100% on Rotten Tomatoes.
+---------
+
+# 33 Years Later, ’Calvin and Hobbes’s Greatest Quote on Reality Is an All-Time Classic
+
+Features, Calvin and Hobbes, comics
+
+Fri, 11 Dec 2026 22:00:16 GMT
+
+https://movieweb.com/calvin-hobbes-best-quote-reality/
+
+Calvin's frustration with the laws of physics led to a quote that still perfectly captures the gap between dreams and reality.
+---------
+
+# Vince Vaughn's Near-Perfect 20-Part Crime Thriller Is Officially the #1 Show on Streaming
+
+TV News, Bad Monkey, Hot on Streaming, Vince Vaughn, Crime, Apple TV
+
+Fri, 11 Dec 2026 22:00:16 GMT
+
+https://movieweb.com/bad-monkey-vince-vaughn-streaming-apple-tv-december-2026/
+
+Vince Vaughn's latest has quickly proven to be a force to be reckoned with on streaming following the premiere of Season 2.
+---------
+
+# Netflix's New Action Fantasy Epic Reportedly Features Major 'Squid Game' Star
+
+TV News, Solo Leveling, Netflix, Anime
+
+Fri, 11 Dec 2026 21:36:34 GMT
+
+https://movieweb.com/solo-leveling-live-action-casts-lee-jung-jae/
+
+The highly anticipated adaptation is pulling together a star-studded cast.
+---------
+
+# David Boreanaz's New Crime Series Will Make 'Bones' Feel Small
+
+Features, The Rockford Files, Bones, David Boreanaz, Crime, Thriller
+
+Fri, 11 Dec 2026 21:00:17 GMT
+
+https://movieweb.com/rockford-files-castle-comparison/
+
+David Boreanaz starred in 'Bones' for 12 seasons, but his upcoming crime TV series will be even bigger and more exciting.
+---------
+
+# 'Percy Jackson' Season 3 Finale Dream Scene Explained by Charlie Bushnell
+
+Exclusives, Percy Jackson & the Olympians, Disney+
+
+Fri, 11 Dec 2026 20:15:43 GMT
+
+https://movieweb.com/percy-jackson-season-3-finale-dream/
+
+The actor provided some insight into the shocking sequence.
+---------
+
+# Netflix's New World War II Action Movie Hits 607 Million Minutes Viewed in Just 1 Week
+
+Movie News, The Mosquito Bowl, War, Action
+
+Fri, 11 Dec 2026 20:00:18 GMT
+
+https://movieweb.com/mosquito-bowl-netflix-nielsen-streaming/
+
+The World War II epic 'The Mosquito Bowl' has wasted no time climbing the streaming charts on Netflix.
+---------
+
+# Netflix Is Already Cutting a Near-Perfect 3-Part Fantasy Epic After Just Three Months
+
+TV News, Percy Jackson & the Olympians, Netflix, Hot on Streaming, Fantasy
+
+Fri, 11 Dec 2026 20:00:17 GMT
+
+https://movieweb.com/percy-jackson-and-the-olympians-leaving-netflix-stream-december-2026/
+
+Season 3 was recently released, and Season 4 hasn't been announced yet.
+---------
+
 # Prime Video's Neagley Replacement Officially Returns In Early 2027
 
 TV, Ballard, Neagley, Reacher, Bosch
