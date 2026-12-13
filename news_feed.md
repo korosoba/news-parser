@@ -1,3 +1,443 @@
+# The Odyssey Studio Smashes Box Office Record With Trio Of Billion-Dollar Hits
+
+Movies, Box Office, Universal Studios
+
+Sun, 13 Dec 2026 16:19:10 GMT
+
+https://screenrant.com/universal-box-office-2-billion-domestic-record/
+
+The studio behind Christopher Nolan's The Odyssey and multiple other billion-dollar hits smashes a box office record with a huge new milestone.
+---------
+
+# 38 Years Later, Calvin And Hobbes' Best Comic About Guilt Has No Equal
+
+Comics, Calvin and Hobbes
+
+Sun, 13 Dec 2026 16:15:18 GMT
+
+https://screenrant.com/calvin-hobbes-best-comic-guilt/
+
+Across ten strips, a broken promise weighs more than the shattered glass, as Calvin's anxious plans steadily collapse into outright confession.
+---------
+
+# Box Office: The Hunger Games Toppled By Jim Caviezel Christmas Movie
+
+Movies, Box Office, The Hunger Games: Sunrise on the Reaping, Zero A.D.:  The Birth of Christ
+
+Sun, 13 Dec 2026 16:06:33 GMT
+
+https://screenrant.com/domestic-box-office-chart-report-hunger-games-sunrise-on-the-reaping-zero-ad-the-birth-of-christ/
+
+After three weeks at No. 1, The Hunger Games: Sunrise on the Reaping's streak atop the box office chart is ended by the new Jim Caviezel movie.
+---------
+
+# Marvel Unveils First Look At New Spinoff Series For Thor’s Sister
+
+Marvel Comics, Thor, Marvel
+
+Sun, 13 Dec 2026 16:00:18 GMT
+
+https://screenrant.com/angela-thor-sister-new-spinoff-series-marvel/
+
+Marvel shares a first official look at Thor's upcoming spinoff series, which introduces a new perspective on the Ten Realms' mythology.
+---------
+
+# Apple TV's Foundation Fans Should Mark Their Calendars For December 16 Collection
+
+Gaming, Foundation, Apple TV, PC
+
+Sun, 13 Dec 2026 16:00:18 GMT
+
+https://screenrant.com/apple-tv-foundation-card-set-december-2026/
+
+If you're a fan of Apple TV's critically acclaimed Foundation series, then you should absolutely keep your eye on December 16.
+---------
+
+# Apple TV's 30-Episode Space Opera Is A Masterclass In Sci-Fi Worldbuilding
+
+TV, Sci-Fi, Masked Recs
+
+Sun, 13 Dec 2026 16:00:18 GMT
+
+https://screenrant.com/foundation-masterclass-sci-fi-worldbuilding/
+
+A sprawling 30-episode saga, Apple TV's masterpiece transforms Asimov's psychohistory and imperial collapse into immediate, human drama and stakes.
+---------
+
+# 6 Years After Netflix's Failed Reboot, A Beloved 2004 Animated Series Returns For New Adaptation
+
+Streaming TV, Netflix
+
+Sun, 13 Dec 2026 15:30:18 GMT
+
+https://screenrant.com/winx-club-return-netflix-failed-reboot/
+
+A classic 2000s animated series returns to its roots with a new release that abandons the dark and gritty tone of its Netflix reboot adaptation.
+---------
+
+# Stephen King Meets The Exorcist In Netflix's 8-Episode Horror Series
+
+Classic TV, Masked Recs
+
+Sun, 13 Dec 2026 15:30:18 GMT
+
+https://screenrant.com/marianne-netflix-stephen-king-meets-the-exorcist/
+
+Stephen King meets The Exorcist in Netflix's 8-episode horror series, the French production Marianne, about a witch and a scary story come to life.
+---------
+
+# 8 World War 2 Movies That Are Genuine 10/10 Masterpieces
+
+Movies, War
+
+Sun, 13 Dec 2026 15:29:18 GMT
+
+https://screenrant.com/world-war-ii-movies-masterpieces/
+
+From Saving Private Ryan to Come and See, these 8 World War II movies earn a 10/10. The scenes that prove it go well beyond the battlefield.
+---------
+
+# December 31 Is Officially The End Of An Era For Power Rangers
+
+Gaming, Power Rangers, Mighty Morphin Power Rangers, PC, Power Rangers: Battle for the Grid
+
+Sun, 13 Dec 2026 15:23:58 GMT
+
+https://screenrant.com/power-rangers-end-of-era-december-31/
+
+One of the Power Rangers franchise's most ambitious crossover projects is officially reaching the end of an era on December 31, 2026.
+---------
+
+# 7 Unwatchable Toonami Anime That Were Once Considered Masterpieces
+
+Anime, toonami, Dragon Ball GT, One-Punch Man
+
+Sun, 13 Dec 2026 16:15:11 GMT
+
+https://www.cbr.com/unwatchable-toonami-anime-once-considered-masterpieces/
+
+Toonami is a formative anime programming block, but some of its former hits have gradually degraded and become embarrassing misfires.
+---------
+
+# The Rockford Files Emerges as a Streaming Hit Ahead of NBC's David Boreanaz Reboot
+
+TV, The Rockford Files
+
+Sun, 13 Dec 2026 16:00:11 GMT
+
+https://www.cbr.com/rockford-files-apple-tv-success-david-boreanaz-reboot-dec-2026/
+
+With David Boreanaz's reboot just weeks away, fans are revisiting the classic detective drama series with more than 100 episodes.
+---------
+
+# 5 Greatest Anime Redemption Arcs of the 21st Century, Ranked
+
+Anime, Haikyu!!, Fullmetal Alchemist, My Hero Academia, Vinland Saga, Avatar: The Last Airbender, Innovation
+
+Sun, 13 Dec 2026 16:00:11 GMT
+
+https://www.cbr.com/greatest-anime-redemption-arcs-21st-century-ranked/
+
+These anime series set the best example of how a redemption arc should be written without feeling rushed or undeserved.
+---------
+
+# 19 Years Later, NCIS' Darkest Ziva Episode Hits 5x as Hard
+
+TV, NCIS, Crime
+
+Sun, 13 Dec 2026 16:00:11 GMT
+
+https://www.cbr.com/ncis-dead-man-walking-darkest-ziva-episode/
+
+NCIS delivered some heavy episodes over the years, but Ziva David’s saddest Season 4 storyline hits so much harder after watching her story unfold.
+---------
+
+# Brandon Sanderson's Cosmere RPG Officially Reveals New Releases Through 2029
+
+Games, Mistborn, Brandon Sanderson, The Cosmere
+
+Sun, 13 Dec 2026 15:55:11 GMT
+
+https://www.cbr.com/brandon-sanderson-cosmere-rpg-official-new-releases-through-2029/
+
+Brandon Sanderson's fan-favorite Cosmere RPG officially unveils a massive slate of new titles that will be released over the next three years.
+---------
+
+# 8 Strongest Anime Robots of All Time, Ranked
+
+Anime, Gundam, mecha, Gurren Lagann
+
+Sun, 13 Dec 2026 15:15:11 GMT
+
+https://www.cbr.com/strongest-anime-robots-of-all-time-ranked/
+
+From the toughest Gundams to multiverse shattering mecha like Gurren Lagann, these are the strongest robots in anime.
+---------
+
+# Hello Kitty, Kuromi and More Return in Sanrio's New Free Animated Holiday Special
+
+Anime, sanrio, Hello Kitty
+
+Sun, 13 Dec 2026 15:00:11 GMT
+
+https://www.cbr.com/hello-kitty-kuromi-free-holiday-special/
+
+Hello Kitty and Kuromi celebrate a brand-new holiday tradition in CBR's exclusive trailer for Sanrio's latest musical special, now streaming for free.
+---------
+
+# Paramount's Star Trek Revival Trilogy Is As Perfect As Reboots Can Get
+
+Movies, Star Trek, Sci-Fi, paramount pictures
+
+Sun, 13 Dec 2026 15:00:11 GMT
+
+https://www.cbr.com/paramount-star-trek-kelvin-timeline-perfect-sci-fi-reboot/
+
+This epic sci-fi reboot remains the gold standard all these years later.
+---------
+
+# The 20 Best Wolverine Comics, Ranked
+
+Comics, Wolverine
+
+Sun, 13 Dec 2026 15:00:11 GMT
+
+https://www.cbr.com/best-wolverine-comics-ranked/
+
+For Wolverine fans, every story has something good to it, even the bad ones, but some are grade-A stories that every fan should check out.
+---------
+
+# 10 Fantasy Books That Are 10/10 Masterpieces
+
+Books, Fantasy
+
+Sun, 13 Dec 2026 15:00:11 GMT
+
+https://www.cbr.com/masterpiece-fantasy-books-list/
+
+With stunning worlds, charming characters, clever magic systems, and beautiful prose, these fantasy masterpieces are 10/10 reads.
+---------
+
+# Jim Caviezel’s New Biblical Epic Officially Dethrones ‘Sunrise on the Reaping’ in Box Office Debut
+
+Movie News, Jim Caviezel, Zero A.D.:  The Birth of Christ, The Hunger Games: Sunrise on the Reaping, Box Office
+
+Sun, 13 Dec 2026 16:15:12 GMT
+
+https://collider.com/zero-ad-sunrise-on-the-reaping-box-office-debut/
+
+Zero A.D. battles Sunrise on the Reaping for #1 at the box office. See how much both films made this weekend.
+---------
+
+# The Biggest TV Event of 2026 Is Officially 2 Weeks Away
+
+TV News, Harry Potter, HBO, J.K. Rowling
+
+Sun, 13 Dec 2026 15:45:12 GMT
+
+https://collider.com/harry-potter-hbo-premiere-christmas-2026/
+
+HBO’s Harry Potter premieres on December 25 with two episodes. The new series starring Dominic McLaughlin is less than two weeks away.
+---------
+
+# Every Olivia Colman Oscar Nomination, Ranked
+
+Movie, Olivia Colman, Academy Awards, The Favourite, The Father
+
+Sun, 13 Dec 2026 15:33:12 GMT
+
+https://collider.com/olivia-colman-oscar-nominations-ranked/
+
+From The Favourite, to The Father, to The Lost Daughter, we've ranked every Olivia Colman Oscar nomination.
+---------
+
+# Netflix's New Survival Thriller 'Quiztopia' Can't Live Up to Its Great Ideas | Review
+
+TV Reviews, Quiztopia, Netflix, Mystery, Thriller
+
+Sun, 13 Dec 2026 15:00:12 GMT
+
+https://collider.com/quiztopia-netflix-review/
+
+Netflix's new dystopian thriller Quiztopia can't quite live up to its biggest ideas and themes.
+---------
+
+# Taylor Sheridan’s New Crime Thriller Challenges Hollywood’s Biggest Blockbuster Weekend
+
+Movie News, Taylor Sheridan, Frisco King, Avengers: Doomsday, Dune: Part Three
+
+Sun, 13 Dec 2026 15:00:12 GMT
+
+https://collider.com/frisco-king-tulsa-king-spinoff-december-18-premiere/
+
+Samuel L. Jackson’s Frisco King premieres on December 18 with two episodes on Paramount+, as Avengers: Doomsday and Dune: Part 3 hit theaters.
+---------
+
+# 7 Movies Like 'Home Alone,' but Better
+
+Movie, Home Alone, Christmas, The Polar Express, Elf
+
+Sun, 13 Dec 2026 14:31:12 GMT
+
+https://collider.com/christmas-movies-like-home-alone-but-better/
+
+From the Jim Carrey classic How the Grinch Stole Christmas to the Will Ferrell masterpiece Elf, these holiday movies are better than Home Alone.
+---------
+
+# 6 Classic Novels Where the Villain Is the Best Character
+
+Books and Comics, The Stand, East of Eden, Misery, Les Misérables
+
+Sun, 13 Dec 2026 14:25:12 GMT
+
+https://collider.com/classic-novels-villain-best-character/
+
+Sometimes, a villain will be the best character in a classic novel, like with Randall Flagg in The Stand and Blood Meridian's Judge Holden.
+---------
+
+# HBO’s ‘Harry Potter’ Is Going Further Than the Movies in One Surprising Way
+
+TV Features, Harry Potter, HBO, Fantasy
+
+Sun, 13 Dec 2026 14:19:12 GMT
+
+https://collider.com/hbo-harry-potter-cast-real-school-hogwarts-set-visit/
+
+HBO’s Harry Potter built a school at Leavesden for 330 children. Inside the classrooms and routines that help the young cast balance filming and schoo
+---------
+
+# ‘The Godfather’ Officially Returns to Theaters With a 5-Day Event
+
+Movie News, The Godfather, Francis Ford Coppola, Al Pacino, Marlon Brando
+
+Sun, 13 Dec 2026 14:15:12 GMT
+
+https://collider.com/the-godfather-theatrical-release-2027-55th-anniversary/
+
+The Godfather is returning to theaters in April 2027 for its 55th anniversary, with Marlon Brando and Al Pacino back on the big screen.
+---------
+
+# Netflix's 'The Crown' Replacement Officially Sets Release Date
+
+TV News, Netflix, Kennedy, Drama, The Crown
+
+Sun, 13 Dec 2026 13:45:12 GMT
+
+https://collider.com/netflix-kennedy-series-release-date-march-2027/
+
+Netflix has announced the release date for its historical series about an American political dynasty. Get more details here.
+---------
+
+# Netflix's (Very) R-Rated Thriller Officially Dominates Streaming With Over 1 Billion Minutes Watched
+
+TV News, Netflix, Streaming, The Hunting Wives
+
+Sun, 13 Dec 2026 16:13:18 GMT
+
+https://movieweb.com/the-hunting-wives-nielsen-ratings/
+
+Only one other show was watched more over the same period.
+---------
+
+# Lee Majors, Iconic Star of Two of Television's Greatest Action Series, Dies at 87
+
+Movie News, Lee Majors, The Fall Guy
+
+Sun, 13 Dec 2026 15:51:12 GMT
+
+https://movieweb.com/lee-majors-dead-87/
+
+Hollywood bids farewell to one of television's defining action heroes.
+---------
+
+# Mark Wahlberg & Denzel Washington's 109-Minute Action Thriller Is Officially Being Cut From Streaming
+
+Movie News, 2 Guns, Coming/Leaving Streaming, Mark Wahlberg, Denzel Washington, Action, Thriller
+
+Sun, 13 Dec 2026 15:30:16 GMT
+
+https://movieweb.com/2-guns-wahlberg-washington-leaving-streaming-december-2026/
+
+You only have a short time left to stream the winning combo of Wahlberg and Washington in a completely outrageous action thriller.
+---------
+
+# Prime Video's New 8-Part Sequel to Ridley Scott's Sci-Fi Masterpiece Scores 400 Million+ Minutes in 5 Days
+
+TV News, Ridley Scott, Prime Video, Blade Runner, Sci-Fi
+
+Sun, 13 Dec 2026 15:15:42 GMT
+
+https://movieweb.com/blade-runner-2099-nielsen-december-2026/
+
+Not even divisive reviews could slow this one down.
+---------
+
+# 67 Years Later, the Greatest Sci-Fi Series of All Time Still Beats Steven Spielberg at His Own Game
+
+Features, The Twilight Zone, Steven Spielberg, Sci-Fi
+
+Sun, 13 Dec 2026 15:00:16 GMT
+
+https://movieweb.com/twilight-zone-steven-spielberg-comparison/
+
+Extraterrestrials have always been the muse for Steven Spielberg, and the influence of one TV show in particular may explain why he keeps coming back.
+---------
+
+# Denzel Washington's 115-Minute "Bourne Meets Jack Ryan" Action Thriller Is Being Cut From Netflix
+
+Movie News, Denzel Washington, Ryan Reynolds, Coming/Leaving Streaming, Action, Thriller, Bourne, Jack Ryan, Netflix, Safe House
+
+Sun, 13 Dec 2026 14:30:16 GMT
+
+https://movieweb.com/safe-house-denzel-washington-leave-streaming-netflix-december-2026/
+
+The action movie co-stars Ryan Reynolds in a far more serious role than usual.
+---------
+
+# The 13 Most Powerful Monsters In Lord of the Rings Canon, Officially Ranked
+
+Features, The Lord of the Rings, Fantasy
+
+Sun, 13 Dec 2026 14:01:16 GMT
+
+https://movieweb.com/lord-of-the-rings-most-powerful-monsters/
+
+Middle-earth has no shortage of dark and foul creatures, but some are well above the others in the depth of their evil or might of their deeds.
+---------
+
+# Jason Statham Meets 'Reacher' in 100-Minute Action Thriller That Shoots Onto Netflix Next Month
+
+Movie News, Homefront, Jason Statham, Action, Thriller, Netflix, Coming/Leaving Streaming
+
+Sun, 13 Dec 2026 13:31:16 GMT
+
+https://movieweb.com/homefront-jason-statham-netflix-stream-january-2027/
+
+If you also catch echoes of John Rambo, there's a good reason for that.
+---------
+
+# All 6 Upcoming Dungeons & Dragons TV Shows
+
+TV Lists, Dungeons and Dragons, Fantasy, Baldur's Gate, The Legend of Vox Machina, The Mighty Nein
+
+Sun, 13 Dec 2026 13:00:16 GMT
+
+https://movieweb.com/dungeons-and-dragons-upcoming-tv-shows/
+
+Live-action D&amp;D shows can change the game.
+---------
+
+# Ridley Scott's 2-Season HBO Sci-Fi Series Is Still The Closest to Real 'Blade Runner' on TV
+
+Features, Raised by Wolves, Blade Runner 2099, Ridley Scott, HBO Max, Sci-Fi
+
+Sun, 13 Dec 2026 12:00:16 GMT
+
+https://movieweb.com/raised-by-wolves-blade-runner-2099-comparison/
+
+When it comes to atmosphere and visual grandeur, this HBO project takes bigger and bolder risks than 'Blade Runner's new series.
+---------
+
 # 10 Best Standout Motorcycles In GTA 6
 
 Gaming, Grand Theft Auto 6, PC
