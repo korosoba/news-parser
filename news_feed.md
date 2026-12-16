@@ -1,3 +1,388 @@
+# GTA 6 Just Got Its First Official Price Cut
+
+Gaming, Grand Theft Auto 6
+
+Wed, 16 Dec 2026 10:32:35 GMT
+
+https://screenrant.com/gta-6-price-cut-cheapest-place-to-buy/
+
+GTA 6 is $10 off at Woot for PS5, but copies are currently sold out.
+---------
+
+# Steam Adds 100% Free 10/10 Banjo-Kazooie Replacement
+
+Gaming, Steam, PC, Banjo-Kazooie
+
+Wed, 16 Dec 2026 09:00:18 GMT
+
+https://screenrant.com/steam-banjo-kazooie-tugboats-boneventure-10-10-free/
+
+Steam just dropped a 10/10 quirky action platformer that Banjo-Kazooie fans will definitely want to check out as soon as possible.
+---------
+
+# All 16 Episodes Of Netflix's Best Fantasy Show Display Unmatched Worldbuilding
+
+Streaming TV, Masked Recs
+
+Wed, 16 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/one-piece-netflix-live-action-fantasy-worldbuilding/
+
+Fantasy worldbuilding isn't easy, especially when adapting huge worlds, but the best show in the genre on Netflix shows exactly how to do it.
+---------
+
+# Every Dune Book, Ranked According To Goodreads
+
+Books, Dune, Dune: Part Two, Dune: Part Three
+
+Wed, 16 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/dune-books-frank-herbert-ranked-goodreads/
+
+While the original 1965 Dune novel is undoubtedly Herbert's most recognizable work,  it's only a small piece of a sprawling sci-fi universe.
+---------
+
+# Pokémon Dreams Collection Unveils Adorable New Looks For Kanto Starters
+
+Gaming, Pokemon
+
+Wed, 16 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/pokemon-dreams-new-looks-kanto-starters/
+
+The Pokémon Dreams collection has added the Kanto starters, giving fans some adorable new looks for Bulbasaur, Charmander, and Squirtle.
+---------
+
+# Netflix’s 10-Episode Multiverse Sci-Fi Thriller Deserves A Binge Before It’s Gone This Week
+
+Streaming TV, Masked Recs
+
+Wed, 16 Dec 2026 07:45:18 GMT
+
+https://screenrant.com/netflix-if-i-hadnt-met-you-10-part-multiverse-sci-fi-thriller-leaving-soon/
+
+Netflix’s 10-episode multiverse sci-fi thriller series If I Hadn’t Met You deserves a binge before its scheduled removal on December 18, 2026.
+---------
+
+# 110-Episode Brandon Routh Sci-Fi Series Gives A Masterclass In Switching Genres
+
+Streaming TV, Masked Recs
+
+Wed, 16 Dec 2026 07:30:18 GMT
+
+https://screenrant.com/legends-of-tomorrow-masterclass-switching-genres/
+
+Brandon Routh's sci-fi series switches genres with ease, making for one of the most exciting shows with time travel, advanced technology, and more.
+---------
+
+# All 20 Episodes Of Idris Elba’s Psychological Thriller Masterpiece Officially Hit HBO Max
+
+Streaming TV, Masked Recs
+
+Wed, 16 Dec 2026 07:15:19 GMT
+
+https://screenrant.com/idris-elba-luther-psychological-thriller-masterpiece-hbo-max-new-series/
+
+All 20 episodes of Luther, Idris Elba’s acclaimed psychological crime thriller with 89% Rotten Tomatoes score, arrive on HBO Max on December 15, 2026.
+---------
+
+# New Free Steam RPG Is Officially A Hit With Nearly 1 Million Concurrent Players
+
+Gaming, Steam, Triple-A Games
+
+Wed, 16 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/steam-path-of-exile-2-free-concurrent-players/
+
+While Steam RPGs are dropped nearly every day on the platform, not all of them hit a concurrent population of nearly one million players.
+---------
+
+# 156-Episode Sci-Fi Masterpiece Has The Greatest Opening Line In TV History
+
+Classic TV, Masked Recs
+
+Wed, 16 Dec 2026 06:45:18 GMT
+
+https://screenrant.com/the-twilight-zone-best-opening-line-tv-history/
+
+One of the best and most influential TV shows of all time is a sci-fi masterpiece that also gave us the greatest opening line in TV history.
+---------
+
+# Yellowjackets-Style Supernatural Mystery Game Is Getting a TV Series Adaptation
+
+TV
+
+Wed, 16 Dec 2026 04:57:11 GMT
+
+https://www.cbr.com/lost-records-bloom-rage-tv-series/
+
+The two-part narrative adventure game is being turned into a TV show.
+---------
+
+# 10 Greatest Retro Anime Female Villains of All Time, Ranked
+
+Anime, Gundam, Sailor Moon
+
+Wed, 16 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/greatest-retro-anime-female-villains-of-all-time-ranked/
+
+Anime introduced plenty of calculating, powerful, and brilliant female villains during the classic era.
+---------
+
+# Netflix's 3-Season Instant Sci-Fi Classic Is as Close to Perfect as Remakes Get
+
+TV, Netflix, Lost In Space, Sci-Fi
+
+Wed, 16 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/netflix-lost-in-space-perfect-modern-sci-fi-remake/
+
+A beloved sci-fi classic received a jaw-dropping 21st-century makeover from Netflix that defied expectations and deserved all the praise it received.
+---------
+
+# 20 Most Famous Marvel Quotes, Ranked
+
+Comics, Marvel
+
+Wed, 16 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/the-most-iconic-marvel-quotes-ranked/
+
+Perfectly summing up Marvel's greatest characters, the best quotes from across the comics and the MCU will forever be remembered by the fandom.
+---------
+
+# 10 Sega Genesis Games That Are Forgotten Masterpieces
+
+Games, Sega Genesis
+
+Wed, 16 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/sega-genesis-games-forgotten-masterpieces-list/
+
+Many of the best games on the Sega Genesis, like Crusader of Centy, are forgotten masterpieces.
+---------
+
+# Prime Video's Madden Is Already the Most Unwatchable Movie of 2026
+
+Movies, Madden, Prime Video
+
+Wed, 16 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/prime-video-madden-christian-bale-most-unwatchable-movie-2026/
+
+Christian Bale stars alongside Nicolas Cage in one of 2026's most unwatchable cinematic disappointments.
+---------
+
+# Godzilla Officially Invades Legendary '90s Racing Series
+
+Anime, Initial D, Godzilla, Godzilla Minus Zero
+
+Wed, 16 Dec 2026 04:00:11 GMT
+
+https://www.cbr.com/godzilla-initial-d-manga-crossover/
+
+The success of Godzilla Minus Zero is seeing the film unexpectedly cross over with perhaps the most iconic street racing manga of all time: Initial D.
+---------
+
+# 10 NES Games That Push Players to the Limit, Ranked
+
+Games, Nintendo
+
+Wed, 16 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/hardest-nes-games-list/
+
+NES games like Ghosts ‘n Goblins were so hard that beating them once wasn't enough.
+---------
+
+# 5 Samurai Anime Series Worth Watching, Ranked
+
+Anime, Afro Samurai, Rurouni Kenshin, Samurai Champloo
+
+Wed, 16 Dec 2026 03:30:11 GMT
+
+https://www.cbr.com/strongest-anime-kingdoms-of-all-time-ranked-by-power/
+
+From Samurai Champloo to Rurouni Kenshin, these five samurai anime have outstanding sword fights, great characters and unforgettable adventures.
+---------
+
+# Obsession Makes 2027 Oscars Shortlists as Avengers: Doomsday Suffers Major Snub
+
+Movies, Oscars, The Oscars
+
+Wed, 16 Dec 2026 03:09:21 GMT
+
+https://www.cbr.com/oscars-academy-awards-2027-shortlists/
+
+The complete shortlists of potential nominees for next year's Academy Awards comes with one nod for Obsession and a big snub for Avengers: Doomsday.
+---------
+
+# The Perfect 'Sherlock' Cast if the Series Were Made in 2026
+
+TV, Sherlock, Mystery, Anthony Boyle, Jack Lowden
+
+Wed, 16 Dec 2026 10:34:12 GMT
+
+https://collider.com/sherlock-cast-made-today-2026/
+
+From Anthony Boyle as Jim Moriarty to Jack Lowden as Dr. John Watson, here's who would be cast in Sherlock if the show were made today.
+---------
+
+# Ryan Reynolds’ Near-Perfect Action Movie Is a 100-Day Streaming Hit
+
+Movie News, Mayday, Apple TV, Ryan Reynolds, Kenneth Branagh
+
+Wed, 16 Dec 2026 10:30:12 GMT
+
+https://collider.com/mayday-ryan-reynolds-apple-tv-streaming-success-100-days/
+
+Apple TV's action comedy Mayday, starring Ryan Reynolds and Kenneth Branagh, has hit a major milestone in its streaming run.
+---------
+
+# 5 Elite British Thriller Series To Binge on Netflix
+
+TV, Thriller, Black Doves, Peaky Blinders, Netflix
+
+Wed, 16 Dec 2026 10:24:12 GMT
+
+https://collider.com/british-thriller-shows-netflix-elite-binge/
+
+These are the best thriller shows to binge on Netflix right now, from the intense Bodyguard to the entertaining Black Doves.
+---------
+
+# The 5 Greatest Post-Punk Bands, Ranked
+
+Music Features, David Byrne, Talking Heads, Music, Punk
+
+Wed, 16 Dec 2026 10:08:12 GMT
+
+https://collider.com/post-punk-best-bands/
+
+A look at the top bands of the post-punk genre, from Joy Division to Fontaines D.C.
+---------
+
+# ‘Avengers: Doomsday’ and ‘Dune: Part 3’ Eye $1 Billion Box Office Debut
+
+Movie News, Avengers: Doomsday, Dune: Part Three, Science Fiction, Marvel Studios
+
+Wed, 16 Dec 2026 10:00:12 GMT
+
+https://collider.com/avengers-doomsday-dune-3-box-office-projections-billion/
+
+Avengers: Doomsday and Dune: Part Three are projected to gross a combined $1.07 billion worldwide, nearly doubling Barbenheimer's debut.
+---------
+
+# Despite ’Dead City’s Cancellation, The Walking Dead Is Officially Securing Its Long-Term Future on Television
+
+TV Features, The Walking Dead: Dead City, AMC, Jeffrey Dean Morgan, The Walking Dead
+
+Wed, 16 Dec 2026 05:45:12 GMT
+
+https://collider.com/the-walking-dead-franchise-future-shows-in-development/
+
+With Dead City set to end after Season 3, The Walking Dead is making moves to expand the franchise, including the development of three new spin-offs.
+---------
+
+# 'Reacher' Meets 'The Grinch' in Alan Ritchson's Prime Video Masterclass
+
+Movie Features, Arnold Schwarzenegger, Alan Ritchson, The Man with the Bag, Prime Video
+
+Wed, 16 Dec 2026 05:34:12 GMT
+
+https://collider.com/alan-ritchson-arnold-schwarzeneggers-man-with-the-bag-prime-video-hit-streaming-december-2026/
+
+Prime Video's Christmas comedy Man With the Bag, now their most-streamed movie, brings together action icons Alan Ritchson and Arnold Schwarzenegger.
+---------
+
+# 9 Saddest 'Far Side' Comic Strips of All Time, Ranked
+
+Books and Comics, Comics, 1980s, 1990s, Classics
+
+Wed, 16 Dec 2026 05:27:12 GMT
+
+https://collider.com/far-side-comic-strips-saddest-ranked/
+
+Far Side tackled some dark topics, with everything from the Cold War to climate change inspiring Gary Larson’s saddest comic strips.
+---------
+
+# The Definitive Way To Experience This Classic Masterpiece Is as an Audiobook
+
+Books and Comics, Books, Fantasy, The Odyssey, Ian McKellen
+
+Wed, 16 Dec 2026 05:07:12 GMT
+
+https://collider.com/the-odyssey-audiobook-ian-mckellen-best-version/
+
+Homer's epic poem The Odyssey is a timeless classic masterpiece that is best experienced through the 2005 audiobook narrated by Sir Ian McKellen.
+---------
+
+# We Officially Ranked the 10 Best Sci-Fi Movies of All Time
+
+Movie, Sci-Fi, 2001: A Space Odyssey, Stalker, Solaris
+
+Wed, 16 Dec 2026 04:48:12 GMT
+
+https://collider.com/best-sci-fi-movies-ranked/
+
+These groundbreaking films stretch the limits of imagination, from the dystopian world of Metropolis to The Empire Strikes Back.
+---------
+
+# Every Marvel Character Officially In Avengers: Doomsday
+
+Movie Lists, Avengers: Doomsday, Superhero, Marvel Cinematic Universe
+
+Wed, 16 Dec 2026 03:00:26 GMT
+
+https://movieweb.com/marvel-cast-avengers-doomsday/
+
+The film features 35 characters from across Marvel Comics history.
+---------
+
+# Netflix Is Removing Stephen King's 8-Episode Sci-Fi Miniseries That's a Bingeworthy Must-See
+
+TV News, 11/22/63, Stephen King, Thriller, Sci-Fi, Coming/Leaving Streaming
+
+Wed, 16 Dec 2026 02:00:16 GMT
+
+https://movieweb.com/11-22-63-stephen-king-leave-netflix-january-2027/
+
+One of the best plot twists in all of King's body of work.
+---------
+
+# Sam Worthington & Jim Caviezel's New Historical Epic Makes Box Office History Ahead of 'Dunesday'
+
+Movie News, Zero A.D.:  The Birth of Christ, Thriller, Drama, History, Sam Worthington, James Caviezel, Box Office Milestones
+
+Wed, 16 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/zero-ad-december-2026-box-office/
+
+Defying cautious forecasts, a gritty biblical thriller backed by crowdfunded tickets just toppled a juggernaut franchise.
+---------
+
+# "Speed Meets Air Force One" as New 101-Minute Action Thriller Officially Sets New Release
+
+Movie News, The Beast, Samuel L. Jackson, Action, Thriller, Blu-ray
+
+Wed, 16 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/the-beast-4k-blu-ray-release/
+
+Aura Entertainment is preparing a 4K Blu-ray release of Samuel L. Jackson and Joel Kinnaman's 101-minute action thriller 'The Beast.'
+---------
+
+# 'Avengers: Doomsday' Rotten Tomatoes Score Obliterates Expectations
+
+Movie News, Avengers: Doomsday, Marvel Cinematic Universe, Superhero, Rotten Tomatoes
+
+Tue, 15 Dec 2026 23:39:25 GMT
+
+https://movieweb.com/avengers-doomsday-rotten-tomatoes/
+
+The film does not live up to 'Infinity War' or 'Endgame.'
+---------
+
 # Spider-Man: Brand New Day’s Extended Version Officially Sets Netflix Release Date
 
 Movies, Spider-Man: Brand New Day
