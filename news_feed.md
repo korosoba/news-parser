@@ -1,3 +1,388 @@
+# Steam Officially Makes 8 Games Completely Free Forever (December 17)
+
+Gaming, Steam
+
+Thu, 17 Dec 2026 07:30:19 GMT
+
+https://screenrant.com/steam-8-free-games-december-17-2026/
+
+Steam regularly gets free games, some of which are free to keep forever, and users have 8 new options this week to choose from - or get them all.
+---------
+
+# Crunchyroll Unveils Official Title And First Look At Makoto Shinkai’s Next Big Film
+
+Anime
+
+Thu, 17 Dec 2026 07:16:57 GMT
+
+https://screenrant.com/makoto-shinkai-next-movie-window-between-us/
+
+Five years after Suzume, Crunchyroll reveals the official title and first look at Makoto Shinkai's boldest 2027 anime movie.
+---------
+
+# PlayStation Plus Gamers Can Grab A Free 10/10 Masterpiece Right Now
+
+Gaming, PlayStation Plus
+
+Thu, 17 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/playstation-plus-free-10-rated-masterpiece-astro-bot/
+
+PlayStation Plus has released a number of new games for its Extra and Premium tiers, which includes a 10/10 masterpiece that's available now.
+---------
+
+# ABC’s 180-Episode Mystery Was Even More Influential Than Lost
+
+TV, Masked Recs
+
+Thu, 17 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/desperate-housewives-abc-mystery-show-influential/
+
+Its secrets and thrills inspired mystery shows for years, while this show's 8-season run drew larger audiences and more awards than Lost ever managed.
+---------
+
+# Netflix's 16-Episode Fantasy Series Delivers A Masterclass In Worldbuilding
+
+TV, Masked Recs
+
+Thu, 17 Dec 2026 06:00:18 GMT
+
+https://screenrant.com/wednesday-netflix-fantasy-worldbuilding/
+
+Psychic visions, living artwork and a new breed of lethal supernatural monster turn familiar oddities into tangible stakes for Netflix's fantasy hit.
+---------
+
+# Steam Gamers Can Download And Keep A 9/10 Single-Player Game Completely Free
+
+Gaming, Steam, PC
+
+Thu, 17 Dec 2026 05:30:18 GMT
+
+https://screenrant.com/steam-free-game-single-player-back-then-december-2026/
+
+Steam users looking for a new free game can download and keep this critically acclaimed single-player title forever.
+---------
+
+# Star Wars 50th Anniversary MTG Set Will Deliver The Ultimate Original Trilogy Collectible
+
+Gaming, Star Wars, Magic: The Gathering, PC
+
+Thu, 17 Dec 2026 05:01:18 GMT
+
+https://screenrant.com/star-wars-mtg-universes-beyond-signature-collectible/
+
+Star Wars' upcoming 50th anniversary MTG set will likely feature one of the most valuable original trilogy collectibles of 2027.
+---------
+
+# 28 Years Later, A Space Opera Masterpiece Is Still One Of The Best-Written Sci-Fi Shows
+
+Classic TV, Masked Recs
+
+Thu, 17 Dec 2026 04:45:18 GMT
+
+https://screenrant.com/babylon-5-best-written-sci-fi-space-opera/
+
+A space opera masterpiece that first premiered over a decade ago surprisingly remains one of the best-written science fiction series of all time.
+---------
+
+# The Most Frustrating Thing About MCU Movies According To Sebastian Stan
+
+Exclusive, Avengers: Doomsday, Marvel Cinematic Universe
+
+Thu, 17 Dec 2026 04:41:37 GMT
+
+https://screenrant.com/avengers-doomsday-sebastian-stan-mcu-secrecy-complaint/
+
+Exclusive: Sebastian Stan reveals the double edged sword of starring in Marvel films and the fanbase that comes with being Bucky Barnes.
+---------
+
+# 10 Things The Fellowship Of The Ring Does Better Than The Two Towers & Return Of The King
+
+Movies, The Lord of the Rings: The Fellowship of the Ring, The Lord of the Rings
+
+Thu, 17 Dec 2026 04:30:18 GMT
+
+https://screenrant.com/lord-of-the-rings-fellowship-of-the-ring-better-than-sequels/
+
+Peter Jackson's The Lord of the Rings is one of the greatest film trilogies, and The Fellowship of the Ring couldn't have been a better beginning.
+---------
+
+# Legendary '90s Space Western Returns in July With New $77 Release
+
+Anime, Trigun
+
+Thu, 17 Dec 2026 04:55:11 GMT
+
+https://www.cbr.com/trigun-vash-the-stampede-statue-release/
+
+Trigun's Vash the Stampede is back in a stunning new collectible release fans won't want to miss.
+---------
+
+# 10 PS2 Games Ranked to Find the Greatest of All Time
+
+Games, PlayStation 2
+
+Thu, 17 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/greatest-ps2-games-all-time-ranked-list/
+
+CBR ranks the best PS2 games ever, including classics like Final Fantasy 10 and Kingdom Hearts.
+---------
+
+# Netflix’s 8-Part Gothic Horror Show Is a Rare Streaming Gem With Zero Bad Episodes
+
+TV, The Fall of the House of Usher, Netflix, Horror
+
+Thu, 17 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/netflix-the-fall-of-the-house-of-usher-flawless-hidden-gem/
+
+Director Mike Flanagan's take on Edgar Allan Poe's collected works resulted in one of the best horror miniseries ever to stream on Netflix.
+---------
+
+# 20 Greatest Batman Quotes From The Comics
+
+Comics, Batman
+
+Thu, 17 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/best-batman-quotes-from-the-comics/
+
+The Dark Knight is brooding and serious, and more often than not, he knows exactly what to say to ensure his words are never forgotten.
+---------
+
+# Russo Bros. Tell Fans 'Form Your Own Opinions' as Avengers: Doomsday Sets Record-Low RT Score
+
+Movies, Avengers: Doomsday
+
+Thu, 17 Dec 2026 04:27:05 GMT
+
+https://www.cbr.com/avengers-doomsday-criticism-joe-russo-response/
+
+Avengers: Doomsday is officially the lowest-rated Marvel Cinematic Universe film on Rotten Tomatoes.
+---------
+
+# 5 Overpowered Anime Heroes Stronger Than Sung Jinwoo
+
+Anime, Solo Leveling
+
+Thu, 17 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/op-anime-heroes-stronger-than-sung-jinwoo-list/
+
+Sung Jinwoo gets increasingly powerful in Solo Leveling, but he doesn't stand a chance against the most overpowered anime characters ever.
+---------
+
+# Officially Converting Dungeons and Dragons Fans Into Comic Book Fans, One Story Arc at a Time
+
+Comics, Dungeons and Dragons
+
+Thu, 17 Dec 2026 04:03:06 GMT
+
+https://www.cbr.com/dungeons-and-dragon-lanzing-kelly-dark-horse-interview/
+
+In a CBR exclusive interview, Jackzon Lanzing and Collin Kelly talk about why their new Dungeons and Dragon comic book kept them doing licensed comics
+---------
+
+# Hollywood Legend Clark Gable "Stars" in New Streaming Series 66 Years After His Death
+
+Movies, Clark Gable: Tall, Dark, and Handsome
+
+Thu, 17 Dec 2026 03:47:02 GMT
+
+https://www.cbr.com/clark-gable-ai-acting-return/
+
+Remember Clark Gable? He's back... in AI form.
+---------
+
+# 10 Forgotten Power Fantasy Anime Like Solo Leveling, But Better
+
+Anime, Solo Leveling, Innovation
+
+Thu, 17 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/forgotten-power-fantasy-anime-better-than-solo-leveling/
+
+The best power fantasy anime give their heroes a little attitude, throw genuinely dangerous enemies their way and make every big win feel impressive.
+---------
+
+# 7 N64 Games Where Every Element Earns a Perfect Score
+
+Games, Nintendo 64, Nintendo
+
+Thu, 17 Dec 2026 03:30:11 GMT
+
+https://www.cbr.com/best-nintendo-64-games-perfect-score-list/
+
+The greatest N64 games, like Ocarina of Time, are so good they deserve a perfect 10/10 score.
+---------
+
+# All 4 Quentin Tarantino Crime Thriller Movies, Ranked
+
+Movie, Quentin Tarantino, Pulp Fiction, Reservoir Dogs, Crime
+
+Thu, 17 Dec 2026 05:26:12 GMT
+
+https://collider.com/quentin-tarantino-best-crime-thrillers-ranked-list/
+
+Quentin Tarantino has perfected the crime thriller genre with four iconic films.
+---------
+
+# Peacock’s 8-Part Gritty Crime Thriller Is the Perfect Weekend Binge
+
+TV Features, Amanda Seyfried, Peacock, Thriller, Long Bright River
+
+Thu, 17 Dec 2026 04:56:12 GMT
+
+https://collider.com/peacock-best-mystery-thriller-long-bright-river-amanda-seyfried/
+
+Amanda Seyfried stars in Peacock’s eight-episode crime thriller Long Bright River as a Philadelphia cop searching for her missing sister.
+---------
+
+# Before 'Doomsday,' Paul Rudd Changed This Classic Franchise's Formula
+
+Movie Features, Paul Rudd, Avengers: Doomsday, Halloween: The Curse of Michael Myers, HBO Max
+
+Thu, 17 Dec 2026 04:53:12 GMT
+
+https://collider.com/paul-rudd-avengers-doomsday-marvel-halloween-6-streaming-hbo-max-december-2026/
+
+Before he was an MCU member, Paul Rudd joined the classic Halloween franchise in Halloween 6: The Curse of Michael Myers, now streaming on HBO Max.
+---------
+
+# Disney+’s Overlooked 4-Part Sitcom Revival Is the Perfect Weekend Binge
+
+TV Features, Malcolm in the Middle, Malcolm in the Middle: Life's Still Unfair, Disney+, Hulu
+
+Thu, 17 Dec 2026 04:43:12 GMT
+
+https://collider.com/disney-plus-malcolm-in-the-middle-sitcom-revival/
+
+Malcolm in the Middle: Life’s Still Unfair revisited the most dysfunctional family in TV history, and it’s worth checking out.
+---------
+
+# FX's 7-Episode Thriller Miniseries From 'The OA' Creators Is the Perfect Winter Binge
+
+TV Features, A Murder at the End of the World, Emma Corrin, Brit Marling, FX
+
+Thu, 17 Dec 2026 04:15:12 GMT
+
+https://collider.com/murder-at-the-end-of-the-world-fx-thriller-perfect-winter-binge/
+
+FX’s A Murder at the End of the World, from the creators of The OA and starring Emma Corrin, is still the perfect winter binge.
+---------
+
+# Sonic the Hedgehog Needs To Change Its Formula When It Comes to Jim Carrey
+
+Movie Features, Sonic the Hedgehog, Jim Carrey, Sonic the Hedgehog 4, Keanu Reeves
+
+Thu, 17 Dec 2026 04:03:12 GMT
+
+https://collider.com/sonic-the-hedgehog-4-trailer-jim-carrey-dr-robotnik-villain-again/
+
+Jim Carrey appears to be the villain once again in Sonic the Hedgehog 4, but is this franchise returning to the same well one too many times?
+---------
+
+# 5 High Fantasy Shows From the 2010s That Are Perfect From Start to Finish
+
+TV, Fantasy, Adventure Time, Over the Garden Wall, The Legend of Korra
+
+Thu, 17 Dec 2026 04:01:12 GMT
+
+https://collider.com/high-fantasy-shows-2010s-perfect-start-to-finish/
+
+From the coming-of-age series Adventure Time to animated miniseries Over the Garden Wall, these are the most perfect high fantasy shows of the 2010s.
+---------
+
+# Patrick Stewart’s Sci-Fi Masterpiece Is a Streaming Hit Decades After Its Debut
+
+TV Features, Star Trek, Star Trek: The Next Generation, Patrick Stewart, Sci-Fi
+
+Thu, 17 Dec 2026 03:59:12 GMT
+
+https://collider.com/star-trek-the-next-generation-best-series-streaming-hit/
+
+Star Trek: The Next Generation is thriving on streaming today thanks to its enduring characters and stories.
+---------
+
+# HBO’s ‘Harry Potter’ Series Set for Major Expansion Ahead of Christmas Release
+
+TV News, Harry Potter, HBO, HBO Max, Fantasy
+
+Thu, 17 Dec 2026 03:00:22 GMT
+
+https://collider.com/hbo-harry-potter-british-sign-language-expansion/
+
+HBO's Harry Potter series is less than 10 days away, and the new adaptation will be a historic first for the platform.
+---------
+
+# Jackie Chan and Chris Tucker’s $850 Million Action Trilogy Sets New Release for 2027
+
+Movie News, Jackie Chan, Chris Tucker, Action, Rush Hour
+
+Thu, 17 Dec 2026 02:30:12 GMT
+
+https://collider.com/jackie-chan-chris-tucker-rush-hour-trilogy-4k-blu-ray-collection/
+
+Jackie Chan and Chris Tucker's Rush Hour trilogy is returning with a new release following the announcement of a fourth movie.
+---------
+
+# 'Avengers: Doomsday' Star Simu Liu Teases Answers to a Five-Year-Old MCU Mystery [Exclusive]
+
+Exclusives, Shang-Chi and the Legend of the Ten Rings, Avengers: Doomsday, Marvel Cinematic Universe
+
+Thu, 17 Dec 2026 06:09:09 GMT
+
+https://movieweb.com/avengers-doomsday-ten-rings/
+
+The MCU star addressed what to expect from his character in the upcoming blockbuster.
+---------
+
+# All 10 Chris Evans Movies Since 'Avengers: Endgame,' Ranked
+
+Movie Lists, Chris Evans, Avengers: Endgame, Marvel Cinematic Universe
+
+Thu, 17 Dec 2026 03:00:26 GMT
+
+https://movieweb.com/chris-evans-movies-since-endgame/
+
+His post-Marvel career includes unexpected villains, romantic leads, and a few movies worth revisiting.
+---------
+
+# New 'Conjuring' Movie Receives First Major Plot Details Ahead of Franchise Expansion
+
+Movie News, The Revenge of La Llorona, Horror, The Conjuring Universe, The Curse of La Llorona
+
+Thu, 17 Dec 2026 02:55:14 GMT
+
+https://movieweb.com/the-revenge-of-la-llorena-franchise-update/
+
+The Olvera family can never catch a break.
+---------
+
+# Andrew Scott's R-Rated Movie Officially Expands to 970+ Theaters After Scoring Big With Audiences
+
+Movie News, Elsinore, Andrew Scott, Box Office Milestones, Biography, Drama
+
+Thu, 17 Dec 2026 02:00:16 GMT
+
+https://movieweb.com/elsinore-december-2026-box-office/
+
+This moving true story of a stage actor taking on 'Hamlet' amid a private health crisis has put Scott in the Oscar race.
+---------
+
+# Chris Pratt’s New Sci-Fi Adventure Movie Officially Expands With ‘Star Wars’ Icon
+
+Movie News, Chris Pratt, The Traveler, Sci-Fi, Adventure, Felicity Jones
+
+Thu, 17 Dec 2026 01:43:13 GMT
+
+https://movieweb.com/the-traveler-chris-pratt-felicity-jones/
+
+Directors Zach Lipovsky and Adam Stein reunite after Final Destination Bloodlines for a more intimate sci-fi story with Pratt and a 'Star Wars' icon.
+---------
+
 # Russo Brothers Warns That Avengers: Doomsday Is “Not A Safe Movie”
 
 Movies, Marvel Cinematic Universe, Avengers: Doomsday
