@@ -1,3 +1,421 @@
+# Prime Video's Chris Evans Action Movie With Near-Perfect RT Audience Score Has One Of Its Best Casts
+
+Movies, Masked Recs
+
+Thu, 17 Dec 2026 22:54:33 GMT
+
+https://screenrant.com/prime-video-red-one-action-movie-cast-best/
+
+Chris Evans' action movie is climbing Prime Video's charts as Avengers: Doomsday deals with controversy, and it has one of the streamer's best casts.
+---------
+
+# Guy Ritchie Sets New Peacock TV Series With ’80s Icon
+
+TV, Guy Ritchie, Eddie Murphy
+
+Thu, 17 Dec 2026 22:49:46 GMT
+
+https://screenrant.com/eddie-murphy-guy-ritchie-the-chairman-peacock-order/
+
+Guy Ritchie sets a new Peacock TV series alongside an iconic star from the 1980s, marking an interesting collaboration between the two talents.
+---------
+
+# Dragon Ball Super: Beerus Episode 11 Release Date & Time
+
+Anime, Dragon Ball Super: Beerus, Dragon Ball
+
+Thu, 17 Dec 2026 22:43:08 GMT
+
+https://screenrant.com/dragon-ball-super-beerus-episode-11-release-date-time/
+
+After a dirty cheap shot sidelines Goku, Vegeta finally steps up to face Golden Frieza in Dragon Ball Super: Beerus Episode 11.
+---------
+
+# Netflix Confirms Massive New $4 Billion Streaming Deal For Nearly 100-Year-Old Global Event
+
+TV, Netflix, FIFA
+
+Thu, 17 Dec 2026 22:22:28 GMT
+
+https://screenrant.com/netflix-fifa-streaming-exclusive-deal-2030-2034-world-cup/
+
+Netflix has officially reached a major agreement with FIFA for the World Cup, changing the game for countless fans of one of the biggest sports ever.
+---------
+
+# How To Train Your Dragon 2's Big Villain Change Nails The Point Of Live-Action Remakes That Disney Often Misses
+
+Movies, How To Train Your Dragon 2, How to Train Your Dragon
+
+Thu, 17 Dec 2026 22:20:19 GMT
+
+https://screenrant.com/how-to-train-your-dragon-2-live-action-remake-changes-right/
+
+Confirmed changes are coming for How To Train Your Dragon 2's villain in the upcoming live-action remake, and it couldn't be more exciting.
+---------
+
+# How To Read The Star Wars Books In Order
+
+Books, Star Wars, Sci-Fi
+
+Thu, 17 Dec 2026 22:06:19 GMT
+
+https://screenrant.com/star-wars-expanded-universe-books-reading-order-guide/
+
+Let us be your guide for reading your way through a galaxy far, far away, Legends and Disney canon eras included.
+---------
+
+# All 3 Avengers Teams In Doomsday Explained
+
+Movies, Avengers: Doomsday, The Avengers, Marvel Cinematic Universe
+
+Thu, 17 Dec 2026 22:00:19 GMT
+
+https://screenrant.com/doomsday-avengers-teams-explained/
+
+Avengers: Doomsday features three Avengers teams, each with their own unique combinations of powers and roles, and their fates differ at the end.
+---------
+
+# Steam Adds Free Christmas-Themed Horror Game With 9/10 Reviews
+
+Gaming, Steam, PC
+
+Thu, 17 Dec 2026 22:00:19 GMT
+
+https://screenrant.com/steam-free-christmas-themed-horror-game-december-2026/
+
+Steam users looking to get into the holiday spirit may want to consider this well-received free horror title with a festive twist.
+---------
+
+# Avengers: Doomsday Star Confirms Disney Cut Several Fight Scenes
+
+Movies, Avengers: Doomsday, The Avengers, Marvel Cinematic Universe
+
+Thu, 17 Dec 2026 21:50:53 GMT
+
+https://screenrant.com/avengers-doomsday-cut-fight-scenes-letitia-wright/
+
+An Avengers: Doomsday star has confirmed that the new MCU movie scrapped several fight scenes, telling fans to ask the studio about the cuts.
+---------
+
+# 10 Best Sci-Fi TV Shows Of 2026
+
+Streaming TV, Sci-Fi
+
+Thu, 17 Dec 2026 21:50:14 GMT
+
+https://screenrant.com/10-best-sci-fi-tv-shows-of-2026/
+
+2026 has delivered exciting new sci-fi titles and expanded beloved ongoing series. Looking back, these ten shows stood out above the rest.
+---------
+
+# Hulu's Answer to Ted Lasso Secures Third and Final Season
+
+TV, Chad Powers, Hulu
+
+Thu, 17 Dec 2026 22:30:57 GMT
+
+https://www.cbr.com/chad-powers-renewed-season-3-hulu/
+
+It's the beginning of the end for Hulu's sports comedy series.
+---------
+
+# Dylan O'Brien Reunites With Sam Raimi for Remake of 48-Year-Old Horror Cult Classic
+
+Movies, Magic, Send Help, Horror
+
+Thu, 17 Dec 2026 22:16:03 GMT
+
+https://www.cbr.com/dylan-obrien-reunites-with-sam-raimi-for-magic-remake/
+
+The Send Help actor-director team are reuniting for a psychological horror.
+---------
+
+# 10 Best Nintendo DS Games, Ranked Once and for All
+
+Games, Nintendo, Video Games
+
+Thu, 17 Dec 2026 22:15:12 GMT
+
+https://www.cbr.com/best-nintendo-ds-games-ranked/
+
+Titles like Radiant Historia and Mario Kart DS are among the greatest Nintendo DS games of all time.
+---------
+
+# HBO's Game of Thrones Spinoff Is Adapting a George RR Martin Story Even Book Readers Haven't Seen
+
+TV, A Knight Of The Seven Kingdoms, Game Of Thrones, George R.R. Martin
+
+Thu, 17 Dec 2026 22:07:50 GMT
+
+https://www.cbr.com/a-knight-of-the-seven-kingdoms-season-2-george-r-r-martin-story/
+
+An untold story from George RR Martin's Game of Thrones universe is unearthed.
+---------
+
+# Forgotten DC Team Seven Soldiers of Victory Had One Of The Greatest Comics of the 2000s
+
+Comics, DC Comics, grant morrison
+
+Thu, 17 Dec 2026 22:00:12 GMT
+
+https://www.cbr.com/forgotten-dc-team-seven-soldiers-of-victory-greatest-comics-2000s/
+
+A long-forgotten DC golden age team was brought back by legendary writer Grant Morrison for one of the best DC stories of the 21st century.
+---------
+
+# 10 Most Universally Beloved Disney Movies Released Before 2000, Ranked
+
+Movies, Disney, Animation, The Lion King
+
+Thu, 17 Dec 2026 22:00:12 GMT
+
+https://www.cbr.com/beloved-disney-movies-released-before-2000-list/
+
+Disney has put out dozens of fantastic films, but only a handful, such as Beauty and the Beast, are loved by seemingly everyone who watches them.
+---------
+
+# James McAvoy's 3-Part Dune Series Does Frank Herbert Better Than Denis Villeneuve
+
+TV, Denis Villeneuve, james mcavoy, Dune
+
+Thu, 17 Dec 2026 21:44:12 GMT
+
+https://www.cbr.com/james-mcavoy-children-of-dune-vs-denis-villeneuve-dune/
+
+Denis Villeneuve's Dune is a feat of cinema but gets one thing wrong.
+---------
+
+# 6 Fantasy Series With Hard Magic Systems Mistborn and Stormlight Fans Should Read in 2026
+
+Books, Mistborn, Fantasy, The Stormlight Archive
+
+Thu, 17 Dec 2026 21:30:11 GMT
+
+https://www.cbr.com/hard-magic-book-series-like-mistborn-stormlight-list/
+
+Fans of Brandon Sanderson's hard magic systems should read these other fantasy novel series.
+---------
+
+# 10 Best Romance Anime of 2026, Ranked
+
+Anime, Ranma 1/2, Shojo, Romance, You and I Are Polar Opposites, Innovation
+
+Thu, 17 Dec 2026 21:15:11 GMT
+
+https://www.cbr.com/best-romance-anime-of-2026-ranked/
+
+From Netflix's breakout The Ramparts of Ice to the long-awaited Hana-Kimi, 2026, delivered some of the most swoon-worthy romance anime in years.
+---------
+
+# Grey's Anatomy Star Ellen Pompeo Returns in New Role for Hulu's Crime Anthology Season 2
+
+TV, Good American Family
+
+Thu, 17 Dec 2026 21:08:12 GMT
+
+https://www.cbr.com/good-american-family-season-2-lorena-bobbitt-ellen-pompeo/
+
+Season 2 tells the ripped-from-the-headlines story of one of the most infamous criminals of the 1990s.
+---------
+
+# 8 Essential Whodunit Books for Beginners
+
+Books and Comics, Mystery, The Thursday Murder Club, Sherlock, Agatha Christie
+
+Thu, 17 Dec 2026 22:52:12 GMT
+
+https://collider.com/essential-whodunit-books-beginners/
+
+For readers exploring the whodunit genre for the first time, mystery books like The Thursday Murder Club and The Big Sleep are a great place to start.
+---------
+
+# The 10 Most Essential Romance Movies of the Last 100 Years, Ranked
+
+Movie, Romance, The Notebook, The Princess Bride, Moulin Rouge!
+
+Thu, 17 Dec 2026 22:45:12 GMT
+
+https://collider.com/most-essential-romantic-movies-last-100-years-ranked/
+
+The Notebook, Titanic, and Ghost are among the best and most essential romantic movies of the last 100 years.
+---------
+
+# Hulu’s Forgotten 8-Part Miniseries Is a Perfect Binge From Start to Finish
+
+TV Features, Fleishman is in Trouble, Hulu, Jesse Eisenberg, Claire Danes
+
+Thu, 17 Dec 2026 22:27:12 GMT
+
+https://collider.com/fleishman-is-in-trouble-hulu-miniseries-perfect-binge/
+
+FX's Emmy-nominated miniseries Fleishman Is in Trouble, starring Jesse Eisenberg and Claire Danes, is still a must-watch 4 years after its release.
+---------
+
+# ‘Star Trek: The Next Generation’ and ‘Deep Space Nine’ Producer Hans Beimler Dead at 73
+
+TV News, Star Trek, Star Trek: Deep Space Nine, Star Trek: The Next Generation, Obituary
+
+Thu, 17 Dec 2026 22:25:48 GMT
+
+https://collider.com/star-trek-the-next-generation-deep-space-nine-producer-hans-beimler-dead-at-73/
+
+Hans Beimler, who produced Star Trek: The Next Generation and Deep Space Nine, has died at the age of 73.
+---------
+
+# 6 Elite Sci-Fi Books That Defined the 1980s
+
+Books and Comics, Sci-Fi, Books, William Gibson, Margaret Atwood
+
+Thu, 17 Dec 2026 22:19:12 GMT
+
+https://collider.com/sci-fi-books-defined-the-1980s/
+
+Neuromancer by William Gibson and Ender's Game by Orson Scott Card are among the best sci-fi books of the 1980s.
+---------
+
+# The 6 Longest Video Games To Beat
+
+Gaming, Video Game, Persona 5, Baldur's Gate, Monster Hunter
+
+Thu, 17 Dec 2026 22:09:12 GMT
+
+https://collider.com/longest-video-games-beat-main-story/
+
+Great games like Persona 5 and Baldur's Gate 3 feature sprawling and ever-evolving narratives that will demand hours upon hours from dedicated gamers.
+---------
+
+# ‘The Witcher 4’ Director Teases Game-Changing Update for the Highly Anticipated Sequel
+
+Gaming News, The Witcher 3: Wild Hunt, The Witcher, CD Projekt Red, Liam Hemsworth
+
+Thu, 17 Dec 2026 22:00:12 GMT
+
+https://collider.com/the-witcher-4-update-cd-projekt-red/
+
+The Witcher 3: Wild Hunt's official successor gets an update from the developer boss, who confirms major progress on the game.
+---------
+
+# All 6 Hunger Games Movies, Ranked by Violence
+
+Movie, The Hunger Games, The Hunger Games: Mockingjay - Part 2, The Hunger Games: Sunrise on the Reaping
+
+Thu, 17 Dec 2026 21:57:12 GMT
+
+https://collider.com/hunger-games-movies-ranked-violence/
+
+Which film takes violence furthest? We rank all six, from the horrors of Mockingjay – Part 1 to Catching Fire.
+---------
+
+# Apple TV’s Overlooked 7-Part Conspiracy Thriller Is the Perfect Weekend Binge
+
+TV Features, Manhunt, Apple TV, Thriller
+
+Thu, 17 Dec 2026 21:48:12 GMT
+
+https://collider.com/apple-tv-conspiracy-thriller-series-manhunt/
+
+Apple TV’s Manhunt turns the search for John Wilkes Booth into a tense thriller about the fight over Lincoln’s legacy.
+---------
+
+# Disney’s Very Twisted ‘Riverdale’ Replacement Officially Starts Filming
+
+TV News, Afterlife With Archie, Disney+, Roberto Aguirre-Sacasa, Riverdale
+
+Thu, 17 Dec 2026 21:45:23 GMT
+
+https://collider.com/disney-riverdale-replacement-afterlife-with-archie-filming-start/
+
+Disney’s answer to Riverdale, Afterlife With Archie, has officially taken its first major step forward. Read on for more.
+---------
+
+# 'Landman' & 'Lioness' Are Good, But Paramount's 364-Episode Crime Series Is a 950-Day Streaming Hit
+
+TV News, Criminal Minds, Paramount Plus, Hot on Streaming, Landman, Lioness, Crime
+
+Thu, 17 Dec 2026 22:30:16 GMT
+
+https://movieweb.com/criminal-minds-stream-paramount-december-2026/
+
+After 20 seasons, the hit crime thriller is as strong as ever.
+---------
+
+# 15 Biggest Questions After 'Dune: Part Three's Ending, Explained
+
+Movie Lists, Dune: Part Three, Sci-Fi
+
+Thu, 17 Dec 2026 22:00:17 GMT
+
+https://movieweb.com/dune-part-three-ending-explained-biggest-questions/
+
+Explaining what the books include that the movies left out.
+---------
+
+# The 10 Best Action TV Shows of 2026, Ranked
+
+TV Lists, Action, Reacher, Lioness
+
+Thu, 17 Dec 2026 21:35:27 GMT
+
+https://movieweb.com/action-tv-shows-2026-ranked/
+
+Explosive finales, brutal fight scenes, and some very dangerous people made this a standout year for action on TV.
+---------
+
+# Matthew McConaughey Becomes U.S. President in Star-Studded Netflix Movie 17 Years in the Making
+
+Movie News, Matthew McConaughey, Netflix, Comedy, Affairs of State
+
+Thu, 17 Dec 2026 21:26:24 GMT
+
+https://movieweb.com/matthew-mcconaughey-affairs-of-state-netflix/
+
+The 57-year-old is officially in his presidential era.
+---------
+
+# One of the Bloodiest TV Shows in History Officially Revived 10 Months After Being Canceled
+
+TV News, Spartacus: House of Ashur, Amazon MGM Studios, Drama, Action
+
+Thu, 17 Dec 2026 21:22:34 GMT
+
+https://movieweb.com/spartacus-house-of-ashur-season-2-revived/
+
+In an historic twist, this unbreakable interpretation of classical history is returning after all.
+---------
+
+# 'Avengers: Doomsday's Ending & Credits Scene Explained: 18 Biggest Questions
+
+Movie Lists, Avengers: Doomsday, Marvel Cinematic Universe, Superhero
+
+Thu, 17 Dec 2026 21:12:03 GMT
+
+https://movieweb.com/avengers-doomsday-ending-credits-questions/
+
+Making sense of the many unexplained reveals in the movie.
+---------
+
+# Robert De Niro & Liam Neeson's Historical Epic Officially Sets New Release 40 Years Later
+
+Movie News, The Mission, Robert De Niro, Liam Neeson, Drama, Blu-ray
+
+Thu, 17 Dec 2026 21:00:17 GMT
+
+https://movieweb.com/the-mission-robert-de-niro-4k-blu-ray-release/
+
+The Palme d'Or-winning masterpiece is finally making a comeback, giving a timeless classic the spotlight it deserves.
+---------
+
+# Live-Action 'Attack On Titan' Movie Takes Big Step Forward With Perfect Director
+
+Movie News, Attack on Titan, Attack On Titan, Juan Antonio Bayona, Action
+
+Thu, 17 Dec 2026 20:50:19 GMT
+
+https://movieweb.com/attack-on-titan-ja-bayona-director/
+
+'Attack on Titan' is finally getting the live-action treatment from the perfect director.
+---------
+
 # All 7 Marvel Movies Upcoming After Avengers: Doomsday, Ranked By Hype
 
 Movies, Marvel Cinematic Universe, Avengers: Doomsday
