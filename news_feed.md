@@ -1,3 +1,443 @@
+# All 7 Marvel Movies Upcoming After Avengers: Doomsday, Ranked By Hype
+
+Movies, Marvel Cinematic Universe, Avengers: Doomsday
+
+Thu, 17 Dec 2026 19:11:45 GMT
+
+https://screenrant.com/upcoming-marvel-movies-after-avengers-doomsday-ranked-hype/
+
+Avengers: Doomsday and Secret Wars promise an explosive ending to the Multiverse Saga, but Marvel's movie future still includes some huge projects.
+---------
+
+# Best-Selling American Novels Of All Time
+
+Books, History, Thriller, Drama, Dan Brown, The Da Vinci Code, The Bridges of Madison County
+
+Thu, 17 Dec 2026 19:00:20 GMT
+
+https://screenrant.com/best-selling-american-novels-all-time-explained/
+
+Explore bestselling American novels, from The Da Vinci Code to classic and beloved books, with worldwide sales figures.
+---------
+
+# Michael B. Jordan’s New Crime Thriller Remake Sets Major IMAX Release Date
+
+Movies, The Thomas Crown Affair
+
+Thu, 17 Dec 2026 18:52:22 GMT
+
+https://screenrant.com/michael-b-jordan-the-thomas-crown-affair-imax-release/
+
+Ahead of its theatrical bow next year, a crime thriller remake starring Michael B. Jordan is now confirmed to be getting a major IMAX release.
+---------
+
+# Sam Raimi's New Remake Of 48-Year-Old Cult Classic Horror Casts His Latest Thriller Movie Star
+
+Movies, Sam Raimi, Dylan O'Brien
+
+Thu, 17 Dec 2026 18:51:47 GMT
+
+https://screenrant.com/sam-raimi-magic-horror-adaptation-dylan-obrien-casting/
+
+Sam Raimi is reuniting with one of Hollywood's rising stars, as new details are revealed about the horror director's next feature film.
+---------
+
+# For The First Time In 30 Years, TMNT Unveils New April O’Neil Spin-Off Series
+
+Comics, Teenage Mutant Ninja Turtles
+
+Thu, 17 Dec 2026 18:47:22 GMT
+
+https://screenrant.com/tmnt-april-oneil-spin-off-series-idw/
+
+The Teenage Mutant Ninja Turtles franchise officially honors April O'Neil's forty-three-year history with a brand-new series all of her own.
+---------
+
+# Matthew McConaughey And Rosamund Pike To Star In Netflix Rom-Com
+
+Movies, Matthew McConaughey, Rosamund Pike
+
+Thu, 17 Dec 2026 18:43:07 GMT
+
+https://screenrant.com/netflix-affairs-of-state-matthew-mcconaughey-rosamund-pike/
+
+Matthew McConaughey returns to his rom-com roots alongside Rosamund Pike in Netflix's new politically charged romantic comedy.
+---------
+
+# Marvel Reveals Full Powers Of New Avengers Hero
+
+Marvel Comics, The Avengers
+
+Thu, 17 Dec 2026 18:30:20 GMT
+
+https://screenrant.com/avengers-new-hero-paige-powers-grimsby/
+
+The Avengers welcome a brand-new hero, who wields powerful magic that not even Earth's Mightiest Heroes begin to understand in their first encounter.
+---------
+
+# Today's Wordle Hints & Answer - December 17, 2026 (Puzzle #2007)
+
+Gaming, Wordle, Mobile
+
+Thu, 17 Dec 2026 18:28:43 GMT
+
+https://screenrant.com/todays-wordle-hints-answer-december-17-2026-puzzle-2007/
+
+The puzzle for today's Wordle is more of a sound than a phrase, meaning that players who learn through audio clues may have a far easier time.
+---------
+
+# Hit 13-Year-Old Horror Thriller Video Game Series Sets New Movie Adaptation From OG Writer
+
+Movies
+
+Thu, 17 Dec 2026 18:27:51 GMT
+
+https://screenrant.com/outlast-video-game-movie-adaptation-neon-confirmed/
+
+A hit horror thriller video game from 2013 is getting the adaptation treatment, with the original writer on board to work on the film script.
+---------
+
+# David Boreanaz' New Reboot Of Iconic NBC Detective Series Casts Crime Thriller Star & 3 Others
+
+TV, The Rockford Files
+
+Thu, 17 Dec 2026 18:15:49 GMT
+
+https://screenrant.com/rockford-files-nbc-reboot-sean-taylor-eric-roberts-dan-lauria-carmen-salta-casting/
+
+David Boreanaz' highly anticipated reboot of an iconic NBC detective series casts a crime thriller star and three others in guest roles.
+---------
+
+# 10 Unwatchable Anime Filler Arcs Worth Skipping Entirely
+
+Anime, Bleach, Naruto: Shippuden, One Piece, Innovation
+
+Thu, 17 Dec 2026 19:15:11 GMT
+
+https://www.cbr.com/unwatchable-anime-filler-arcs-worth-skipping/
+
+Fans stay divided on different filler arcs across the anime scene, but there are some most consider completely unwatchable.
+---------
+
+# Star Wars Quietly Delays Long-Awaited Prequel Novel Out of 2027
+
+Books, Star Wars, Sci-Fi, Andor
+
+Thu, 17 Dec 2026 19:11:12 GMT
+
+https://www.cbr.com/star-wars-from-the-ashes-andor-prequel-book-delayed-2028/
+
+A highly anticipated Star Wars prequel novel won't be ready in time for the franchise's 50th anniversary.
+---------
+
+# PlayStation Officially Says Goodbye 13 Games December 20
+
+Games, PlayStation 5, PlayStation (Original)
+
+Thu, 17 Dec 2026 19:11:12 GMT
+
+https://www.cbr.com/playstation-officially-removes-13-games-december-20/
+
+Over a dozen games will officially be leaving PlayStation forever on December 20.
+---------
+
+# Cyberpunk 2077 Star Drops a Brutal Truth About the Game
+
+CBR Exclusives, Cyberpunk
+
+Thu, 17 Dec 2026 19:04:39 GMT
+
+https://www.cbr.com/alpha-takahashi-cyberpunk-2077-hanako-arasaka-truth/
+
+I will see you at Embers... please do not make me wait.
+---------
+
+# Cult Classic Power Rangers Stories Are Officially Returning As An All-New Collection
+
+Comics, Power Rangers
+
+Thu, 17 Dec 2026 19:01:13 GMT
+
+https://www.cbr.com/power-rangers-soul-of-the-dragon-and-other-tales-comic/
+
+Tales from the Power Rangers universe!
+---------
+
+# 5 Greatest Brandon Sanderson Books of All Time, According to Goodreads
+
+Books, Brandon Sanderson, Fantasy
+
+Thu, 17 Dec 2026 19:01:13 GMT
+
+https://www.cbr.com/best-brandon-sanderson-books-goodreads-ranked-list/
+
+The top five best Brandon Sanderson books ever, according to how readers have rated them on Goodreads.
+---------
+
+# Yu-Gi-Oh! Brings Back Yugi Muto With 2 Fan-Favorite Christmas Releases
+
+Anime, Yu-Gi-Oh!, Tabletop, toys
+
+Thu, 17 Dec 2026 19:01:13 GMT
+
+https://www.cbr.com/yu-gi-oh-yugi-muto-christmas-sweaters/
+
+Yugi Muto is returning in two festive Yu-Gi-Oh! releases, bringing one of the greatest anime protagonists back for the 2026 holiday season.
+---------
+
+# Resident Evil Producer Sets Movie Adaptation of 13-Year-Old Survival Horror Franchise
+
+Movies, Horror, Resident Evil
+
+Thu, 17 Dec 2026 18:53:32 GMT
+
+https://www.cbr.com/resident-evil-producer-sets-movie-adaptation-of-outlook-survival-horror-franchise/
+
+If you thought Resident Evil was terrifying, say hello to one of the most underrated, bone-chilling IPs ever — coming to theaters.
+---------
+
+# Doctor Who's Final Disney+ Series Officially Sets Release Date
+
+TV, The War Between the Land and the Sea, Disney+, Sci-Fi
+
+Thu, 17 Dec 2026 18:35:28 GMT
+
+https://www.cbr.com/the-war-between-the-land-and-the-sea-release-date-disney-plus-doctor-who/
+
+Doctor Who gets one last hurrah on Disney+.
+---------
+
+# 6 James Bond Movies That Changed the Franchise As We Know It
+
+Movies, James Bond, Thriller, Skyfall
+
+Thu, 17 Dec 2026 18:30:12 GMT
+
+https://www.cbr.com/james-bond-movies-that-changed-franchise-list/
+
+The James Bond franchise always knows how and when to reinvent itself, but some movies, like GoldenEye and Skyfall, have done it better than others.
+---------
+
+# Pride and Prejudice: The Miserable Shoot Behind Darcy’s Proposal
+
+TV, Originals, Pride and Prejudice
+
+Thu, 17 Dec 2026 19:16:12 GMT
+
+https://collider.com/video/pride-and-prejudice-the-miserable-shoot-behind-darcy-s-proposal/
+
+Netflix’s Pride and Prejudice brings Jane Austen’s beloved romance to life with extraordinary attention to detail, but filming Elizabeth Bennet and Mr. Darcy’s story wasn't always romantic. From unbearable heat and a flea-infested filming location to an accidental callback to Colin Firth’s iconic wet shirt moment, the making of this adaptation is full of surprising stories.
+---------
+
+# ‘NCIS’ Just Made Its Most Frustrating Choice With Season 24
+
+TV Features, NCIS, Michael Weatherly, Cote de Pablo, NCIS: Tony & Ziva
+
+Thu, 17 Dec 2026 19:15:05 GMT
+
+https://collider.com/ncis-season-24-ziva-david-not-returning-cbs-cote-de-pablo/
+
+Despite reuniting in NCIS: Tony & Ziva, CBS confirmed Cote de Pablo’s Ziva David won’t appear in NCIS Season 24 with Michael Weatherly’s Tony DiNozzo.
+---------
+
+# 7 Classic Sitcoms Where Every Episode Is a Masterpiece
+
+TV, Sitcom, The Simpsons, Cheers, Friends
+
+Thu, 17 Dec 2026 19:09:13 GMT
+
+https://collider.com/classic-sitcoms-every-episode-masterpiece/
+
+From the hit Cheers spin-off series Frasier to the animated staple The Simpsons, every episode of these classic sitcoms is a genuine masterpiece.
+---------
+
+# ’Paradise’s Final Season Officially Sets Release Date
+
+TV News, Paradise, Hulu, Sterling K. Brown, Dan Fogelman
+
+Thu, 17 Dec 2026 18:55:53 GMT
+
+https://collider.com/paradise-season-3-release-date/
+
+Hulu’s hit sci-fi series Paradise, starring Sterling K. Brown, officially sets the release date for third and final season.
+---------
+
+# ‘Outlast’ Is Finally Getting a Movie
+
+Movie News, Outlast, Horror, Video Game, Resident Evil
+
+Thu, 17 Dec 2026 18:20:28 GMT
+
+https://collider.com/outlast-movie-confirmed-neon/
+
+The hit horror game series Outlast is finally headed to the big screen, with a new movie from Neon in development.
+---------
+
+# 7 Near-Perfect Thriller Miniseries That Hook You in the First Episode
+
+TV, Thriller, TV Miniseries, Bodies, The Beast in Me
+
+Thu, 17 Dec 2026 18:18:12 GMT
+
+https://collider.com/thriller-miniseries-hooked-first-episode/
+
+These thriller miniseries waste no time building suspense, with Adolescence and The Night Of delivering gripping first episodes.
+---------
+
+# 5 Classic Detective Books Perfect To Read More Than Once
+
+Books and Comics, Books, Agatha Christie, Mystery, The Maltese Falcon
+
+Thu, 17 Dec 2026 18:08:12 GMT
+
+https://collider.com/classic-detective-books-perfect-read-more-than-once/
+
+The Hound of the Baskervilles and The Maltese Falcon are among the best classic books with iconic detectives that are perfect for multiple reads.
+---------
+
+# ‘Avengers: Doomsday’ Officially Passes First Major Box Office Milestone Before Wide Release
+
+Movie News, Avengers: Doomsday, MCU, Marvel Studios, Box Office
+
+Thu, 17 Dec 2026 17:47:16 GMT
+
+https://collider.com/avengers-doomsday-global-box-office-100-million/
+
+Avengers: Doomsday has officially defied poor reviews to gross over $100 million at the global box office. Read on for more.
+---------
+
+# 'Avengers: Doomsday' Officially Marks a Major Turning Point for the MCU’s Black Panther
+
+Exclusives, Ladies Night, Avengers: Doomsday, Letitia Wright, Black Panther
+
+Thu, 17 Dec 2026 17:43:08 GMT
+
+https://collider.com/avengers-doomsday-black-panther-letitia-wright-ladies-night/
+
+The ladies of Marvel join an epic Ladies Night episode, where Letitia Wright opens up about her role as the Black Panther after Avengers: Doomsday.
+---------
+
+# 10 Period Movies That Are Perfectly Written
+
+Movie, Little Women, Pirates of the Caribbean, Phantom Thread, Sense and Sensibility
+
+Thu, 17 Dec 2026 17:21:12 GMT
+
+https://collider.com/period-movies-perfectly-written/
+
+We found 10 of the most perfectly written period movies, from biopics to romantic comedies to swashbucklers.
+---------
+
+# Sam Raimi & Dylan O'Brien Reunite for Adaptation of 50-Year-Old Psychological Thriller
+
+Movie News, Magic, Sam Raimi, Dylan O'Brien, Thriller
+
+Thu, 17 Dec 2026 19:13:47 GMT
+
+https://movieweb.com/magic-sam-raimi-dylan-obrien-adaptation/
+
+The reunion follows the nearly $100 million box office success of this year's 'Send Help.'
+---------
+
+# Prime Video's New R-Rated 3-Part Series Overtakes 'The Rings of Power' as Amazon's #1 Show
+
+TV News, Maxton Hall: The World Between Us, Hot on Streaming, Romance, The Lord of the Rings: The Rings of Power, Prime Video
+
+Thu, 17 Dec 2026 19:00:17 GMT
+
+https://movieweb.com/maxton-hall-streaming-hit-prime-video-december-2026/
+
+There's a new #1 series on Prime Video, and it boasts an 87% audience score on Rotten Tomatoes.
+---------
+
+# 'Dune: Part Three' Fails The Book But This Is Still the Best Movie Trilogy of the 2020s | Review
+
+Movie Reviews, Dune: Part Three, Denis Villeneuve, Frank Herbert, Timothée Chalamet, Science Fiction, Action
+
+Thu, 17 Dec 2026 18:45:18 GMT
+
+https://movieweb.com/dune-part-three-review/
+
+It's not as good as the book, but it's enough to steer the ship home.
+---------
+
+# 'The Odyssey' & 'Widow's Bay' Lead the Screen Awards 2026 Nominations
+
+Movie News, Movies, Anime, The Odyssey, Widow's Bay
+
+Thu, 17 Dec 2026 18:10:48 GMT
+
+https://movieweb.com/screen-awards-2026-nominations/
+
+The Screen Awards return with an expanded lineup of 53 categories celebrating the best in entertainment.
+---------
+
+# Dwayne Johnson's 'Jumanji' Sequel Drops Action-Packed Final Trailer 1 Week Before Release
+
+Movie News, Jumanji: Open World, Dwayne Johnson, Action, Adventure, Comedy, Fantasy
+
+Thu, 17 Dec 2026 17:55:23 GMT
+
+https://movieweb.com/jumanji-open-world-final-trailer/
+
+The Rock is back as Dr. Smolder Bravestone for one final epic adventure in the 'Jumanji' saga, coming to theaters at the end of the year.
+---------
+
+# 'Avengers: Doomsday' Directors Reveal the Pitch That Convinced Chris Evans to Return [Exclusive]
+
+Exclusives, Avengers: Doomsday, Chris Evans, Joe Russo, Anthony Russo, Superhero, Action, Adventure, Sci-Fi, Fantasy
+
+Thu, 17 Dec 2026 17:28:51 GMT
+
+https://movieweb.com/avengers-doomsday-chris-evans-pitch/
+
+Joe and Anthony Russo revealed exactly what led to Chris Evans suiting up as Steve Rogers for the first time in seven years.
+---------
+
+# Netflix's Near-Perfect Action Thriller Hit With Season 3 Setback 1 Week After Renewal
+
+TV News, Black Doves, Action, Thriller
+
+Thu, 17 Dec 2026 17:15:55 GMT
+
+https://movieweb.com/black-doves-season-3-filming-start/
+
+The hit Netflix action thriller 'Black Doves' is officially returning a third season, but viewers will have to remain patient.
+---------
+
+# 'The Institute' Exclusive Clip: Nolan Reeves (Alfie Allen) Faces Off With The Director
+
+Exclusives, The Institute
+
+Thu, 17 Dec 2026 17:00:17 GMT
+
+https://movieweb.com/video/the-institute-exclusive-clip-alfie-allen-the-director/
+
+Watch The Director warn Alfie Allen's Nolan Reeves about triggering a 4,000-degree "full burn" in 'The Institute' Season 2! Episode 7 & the finale premiere Sunday, Dec 20 on MGM Plus.
+---------
+
+# Tom Hardy & Ridley Scott's Addictive 8-Episode Thriller Refuses to Back Down on Streaming
+
+TV News, Taboo, Tom Hardy, Ridley Scott, Crime, Thriller, Hot on Streaming, Apple TV
+
+Thu, 17 Dec 2026 17:00:17 GMT
+
+https://movieweb.com/taboo-scott-hardy-stream-apple-december-2026/
+
+Will Season 2 of the ambitious crime thriller ever arrive?
+---------
+
+# Andrew Garfield Has Never Been More Punchable in One of the Year's Best Thrillers | Review
+
+Movie Reviews, Artificial, Comedy, Drama, Andrew Garfield, Luca Guadagnino, Cooper Hoffman, Ike Barinholtz, Mark Rylance, Monica Barbaro, Billie Lourd, Thriller
+
+Thu, 17 Dec 2026 16:05:17 GMT
+
+https://movieweb.com/artificial-review/
+
+Luca Guadagnino made the unofficial 'Social Network' sequel Aaron Sorkin couldn't, and Andrew Garfield's Sam Altman is the reason it works.
+---------
+
 # Hugh Jackman & Ridley Scott's New Adaptation Of 143-Year-Old Classic Casts Lead Actor In Iconic Role
 
 Movies, Treasure Island
