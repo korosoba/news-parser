@@ -1,3 +1,333 @@
+# Netflix’s 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge
+
+Streaming TV, Masked Recs
+
+Fri, 18 Dec 2026 07:30:18 GMT
+
+https://screenrant.com/stay-close-netflix-harlan-coben-bestselling-thriller-series-weekend-binge/
+
+Netflix's Stay Close adapts Harlan Coben's bestselling mystery novel into an 8-part thriller with a 92% RT score that's perfect for a weekend binge.
+---------
+
+# Steam Adds 10 More New Free Games, Yours Forever (December 18)
+
+Gaming, Steam, PC
+
+Fri, 18 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/steam-10-free-games-december-18-2026/
+
+Steam just added ten free games you can download and keep in your library forever, no subscription or membership needed.
+---------
+
+# All 18 Episodes Of Prime Video’s Spy Thriller Series Are Perfect From Start To Finish
+
+Streaming TV, Masked Recs
+
+Fri, 18 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/patriot-prime-video-18-episode-spy-thriller-series-perfect-binge/
+
+Prime Video's critically acclaimed 18-episode spy thriller Patriot combines dark comedy, espionage, and exceptional character-driven storytelling.
+---------
+
+# Star Trek: Shadow Frontier Will Boldly Embrace A New Genre In 2027
+
+Gaming, Star Trek, Triple-A Games
+
+Fri, 18 Dec 2026 06:30:18 GMT
+
+https://screenrant.com/star-trek-shadow-frontier-horror-game/
+
+As we enter uncertain territory with Star Trek moving to HBO for the foreseeable future, another project, Star Trek: Shadow Frontier, is set.
+---------
+
+# PlayStation Plus Gamers Can Grab A Free 10/10 60-Hour Masterpiece Right Now
+
+Gaming, PlayStation Plus, Ghost of Tsushima, Triple-A Games, PC
+
+Fri, 18 Dec 2026 06:00:18 GMT
+
+https://screenrant.com/playstation-plus-free-60-hour-10-rated-masterpiece/
+
+With the constant influx of new titles to the PlayStation Plus catalog, it’s easy to get lost, but you should focus on this free 10/10 masterpiece.
+---------
+
+# HBO’s Best Stephen King Adaptation Highlights What Stranger Things Was Missing
+
+TV, Stephen King, Stranger Things
+
+Fri, 18 Dec 2026 06:00:18 GMT
+
+https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/
+
+What begins as a familiar coming-of-age mystery with missing children and a nostalgic small-town setting soon becomes a far darker Stephen King story.
+---------
+
+# Legend Of Zelda: Phantom Hourglass Remastered Shows What Fans Can Do
+
+Gaming, The Legend of Zelda, Triple-A Games
+
+Fri, 18 Dec 2026 05:30:17 GMT
+
+https://screenrant.com/legend-of-zelda-phantom-hourglass-remastered-fan-project/
+
+The Legend of Zelda: Phantom Hourglass is currently trapped on the Nintendo DS along with its sequel, but fans are bringing it back.
+---------
+
+# Dungeon Crawler Carl Meets Baldur’s Gate 3 In Free New Steam RPG
+
+Gaming, Dungeon Crawler Carl, Baldur's Gate 3, PC, Steam
+
+Fri, 18 Dec 2026 05:00:18 GMT
+
+https://screenrant.com/dungeon-crawler-carl-baldurs-gate-3-rpg-free-steam/
+
+This new RPG on Steam is completely free and is perfect for fans of Dungeon Crawler Carl and Baldur's Gate 3, available to play now.
+---------
+
+# Prime Video's 15-Episode Sci-Fi Series Is A Masterclass In Mixing Genres
+
+Classic TV, Masked Recs
+
+Fri, 18 Dec 2026 04:50:56 GMT
+
+https://screenrant.com/outer-range-neo-western-sci-fi-mixing-genres/
+
+Prime Video is the streaming home of an incredible sci-fi series that comes off as an absolute masterclass in shifting from one genre to another.
+---------
+
+# Warner Bros.' Post-Merger Fallout Makes A Sci-Fi Masterpiece's Reboot Even Harder To Pull Off
+
+Classic TV, Masked Recs
+
+Fri, 18 Dec 2026 04:15:18 GMT
+
+https://screenrant.com/babylon-5-reboot-post-warner-bros-merger-stall/
+
+The reboot of a sci-fi masterpiece was all set to the see the light of day, but Warner Bros’ post-merger fallout has made it even harder to pull off.
+---------
+
+# The 21st Century's Definitive Space Opera Is a Streaming Hit 22 Years Later
+
+TV, Battlestar Galactica, Sci-Fi
+
+Fri, 18 Dec 2026 06:16:14 GMT
+
+https://www.cbr.com/battlestar-galactica-sci-fi-success-pvod-apple-tv-store-december-2026/
+
+The modern sci-fi classic is back on the streaming charts.
+---------
+
+# Simu Liu's 132-Minute Martial Arts Fantasy Is a Global Streaming Hit 1 Day Before Return
+
+Movies, Shang-Chi and the Legend of the Ten Rings, Marvel Cinematic Universe, Fantasy
+
+Fri, 18 Dec 2026 06:00:47 GMT
+
+https://www.cbr.com/shang-chi-and-the-legend-of-the-ten-rings-fantasy-disney-plus-success-december-2026/
+
+Simu Liu's fantastical action adventure is a streaming hit.
+---------
+
+# Nearly 1 Year Later, The Muppet Show Revival's Future Remains Uncertain at Disney+
+
+TV, The Muppet Show
+
+Fri, 18 Dec 2026 04:59:51 GMT
+
+https://www.cbr.com/seth-rogen-the-muppet-show-plans/
+
+The future of The Muppet Show gets a hopeful update nearly a year after the series was revived on Disney+.
+---------
+
+# Avengers: Doomsday Audience Score Doubles Its Rotten Tomatoes Critics Score
+
+Movies, Avengers: Doomsday, Rotten Tomatoes
+
+Fri, 18 Dec 2026 04:46:25 GMT
+
+https://www.cbr.com/avengers-doomsday-audience-score-rotten-tomatoes/
+
+Audiences do not agree with what critics are saying about Avengers: Doomsday.
+---------
+
+# 10 Strongest Anime Kingdoms of All Time, Ranked By Power
+
+Anime, Sailor Moon, Dragon Ball, Code Geass: Lelouch of the Rebellion
+
+Fri, 18 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/strongest-anime-kingdoms-of-all-time-ranked/
+
+Anime kingdoms have grown over the years and presented some of the greatest armies in any medium, but none represent power more than these.
+---------
+
+# Daredevil's 10 Best Quotes From The Comics
+
+Comics, Marvel
+
+Fri, 18 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/daredevil-best-quotes-from-marvel-comics/
+
+Matt Murdock rarely wavers in carefully choosing his words, with each holding principle, pain, and promise to himself.
+---------
+
+# IT: Welcome to Derry Is Switching Genres & Changing Its Pennywise Formula in Season 2
+
+TV, It: Welcome to Derry, HBO Max, Horror
+
+Fri, 18 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/it-welcome-to-derry-season-2-genre-switch-pennywise-updates/
+
+Season 2 of It: Welcome to Derry will once again feature Bill Skarsgård's Pennywise, but he's taking a backseat in this self-described gangster drama.
+---------
+
+# Rockstar Announces GTA 6 Collectible Figures
+
+Games, Grand Theft Auto 6, Grand Theft Auto, Sideshow Collectibles
+
+Fri, 18 Dec 2026 04:23:35 GMT
+
+https://www.cbr.com/grand-theft-auto-gta-6-sideshow-figures/
+
+There's no game disc, but other collectibles are coming for GTA 6 players.
+---------
+
+# 10 Most Valuable Pokémon Cards From the Sword & Shield Era, Ranked by Price
+
+Games, Pokemon, Pokemon Trading Card Game, Pokemon TCG
+
+Fri, 18 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/pokemon-most-valuable-sword-shield-era-cards/
+
+Pokémon Trading Card Game's Sword & Shield era has a few stand-out sets with a valuable pool of chase cards to show for it.
+---------
+
+# 10 Sega Genesis RPGs That Have Aged Like Fine Wine
+
+Games, Sega Genesis, RPG
+
+Fri, 18 Dec 2026 04:00:11 GMT
+
+https://www.cbr.com/sega-genesis-rpgs-flawless-start-to-finish-list/
+
+Sega Genesis RPGs like Beyond and Oasis and Shining Force II are even better today than they were in the '90s.
+---------
+
+# ‘The Hunger Games’ Prequel Is Officially Removed From 1,000+ Theaters
+
+Movie News, The Hunger Games: Sunrise on the Reaping, Box Office, The Hunger Games, Sci-Fi
+
+Fri, 18 Dec 2026 07:32:11 GMT
+
+https://collider.com/hunger-games-sunrise-on-the-reaping-removed-from-1000-theaters-box-office/
+
+The Hunger Games: Sunrise on the Reaping, featuring returning stars and a host of new A-listers, is losing 1,000 theaters. Read on for more details.
+---------
+
+# 8 Unwatchable Fantasy Movies That Were Once Considered Masterpieces
+
+Movie, Fantasy, Clash of the Titans, Willow, Conan the Destroyer
+
+Fri, 18 Dec 2026 05:51:12 GMT
+
+https://collider.com/unwatchable-fantasy-movies-once-masterpieces/
+
+Conan the Destroyer, Krull, Clash of the Titans, and more make up our list of unwatchable fantasy movies that were once considered masterpieces.
+---------
+
+# 5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass
+
+Movie Features, Black Widow, Scarlett Johansson, Florence Pugh, Avengers: Doomsday
+
+Fri, 18 Dec 2026 05:28:12 GMT
+
+https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/
+
+Avengers: Doomsday star Florence Pugh was introduced to the MCU in 2021's spy thriller Black Widow, now streaming on Disney+.
+---------
+
+# 14 Years Ago, This Star Wars Scene Made Internet History for the Wrong Reason
+
+Movie Features, Star Wars: Episode II - Attack of the Clones, Star Wars, Hayden Christensen, Natalie Portman
+
+Fri, 18 Dec 2026 05:15:12 GMT
+
+https://collider.com/star-wars-attack-of-the-clones-movie-internet-history/
+
+Star Wars: Attack of the Clones has many moments that became internet memes, but this scene with Anakin is more important than fans realize.
+---------
+
+# 12 Most Powerful Gods in 'Percy Jackson and the Olympians,' Ranked
+
+TV, Percy Jackson & the Olympians, Percy Jackson & The Olympians, Disney+, Fantasy
+
+Fri, 18 Dec 2026 05:07:12 GMT
+
+https://collider.com/percy-jackson-and-the-olympians-gods-most-powerful-ranked/
+
+The fantasy show Percy Jackson and the Olympians explores the dynamics between Greek gods and demigods, but which one is the most powerful in Olympus?
+---------
+
+# Every MCU Movie Directed by the Russo Brothers, Ranked
+
+Movie, Avengers: Doomsday, Avengers: Infinity War, Avengers: Endgame, Captain America: The Winter Soldier
+
+Fri, 18 Dec 2026 05:05:12 GMT
+
+https://collider.com/mcu-movies-directed-by-russo-brothers-ranked/
+
+The Russo brothers have directed five MCU movies to date, including Avengers: Doomsday and Captain America: Civil War, but which one’s the best?
+---------
+
+# Matt Damon’s Near-Perfect 119-Minute Action Thriller Is Officially Being Cut From Netflix
+
+Movie, The Bourne Identity, Matt Damon, Action, Julia Stiles
+
+Fri, 18 Dec 2026 05:04:12 GMT
+
+https://collider.com/matt-damon-perfect-action-thriller-bourne-identity-leaving-netflix/
+
+Matt Damon became an action star in The Bourne Identity, the Robert Ludlum adaptation about an amnesiac spy searching for clues about his past.
+---------
+
+# The Brilliant and All-But-Forgotten Sci-Fi Movie That Nailed The “Last Person Alive” Trope 40 Years Ago
+
+Movie Features, The Quiet Earth, The Delinquents, New Zealand, I Am Legend
+
+Fri, 18 Dec 2026 04:57:27 GMT
+
+https://collider.com/quiet-earth-last-person-alive-movie/
+
+New Zealand apocalypse movie The Quiet Earth is an often overlooked addition to the subgenre that has a quiet poignance to its premise.
+---------
+
+# 12 Years Later, Anne Hathaway’s Apple TV Sci-Fi Masterclass Is Officially a Streaming Hit
+
+Movie Features, Interstellar, Christopher Nolan, Anne Hathaway, Matthew McConaughey
+
+Fri, 18 Dec 2026 04:48:12 GMT
+
+https://collider.com/anne-hathaway-interstellar-apple-tv-streaming-december-2026/
+
+To cap off a year of success for Anne Hathaway, her 2014 Christopher Nolan sci-fi drama Interstellar is now an Apple TV top 10 hit.
+---------
+
+# Jean-Claude Van Damme’s Forgotten Martial Arts Movie Surges on Streaming 38 Years Later
+
+Movie Features, Bloodsport, Jean-Claude Van Damme, Tubi, Mortal Kombat
+
+Fri, 18 Dec 2026 04:48:12 GMT
+
+https://collider.com/bloodsport-jean-claude-van-damme-martial-arts-cult-classic-tubi/
+
+Bloodsport helped make Jean-Claude Van Damme an action star. It also stirred up controversy and inspired a hit video game.
+---------
+
 # Brandon Sanderson’s Latest Release Is A Cosmere First, & It's Paying Off
 
 Books, The Cosmere, Fantasy
