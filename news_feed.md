@@ -1,3 +1,421 @@
+# Prime Video's 48-Episode Dragon Series Is An R-Rated Lord Of The Rings
+
+Streaming TV, The Lord of the Rings
+
+Fri, 18 Dec 2026 22:45:18 GMT
+
+https://screenrant.com/the-legend-of-vox-machina-r-rated-lotr/
+
+The Lord of the Rings sets the gold standard for fantasy, but there are areas where shows like The Legend of Vox Machina manage to overtake it.
+---------
+
+# Hugh Laurie Is Switching Genres With New Series In 2027
+
+Streaming TV, Hugh Laurie, The Wanted Man
+
+Fri, 18 Dec 2026 22:31:18 GMT
+
+https://screenrant.com/hugh-laurie-the-wanted-man-gangster-crime-tv-show-new-genre/
+
+After making his name worldwide as Gregory House and Dickie Roper in The Night Manager, Hugh Laurie is exploring a new genre with his latest TV show.
+---------
+
+# 3 Best New Prime Video Series To Binge-Watch This Weekend (December 18–20, 2026)
+
+Streaming TV, Prime Video, What to Watch on Prime Video
+
+Fri, 18 Dec 2026 22:31:18 GMT
+
+https://screenrant.com/best-new-prime-video-series-binge-watch-weekend-december-18-20-2026/
+
+Beast Games, The Twelve, and Maxton Hall are the 3 best new Prime Video series to binge-watch this weekend, December 18–20, 2026, with fresh episodes.
+---------
+
+# Mr. Irrelevant Interviews with David Corenswet, Isabel May & Jonathan Levine
+
+Videos, Mr. Irrelevant, David Corenswet, Isabel May
+
+Fri, 18 Dec 2026 22:29:15 GMT
+
+https://screenrant.com/video/mr-irrelevant-david-corenswet-isabel-may-jonathan-levine-interview/
+
+Mr. Irrelevant's David Corenswet, Isabel May & Jonathan Levine share inspirational lessons from John Tuggle and the care taken when adapting his life.
+---------
+
+# Netflix & MGM+ Reportedly Teaming Up For From Sequel Series
+
+TV, From
+
+Fri, 18 Dec 2026 22:26:59 GMT
+
+https://screenrant.com/from-spinoff-series-netflix-mgm-report/
+
+From is far from over, as Netflix and MGM+ will reportedly be teaming up for a new sequel series following the record-breaking success.
+---------
+
+# Robert Eggers Confirms Fate Of Classic Charles Dickens Adaptation
+
+Movies, Robert Eggers, A Christmas Carol
+
+Fri, 18 Dec 2026 22:20:00 GMT
+
+https://screenrant.com/robert-eggers-a-christmas-carol-movie-status-confirmed/
+
+After speculation regarding the possibility of Robert Eggers' take on A Christmas Carol, the director clarified the status of the adaptation.
+---------
+
+# Dune 3 Rotten Tomatoes Score Reaches An Audience Verdict
+
+Movies, Dune: Part Three, Dune
+
+Fri, 18 Dec 2026 22:07:04 GMT
+
+https://screenrant.com/dune-part-three-rotten-tomatoes-audience-score/
+
+After reviews for Dune: Part Three were slightly more mixed, the Rotten Tomatoes audience score has reached a verdict on Denis Villeneuve's movie.
+---------
+
+# Werwulf Interviews Aaron Taylor-Johnson & Lily-Rose Depp
+
+Movies, Werwulf, Aaron Taylor-Johnson, Lily-Rose Depp
+
+Fri, 18 Dec 2026 22:03:53 GMT
+
+https://screenrant.com/video/werwulf-aaron-taylor-johnson-lily-rose-depp-interview/
+
+Werwulf stars Aaron Taylor-Johnson and Lily-Rose Depp reveal how they prepared emotionally and physically for Robert Eggers' new horror masterpiece.
+---------
+
+# 1999 PlayStation 1 Hidden Gem Officially Revived For Modern Consoles
+
+Gaming, PlayStation, PlayStation (Original)
+
+Fri, 18 Dec 2026 22:00:18 GMT
+
+https://screenrant.com/1999-playstation-ps1-hidden-gem-modern-consoles/
+
+A PlayStation 1 hidden gem from the 90s is being ported to modern consoles for the very first time, making now the best time to experience it.
+---------
+
+# Why Doctor Doom Looks Like Tony Stark (& Does It Make Sense?)
+
+Movies, Avengers: Doomsday
+
+Fri, 18 Dec 2026 22:00:18 GMT
+
+https://screenrant.com/why-doctor-doom-looks-like-tony-stark-avengers-doomsday/
+
+A major reveal in Avengers: Doomsday underscores Iron Man's potential connection to Doctor Doom, setting up a lingering mystery for Secret Wars.
+---------
+
+# Dune Officially Returns in 2027 With Ultimate Trilogy Release
+
+Movies, Dune, Dune: Part Two, Dune: Part Three
+
+Fri, 18 Dec 2026 22:39:17 GMT
+
+https://www.cbr.com/dune-trilogy-steelbook-library-case/
+
+The definitive cinematic Dune collection will arrive next year.
+---------
+
+# LEGO Officially Reveals New Free 168-Piece Set Coming December 23
+
+Games, LEGO
+
+Fri, 18 Dec 2026 22:15:11 GMT
+
+https://www.cbr.com/lego-officially-reveals-new-free-168-piece-set-coming-december-23/
+
+LEGO has just unveiled a fairly rare, new 168-piece set celebrating a certain animal that will come for free for every purchaser this December.
+---------
+
+# "Marinette Dupain-Cheng" Is an Action-Free Masterpiece Episode for Miraculous
+
+Anime, Miraculous: Tales of Ladybug & Cat Noir, Reviews, Innovation
+
+Fri, 18 Dec 2026 22:15:11 GMT
+
+https://www.cbr.com/miraculous-tales-of-ladybug-cat-noir-season-7-episode-5-review/
+
+"Marinette Dupain-Cheng" is all curveballs, and Miraculous fans will absolutely adore every minute of it.
+---------
+
+# Star Wars Boss Dave Filoni Reveals His 1 Rule for Bringing Back Anakin Skywalker
+
+TV
+
+Fri, 18 Dec 2026 22:13:21 GMT
+
+https://www.cbr.com/dave-filoni-rule-anakin-skywalker-return-star-wars/
+
+The new Star Wars co-head isn't messing with Anakin's legacy.
+---------
+
+# 7 Greatest Avengers: Doomsday Cameos, Ranked
+
+Movies, Avengers: Doomsday, MCU, superheroes
+
+Fri, 18 Dec 2026 22:00:12 GMT
+
+https://www.cbr.com/avengers-doomsday-biggest-cameos-surprises-list-ranked/
+
+There are a few new chairs to add to Avengers: Doomsday's cast list now that the film is playing in theaters.
+---------
+
+# Grant Morrison's Controverisla Joker Story Is Unlike Any Other DC Comic Book
+
+Comics, Batman, Joker, DC Comics
+
+Fri, 18 Dec 2026 22:00:12 GMT
+
+https://www.cbr.com/most-divisive-joker-story-clown-at-midnight-unlike-any-dc-comic/
+
+This controversial Joker story is told in a way that no DC comic has dared to do before or since.
+---------
+
+# From Returns With New Series After Dominating Netflix for 6 Weeks
+
+TV, From
+
+Fri, 18 Dec 2026 21:34:15 GMT
+
+https://www.cbr.com/from-spinoff-talks-harold-perrineau/
+
+The horror hit dominated Netflix for six straight weeks.
+---------
+
+# LEGO Star Wars Officially Kicks Off 50th Anniversary With New January Releases
+
+Games, LEGO, Star Wars
+
+Fri, 18 Dec 2026 21:31:05 GMT
+
+https://www.cbr.com/lego-star-wars-50th-anniversary-new-january-releases/
+
+LEGO is celebrating the 50th anniversary of one of the greatest film franchises of all time with a handful of unbelievable LEGO sets.
+---------
+
+# Kit Harington Reverses Course on Jon Snow's Game of Thrones Return
+
+TV, Game Of Thrones, Fantasy, hbo
+
+Fri, 18 Dec 2026 21:30:57 GMT
+
+https://www.cbr.com/kit-harington-jon-snow-return-game-of-thrones/
+
+Maybe there's a future for Jon Snow after all...
+---------
+
+# Anthony Mackie Tells Us The Captain America Scene He Was Convinced Would Never Work
+
+Movies, Marvel, Marvel Comics, MCU, Avengers, Captain America, Captain America: Brave New World, Avengers: Doomsday, Avengers: Doomsday (2026)
+
+Fri, 18 Dec 2026 21:25:18 GMT
+
+https://www.cbr.com/anthony-mackie-captain-america-scene-he-was-convinced-would-not-work/
+
+It's one of the most amazing scenes in a heralded MCU film, and it almost didn't happen.
+---------
+
+# Netflix’s ‘White Lotus’ Replacement Officially Begins Casting for Season 3
+
+TV News, Beef, Netflix, The White Lotus, X-Men
+
+Fri, 18 Dec 2026 22:52:40 GMT
+
+https://collider.com/netflix-beef-season-3-casting-update-lee-sung-jin/
+
+Ahead of an official renewal from Netflix, Beef creator Lee Sung Jin has given an encouraging update on the show’s future in Season 3.
+---------
+
+# 3 Best Movies on Prime Video To Watch This Weekend (Dec 19-20)
+
+Movie, Blitz, Project Hail Mary, Something From Tiffany's, Prime Video
+
+Fri, 18 Dec 2026 22:48:12 GMT
+
+https://collider.com/best-prime-video-movies-watch-weekend-december-19-2026/
+
+Blitz, Project Hail Mary, and Something From Tiffany's make up our list of the best Prime Video movies to watch this weekend.
+---------
+
+# 3 Best Sci-Fi Audiobooks To Listen to Right Now
+
+Books and Comics, Books, Science Fiction, Dune, Audible
+
+Fri, 18 Dec 2026 22:05:12 GMT
+
+https://collider.com/best-sci-fi-audiobooks-listen-december-2026/
+
+Wacky one-of-a-kinds like Monsters of Ohio and certified classics like Dune are among the best sci-fi audiobooks that you can listen to right now.
+---------
+
+# Collider’s Best TV Shows of 2026
+
+TV Features, Best Of, Widow's Bay, Hacks, The Diplomat
+
+Fri, 18 Dec 2026 22:00:12 GMT
+
+https://collider.com/best-tv-shows-2026/
+
+Explore Collider’s 25 best TV shows of 2026, from standout dramas and comedies to genre favorites.
+---------
+
+# After ‘Avengers: Doomsday,’ Marvel’s Disney+ Masterclass Has Letterboxd Talking
+
+TV Features, Marvel Zombies, Letterboxd, Avengers: Doomsday, Marvel
+
+Fri, 18 Dec 2026 21:28:12 GMT
+
+https://collider.com/avengers-doomsday-marvel-zombies-disney-plus-masterclass-series-letterboxd/
+
+Why Marvel Zombies’ unlikely team-ups and bloody action made it a standout on Disney+, plus what’s coming in its 2027 Halloween special.
+---------
+
+# ‘Dune: Part 3’ Pulled From Major Market at the Last Minute
+
+Movie News, Dune: Part Two, Dune: Part Three, Dune, Denis Villeneuve
+
+Fri, 18 Dec 2026 21:00:14 GMT
+
+https://collider.com/dune-part-3-preview-screening-cancelled-china/
+
+Dune: Part 3’s preview screenings in China have been canceled following recent comments made by costume designer Jacqueline West.
+---------
+
+# Collider's Best Movie Performances of 2026
+
+Movie, Primetime, Obsession, The Odyssey, You Can See Everything
+
+Fri, 18 Dec 2026 20:30:12 GMT
+
+https://collider.com/best-movie-acting-2026/
+
+The best movie performances of 2026, from Emily Blunt to Matt Damon, are testaments not only to the skill of these actors but to the power of cinema.
+---------
+
+# 5 Near-Perfect HBO Miniseries That Hook You in the First Episode
+
+TV, HBO, TV Miniseries, The Staircase, I May Destroy You
+
+Fri, 18 Dec 2026 20:08:12 GMT
+
+https://collider.com/hbo-miniseries-hooked-first-episode/
+
+Explore a selection of compelling HBO miniseries that captivate audiences with their unforgettable first episodes, from Watchmen to Mare of Easttown.
+---------
+
+# HBO’s ‘Harry Potter’ Series Is Changing the Franchise’s Winning Formula 1 Week Before Release
+
+TV News, Harry Potter, HBO, HBO Max
+
+Fri, 18 Dec 2026 19:54:20 GMT
+
+https://collider.com/hbo-harry-potter-and-the-philosophers-stone-featurette-footage/
+
+HBO’s Harry Potter series is just 1 week away, and HBO has revealed some new footage teasing never-before-seen moments from the films.
+---------
+
+# ‘Dune: Part Three’ Ending Explained: What Happens to Paul, Chani, and Arrakis?
+
+Movie, Dune: Part Three, Timothée Chalamet, Zendaya, Denis Villeneuve
+
+Fri, 18 Dec 2026 19:47:01 GMT
+
+https://collider.com/dune-part-three-ending-explained/
+
+Denis Villeneuve’s Dune franchise finally comes to an end with the show-stopping conclusion in Dune: Part Three.
+---------
+
+# Alan Ritchson's New Prime Video Action Movie Dominates Streaming With 1.1B Minutes Viewed in 1 Week
+
+Movie News, Alan Ritchson, The Man with the Bag, Christmas, Prime Video
+
+Fri, 18 Dec 2026 22:43:13 GMT
+
+https://movieweb.com/the-man-with-the-bag-nielsen-ratings/
+
+The 'Reacher' star keeps delivering streaming hits for Prime Video.
+---------
+
+# Nicolas Cage & Ed Harris' 136-Minute Action Thriller Classic Resurfaces on Streaming 30 Years Later
+
+Movie News, Nicolas Cage, Ed Harris, The Rock, Action, Thriller, Hot on Streaming, Apple TV
+
+Fri, 18 Dec 2026 22:00:17 GMT
+
+https://movieweb.com/the-rock-ed-harris-nicolas-cage-stream-apple-december-2026/
+
+Is there a better Nicolas Cage than "1990s action Nicolas Cage"?
+---------
+
+# 14 Marvel Cameos In 'Avengers: Doomsday' That Are Easy To Miss
+
+Movie Lists, The Avengers, Avengers: Doomsday, Superhero, Marvel Cinematic Universe
+
+Fri, 18 Dec 2026 22:00:17 GMT
+
+https://movieweb.com/avengers-doomsday-marvel-cameos/
+
+The Marvel cameos in 'Avengers: Doomsday' may have just stacked the deck with heroes that could play major roles in 'Secret Wars'.
+---------
+
+# Tom Cruise's Long-Awaited Action Sequel Officially Races Toward Major Milestone
+
+Movie News, Days of Thunder 2, Action, Tom Cruise, Anne Hathaway
+
+Fri, 18 Dec 2026 20:37:10 GMT
+
+https://movieweb.com/tom-cruise-days-of-thunder-2-filming-date/
+
+The long-awaited action sequel 'Days of Thunder 2' is closer than ever to coming to fruition.
+---------
+
+# Netflix Finds New Global Streaming Hit in 86-Minute Real-Life Crime Thriller
+
+Movie News, Netflix, Crime, Thriller, Documentary
+
+Fri, 18 Dec 2026 20:30:17 GMT
+
+https://movieweb.com/deadly-affair-pamela-smart-netflix-stream-december-2026/
+
+The case that shocked the nation in the 1990s is given the respective Netflix treatment, and it's a major hit.
+---------
+
+# 6 Biggest Questions After ‘Tulsa King’ Season 4's Ending, Explained
+
+TV Lists, Tulsa King
+
+Fri, 18 Dec 2026 20:00:17 GMT
+
+https://movieweb.com/tulsa-king-season-4-ending-explained/
+
+Taylor Sheridan's Tulsa King had an explosive Season 4 ending. Here's a breakdown of all the major events.
+---------
+
+# Universal's Live-Action LEGO Movie Gets Unexpected Update From 'Jumanji' Director
+
+Exclusives, LEGO, Jake Kasdan, Jumanji: Open World, Fantasy, Adventure
+
+Fri, 18 Dec 2026 19:57:40 GMT
+
+https://movieweb.com/lego-movie-director-update/
+
+The director of the new 'Jumanji' movie pulled back the curtain on where his LEGO movie stands.
+---------
+
+# Marvel Fans Turn to Tom Holland To Save 'Secret Wars' Amid 'Doomsday' Backlash
+
+Movie News, Avengers: Secret Wars, Avengers: Doomsday, Tom Holland, Spider-Man, Action, Adventure, Superhero, Drama, Fantasy
+
+Fri, 18 Dec 2026 19:40:04 GMT
+
+https://movieweb.com/secret-wars-tom-holland-doomsday-backlash/
+
+After 'Avengers: Doomsday' did not land well with critics, Tom Holland's Spider-Man is being called on to save the day in the sequel.
+---------
+
 # Dune Story & World Explained: Characters, Spice, Sandworms & Everything You Need To Understand The Movies
 
 Movies, Dune
