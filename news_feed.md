@@ -1,3 +1,432 @@
+# Dune Story & World Explained: Characters, Spice, Sandworms & Everything You Need To Understand The Movies
+
+Movies, Dune
+
+Fri, 18 Dec 2026 19:22:21 GMT
+
+https://screenrant.com/dune-movie-book-story-world-characters-spice-explained/
+
+The world of Frank Herbert's novel Dune is vastly complicated despite the success of Denis Villeneuve's movie. Let's break down this complex story.
+---------
+
+# 9 Sci-Fi Shows That Only Get Better With Each Season (#1 Is A Masterpiece)
+
+Classic TV
+
+Fri, 18 Dec 2026 19:15:20 GMT
+
+https://screenrant.com/sci-fi-shows-that-only-get-better-with-each-season/
+
+Sci-fi shows are particularly prone to losing their way in their later seasons, but these nine series somehow only got better with age.
+---------
+
+# True Detective Has Nothing On This 48-Episode Psychological Thriller Masterpiece
+
+TV, True Detective
+
+Fri, 18 Dec 2026 19:00:20 GMT
+
+https://screenrant.com/true-detective-has-nothing-on-twin-peaks/
+
+This iconic small-town murder mystery blended corruption, surreal unease and dark character drama, paving the way for HBO's later prestige thriller.
+---------
+
+# Netflix's R-Rated Crime Thriller Is The Biggest Series On Streaming With 1.7 Billion Minutes Viewed
+
+TV, The Hunting Wives
+
+Fri, 18 Dec 2026 18:37:43 GMT
+
+https://screenrant.com/the-hunting-wives-show-netflix-views/
+
+Netflix's R-rated crime thriller is currently the biggest series on streaming, dominating the charts with over 1.7 billion minutes viewed in one week.
+---------
+
+# What The World At The End Of Avengers: Doomsday Is
+
+Movies, Marvel Cinematic Universe, Avengers: Doomsday
+
+Fri, 18 Dec 2026 18:30:19 GMT
+
+https://screenrant.com/avengers-doomsday-battleworld-new-universe-explained/
+
+Avengers: Doomsday reveals a whole new world, one that's absolutely perfect for Secret Wars - but it's been changed a lot from the comics.
+---------
+
+# Yellowjackets Season 4 Finally Answers The Biggest Wilderness Mystery
+
+Streaming TV, Yellowjackets, Yellowjackets - Season 4
+
+Fri, 18 Dec 2026 18:30:19 GMT
+
+https://screenrant.com/yellowjackets-season-4-wilderness-powers-real-explained/
+
+Halfway through the fourth and final season of Yellowjackets, the series has finally answered the biggest mystery about the wilderness.
+---------
+
+# Man Of Tomorrow Trailer Release Update Given By James Gunn
+
+Movies, Man of Tomorrow, Superman, DC Universe
+
+Fri, 18 Dec 2026 18:21:29 GMT
+
+https://screenrant.com/man-of-tomorrow-movie-trailer-release-when-james-gunn/
+
+After his DC exit, James Gunn has finally shared an update on the first Man of Tomorrow trailer, clarifying when the Superman sequel footage releases.
+---------
+
+# 3 Best Movies Streaming For Free This Weekend (December 19-20)
+
+Movies, Tubi TV, Recommendation
+
+Fri, 18 Dec 2026 18:15:19 GMT
+
+https://screenrant.com/best-tubi-movies-watch-weekend-december-19/
+
+The best movies to watch on free streaming are Will Smith's masterpiece sci-fi, Megan Fox's memorable horror, and Arnold Schwarzenegger's action hit.
+---------
+
+# CBS’s Complete Winter 2027 Schedule
+
+Network TV, CBS
+
+Fri, 18 Dec 2026 18:15:19 GMT
+
+https://screenrant.com/cbs-complete-winter-2027-schedule/
+
+After a dominant first half of the ongoing cycle, CBS is set to return in 2027 with a couple of lineup changes that could make or break its success.
+---------
+
+# Greatest Dragon Ball Z Sagas, Ranked Once and for All
+
+Anime, Dragon Ball Z, Innovation
+
+Fri, 18 Dec 2026 19:15:12 GMT
+
+https://www.cbr.com/greatest-dragon-ball-z-sagas-ranked/
+
+These six legendary Dragon Ball Z sagas helped define the franchise and cement its place in anime history.
+---------
+
+# Dune 3 Suffers Opening-Day Box Office Setback With Key Overseas Release Canceled
+
+Movies, Dune: Part Three, Dune, Sci-Fi
+
+Fri, 18 Dec 2026 19:13:03 GMT
+
+https://www.cbr.com/dune-3-opening-day-box-office/
+
+Dune 3's Chinese release is at risk.
+---------
+
+# Morgan Freeman's 99-Minute Time-Travel Thriller Is a Global Streaming Hit 3 Years Later
+
+Movies, 57 Seconds, Sci-Fi, Thriller
+
+Fri, 18 Dec 2026 19:00:12 GMT
+
+https://www.cbr.com/57-seconds-sci-fi-thriller-prime-video-success-december-2026/
+
+Morgan Freeman's 2023 sci-fi thriller, 57 Seconds, is one of the most-watched movies in the world.
+---------
+
+# Japan's 10 Most Anticipated Anime of Winter 2027, Officially Ranked
+
+Anime, Akane-banashi, Sakamoto Days
+
+Fri, 18 Dec 2026 19:00:12 GMT
+
+https://www.cbr.com/japan-most-anticipated-winter-2027-anime-ranked/
+
+Sakamoto Days and Mashle lost first place to a surprise two-way tie in the Winter 2027 anime rankings.
+---------
+
+# Marvel Officially Reveals Doctor Doom's Terrifying New Design
+
+Comics, Doctor Doom, Fantastic Four, Marvel Comics
+
+Fri, 18 Dec 2026 19:00:12 GMT
+
+https://www.cbr.com/marvel-doctor-doom-midnight-fantastic-four-character-design/
+
+Marvel is unleashing a terrifying new version of Doctor Doom that's ready to get vengeance on the Fantastic Four.
+---------
+
+# 5 Fantasy Book Magic Systems Built on Words, Ranked
+
+Books, books, Fantasy
+
+Fri, 18 Dec 2026 19:00:12 GMT
+
+https://www.cbr.com/fantasy-book-magic-systems-built-on-words-list/
+
+Although fantasy has many stories full of sorcery, these five books are unique in that their magic systems are entirely built around words.
+---------
+
+# The Apothecary Diaries Mid-Season 3 Finale Finally Delivers What Fans Have Been Waiting For
+
+Anime, The Apothecary Diaries, Reviews, Innovation
+
+Fri, 18 Dec 2026 18:32:15 GMT
+
+https://www.cbr.com/the-apothecary-diaries-season-3-episode-12-review-spoilers/
+
+The casual pacing of the Apothecary Diaries Season 3 finally pays off with a mid-season finale that'll have fans desperate for the Spring 2027 return.
+---------
+
+# 5 Classic Superhero Movies That Aged Like Milk
+
+Movies, superheroes, Action, Masters of the Universe
+
+Fri, 18 Dec 2026 18:30:12 GMT
+
+https://www.cbr.com/superhero-movies-aged-poorly-list/
+
+As much nostalgia as fans have for the early days of superhero movies, some of those old comic book adaptations have not aged well.
+---------
+
+# Glen Powell & Kate Hudson Team Up for Prime Video's New Taylor Sheridan-Style Thriller
+
+Movies, Glen Powell, Prime Video, Thriller
+
+Fri, 18 Dec 2026 18:29:45 GMT
+
+https://www.cbr.com/glen-powell-kate-hudson-prime-video-thriller-calamities/
+
+Kate Hudson has been cast in this upcoming crime thriller on Prime Video.
+---------
+
+# 7 Classic Studio Ghibli Movies That Were Ahead of Their Time
+
+Anime, Studio Ghibli, Princess Mononoke, Grave of the Fireflies
+
+Fri, 18 Dec 2026 18:15:12 GMT
+
+https://www.cbr.com/studio-ghibli-classic-movies-ahead-of-their-time/
+
+Studio Ghibli has a revered reputation in the anime industry, with films like Castle in the Sky and Only Yesterday being visionary achievements.
+---------
+
+# Prime Video’s 5-Part WWII Miniseries Beats ‘Band of Brothers’ at Its Own Game
+
+TV Features, Prime Video, Band of Brothers, Jacob Elordi, War
+
+Fri, 18 Dec 2026 19:06:12 GMT
+
+https://collider.com/band-of-brothers-replacement-prime-video-the-narrow-road-to-the-deep-north/
+
+Jacob Elordi plays a WWII prisoner of war in Prime Video’s The Narrow Road to the Deep North, which follows him through captivity and its aftermath.
+---------
+
+# Collider Officially Brings Its Music-Focused Series 'On the Record' Backstage With Gustaffson
+
+Exclusives, Outlander, Andrew Gower, Music, On the Record
+
+Fri, 18 Dec 2026 19:00:13 GMT
+
+https://collider.com/on-the-record-collider-first-backstage-pre-show-interview-andrew-gower-gustaffson/
+
+Collider's On the Record series is going backstage for the first time in a new interview with Gustaffson from their show at The Lower Third.
+---------
+
+# CBS’ 10/10 ‘Lincoln Lawyer’ Replacement Returns in First Season 3 Trailer
+
+TV News, Matlock, Kathy Bates, Skye P. Marshall, CBS
+
+Fri, 18 Dec 2026 18:57:27 GMT
+
+https://collider.com/cbs-matlock-season-3-trailer/
+
+Kathy Bates returns as her beloved attorney in the first trailer for CBS’ Matlock Season 3. See it here!
+---------
+
+# New Batman Sci-Fi Release Officially Confirmed by DC Comics
+
+Books and Comics News, Batman, DC, Books, Science Fiction
+
+Fri, 18 Dec 2026 18:44:30 GMT
+
+https://collider.com/batman-justice-for-all-comic-john-jackson-miller/
+
+Star Wars author John Jackson Miller is teaming with DC Comics for an ambitious sci-fi story following Batman and the Justice League.
+---------
+
+# Every Dune Movie Directed by Denis Villeneuve, Ranked
+
+Movie, Dune: Part Three, Dune: Part Two, Dune, Denis Villeneuve
+
+Fri, 18 Dec 2026 18:04:12 GMT
+
+https://collider.com/dune-movies-denis-villeneuve-directed-ranked/
+
+Denis Villeneuve has adapted the first two Dune books written by Frank Herbert, totaling three movies, but which of them stands as the best overall?
+---------
+
+# Harry Potter Gets Very Fun New Release Ahead of HBO Premiere
+
+TV News, Harry Potter, HBO Max, HBO
+
+Fri, 18 Dec 2026 17:31:12 GMT
+
+https://collider.com/harry-potter-ray-ban-sunglasses-collection-images/
+
+Harry Potter and Ray-Ban are collaborating on a new collection of limited edition eyewear themed around the magical franchise.
+---------
+
+# ‘Tulsa King’ Showrunner Officially Confirms Why Season 5 Is a “Reboot” for Sylvester Stallone’s Dwight
+
+Exclusives, Tulsa King, Terence Winter, Sylvester Stallone, Taylor Sheridan
+
+Fri, 18 Dec 2026 17:31:12 GMT
+
+https://collider.com/tulsa-king-season-5-nyc-sylvester-stallone-terence-winter/
+
+Tulsa King's Terence Winter exclusively explains why Season 5 of the series will be a soft reboot for Sylvester Stallone's Dwight Manfredi.
+---------
+
+# 3 Best Psychological Thrillers To Watch on Netflix This Weekend (December 19-20)
+
+Movie, Thriller, Split, Netflix, Spiderhead
+
+Fri, 18 Dec 2026 17:06:12 GMT
+
+https://collider.com/best-netflix-psychological-thrillers-watch-weekend-december-19-2026/
+
+Modern classics like Split and underappreciated gems like Compliance are among the best psycholigical thrillers you can watch on Netflix this weekend.
+---------
+
+# ‘Avengers: Doomsday’ Nearly Quadruples ‘Dune: Part Three’ in Box Office Previews Despite a 4-Day Head Start
+
+Movie News, Dune: Part Three, Avengers: Doomsday, Box Office, IMAX 3D
+
+Fri, 18 Dec 2026 16:48:37 GMT
+
+https://collider.com/dune-3-thursday-preview-domestic-box-office-20-million/
+
+Dune: Part 3's domestic preshow box office totals have been officially revealed, positioning far behind Avengers: Doomsday.
+---------
+
+# Prime Video’s Very Expensive Fantasy Series Dethroned by 3-Part Romance Hit
+
+TV News, Maxton Hall: The World Between Us, The Lord of the Rings: The Rings of Power, Prime Video, The Lord of the Rings
+
+Fri, 18 Dec 2026 16:46:12 GMT
+
+https://collider.com/maxton-hall-overtakes-lord-of-the-rings-rings-of-power-prime-video-streaming-success/
+
+Prime Video’s Lord of the Rings series has officially been knocked out of the top spot on streaming charts by a surprising romance hit.
+---------
+
+# 'Avengers: Doomsday's 24 Biggest Easter Eggs & References
+
+Movie Lists, Avengers: Doomsday, Superhero, Marvel Cinematic Universe
+
+Fri, 18 Dec 2026 19:16:34 GMT
+
+https://movieweb.com/avengers-doomsday-easter-eggs/
+
+How many of these did you catch?
+---------
+
+# Jason Momoa & Roman Reigns' 119-Minute Action Movie Sets New Release After Scoring Solid RT Score
+
+Movie News, Street Fighter, Martial Arts, Jason Momoa, Blu-ray
+
+Fri, 18 Dec 2026 19:00:18 GMT
+
+https://movieweb.com/street-fighter-2026-4k-blu-ray-release/
+
+After crossing $100 million at the box office, the star-studded romp is officially gearing up for another round.
+---------
+
+# Cousin Eddie's 8 Best Quotes From 'National Lampoon's Christmas Vacation'
+
+Movie Lists, Christmas, christmas vacation
+
+Fri, 18 Dec 2026 19:00:18 GMT
+
+https://movieweb.com/national-lampoons-christmas-vacation-cousin-eddie-best-quotes/
+
+Randy Quaid's uninvited houseguest steals the Griswolds' Christmas, and these scenes show how his oversharing became the comedy's secret weapon.
+---------
+
+# James Gunn Addresses First 'Man of Tomorrow' Trailer 7 Months Ahead of Release
+
+Movie News, Man of Tomorrow, James Gunn, David Corenswet, Superhero
+
+Fri, 18 Dec 2026 18:49:48 GMT
+
+https://movieweb.com/man-of-tomorrow-james-gunn-trailer-details/
+
+The 'Superman' sequel remains on track for its July 2027 release despite leadership changes at DC Studios.
+---------
+
+# 'Dune: Part Three' Pulled From Nearly 100 Screenings Ahead of Major International Release
+
+Movie News, Dune: Part Three, Action, Sci-Fi
+
+Fri, 18 Dec 2026 18:40:13 GMT
+
+https://movieweb.com/dune-part-three-pulled-screenings-china/
+
+'Dune 3's biggest international release is now in jeopardy.
+---------
+
+# 3 Unmissable Netflix Series to Binge-Watch This Weekend (Dec 19-20)
+
+TV Lists, Netflix, The Åre Murders, Vida, Sorry For Your Loss
+
+Fri, 18 Dec 2026 18:01:17 GMT
+
+https://movieweb.com/netflix-series-binge-december-19-2026/
+
+This week's picks include a mystery thriller returning for Season 2 soon and two compelling dramas.
+---------
+
+# The 25 Most-Anticipated Movies of 2027
+
+Movie Lists, Movie Theaters
+
+Fri, 18 Dec 2026 17:00:17 GMT
+
+https://movieweb.com/most-anticipated-movies-2027/
+
+From superhero sequels to long-awaited franchise returns, these are the most-anticipated movies of 2027, organized by release date.
+---------
+
+# 'Avengers: Doomsday' Shatters Box Office Record Set by 'Spider-Man: Brand New Day' After 1 Day
+
+Movie News, Avengers: Doomsday, Action, Superhero
+
+Fri, 18 Dec 2026 16:54:48 GMT
+
+https://movieweb.com/avengers-doomsday-thursday-box-office/
+
+'Avengers: Doomsday' just absolutely shattered an all-time box office record previously set by the Tom Holland-led MCU sequel.
+---------
+
+# 'Spaceballs 2' Fires Shots at 'Avengers: Doomsday' in New Teaser as “Rotten” MCU Sequel Debuts
+
+Movie News, Spaceballs: The New One, Avengers: Doomsday, Comedy, Sci-Fi
+
+Fri, 18 Dec 2026 16:41:18 GMT
+
+https://movieweb.com/spaceballs-2-teaser-avengers-doomsday/
+
+The MCU's newest movie is taking shots from Mel Brooks' long-awaited 'Spaceballs' sequel during its opening weekend in theaters.
+---------
+
+# Forget 'Jurassic Park,' This 36-Episode Sci-Fi Adventure Series Is Now a Free Streaming Hit
+
+TV News, Primeval, Hot on Streaming, Sci-Fi, Adventure, Jurassic Park
+
+Fri, 18 Dec 2026 16:30:17 GMT
+
+https://movieweb.com/primeval-tv-series-streaming-free-december-2026/
+
+'Jurassic Park' meets 'The X-Files' in an incredibly fun sci-fi series that blends prehistoric action with mysterious government conspiracies.
+---------
+
 # High Potential Season 3's Trailer Hints At Finally Solving A Well-Established Morgan Weakness
 
 Network TV, High Potential
