@@ -1,3 +1,399 @@
+# Brandon Sanderson’s Latest Release Is A Cosmere First, & It's Paying Off
+
+Books, The Cosmere, Fantasy
+
+Fri, 18 Dec 2026 01:00:18 GMT
+
+https://screenrant.com/brandon-sanderson-fires-of-december-first-cosmere-romantasy-reviews/
+
+Sanderson approached his latest standalone Cosmere release a little differently, and fans are loving it.
+---------
+
+# Robert Pattinson & Matt Reeves Are Reuniting For A Remake Of A Cult Sci-Fi Classic
+
+Movies, Robert Pattinson, Matt Reeves
+
+Fri, 18 Dec 2026 00:36:19 GMT
+
+https://screenrant.com/robert-pattinson-matt-reeves-producing-the-hidden-remake/
+
+Robert Pattinson and Matt Reeves are reuniting for a remake of a hit science fiction classic film, stepping away from the superhero genre.
+---------
+
+# All 50 Episodes Of Netflix's 10/10 Thriller Are Perfect From Start To Finish
+
+TV, Masked Recs
+
+Fri, 18 Dec 2026 00:30:19 GMT
+
+https://screenrant.com/you-50-episodes-perfect-thriller-series/
+
+Across five seasons, a sharp supporting cast and unpredictable writing sustain tension and turn Netflix's darkly comic thriller into a masterpiece.
+---------
+
+# 3 Best New HBO Max Series To Binge-Watch This Weekend (December 18–20, 2026)
+
+Streaming TV, HBO Max, What to Watch on Max
+
+Fri, 18 Dec 2026 00:29:18 GMT
+
+https://screenrant.com/best-new-hbo-max-series-binge-watch-weekend-december-18-20-2026/
+
+The 3 best new HBO Max series to binge-watch this weekend, December 18–20, 2026, include The Gilded Age season 4, Luther, and C.B. Strike.
+---------
+
+# Pokémon Officially Unveils Majestic Piplup Redesign For New Release
+
+Gaming, Pokemon, PC, Pokemon Trading Card Game Pocket, Pokemon Trading Card Game
+
+Fri, 18 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/pokemon-piplup-new-look-legend-silver-ocean/
+
+Pokémon's beloved Piplup from the Sinnoh region has officially received a majestic new look as part of an exciting new release.
+---------
+
+# Avengers: Doomsday’s Post-Credits Scene Explained: What That Wild Final Moment Means For Secret Wars
+
+Movies, Avengers: Doomsday
+
+Fri, 18 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/avengers-doomsday-post-credits-scene-explained/
+
+Avengers: Doomsday is finally here, and along with bringing fan-favorite heroes back to the big screen, the movie had some major post-credits reveals.
+---------
+
+# Dune Meets Game Of Thrones In HBO's 6-Episode Sci-Fi Series
+
+TV, Masked Recs
+
+Fri, 18 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/dune-prophecy-hbo-game-of-thrones-sci-fi-series/
+
+Shifting from desert battles to intimate GoT-style rivalries, HBO's sci-fi series focuses on a secretive sisterhood and the Imperium’s power games.
+---------
+
+# 3 Best New Paramount+ Series To Binge-Watch This Weekend (December 18–20, 2026)
+
+Streaming TV, Paramount Plus, What to Watch on Paramount+
+
+Thu, 17 Dec 2026 23:15:18 GMT
+
+https://screenrant.com/best-new-paramount-plus-series-binge-watch-weekend-december-18-20-2026/
+
+The 3 best new Paramount+ series to binge-watch this weekend, December 18–20, 2026, include Frisco King, Tulsa King season 4, and Scandal.
+---------
+
+# New Taylor Sheridan Series’ Comparisons To Iconic Robert Redford & Paul Newman Crime Classic Teased By Star
+
+TV, Frisco King, Frisco King - Season 1, Asa Germann
+
+Thu, 17 Dec 2026 23:10:30 GMT
+
+https://screenrant.com/taylor-sheridan-frisco-king-the-sting-comparison-asa-germann/
+
+EXCLUSIVE: Taylor Sheridan’s brand-new series with Samuel L. Jackson is being compared to a hit 1970s caper ahead of its premiere on Paramount+.
+---------
+
+# The Batman Direcor & Robert Pattinson Reunite to Remake Forgotten 1987 Sci-Fi Horror Classic
+
+Movies, The Hidden, Horror
+
+Fri, 18 Dec 2026 01:54:01 GMT
+
+https://www.cbr.com/robert-pattinson-matt-reeves-the-hidden-remake/
+
+Robert Pattinson teams back up with The Batman director Matt Reeves for his next project.
+---------
+
+# 10 Best Games of 2026, Officially Ranked by CBR
+
+Games, Video Games
+
+Fri, 18 Dec 2026 01:45:11 GMT
+
+https://www.cbr.com/best-games-of-2026-official-cbr-list/
+
+GTA 6 and The Legend of Zelda: Ocarina of Time remake were some of CBR's favorite games of 2026.
+---------
+
+# 10 Lost Toonami Anime You Can't Watch Legally Anymore
+
+Anime, toonami
+
+Fri, 18 Dec 2026 01:30:11 GMT
+
+https://www.cbr.com/lost-toonami-anime-not-legal-to-watch-list/
+
+Many of the best Toonami anime, like The Big O, are no longer on streaming services, making them difficult to watch legally.
+---------
+
+# 5 Masterpiece Dystopian Sci-Fi Books to Read in 2026
+
+Books, Science Fiction, The Hunger Games, Divergent
+
+Fri, 18 Dec 2026 01:30:11 GMT
+
+https://www.cbr.com/best-dystopian-sci-fi-books-to-read-2026/
+
+With the new Hunger Games and Divergent books out, here are more dystopian and science fiction books to read.
+---------
+
+# 7 Strongest Dragon Ball Characters Who Didn't Enter the Tournament of Power
+
+Anime, Dragon Ball, Dragon Ball Super
+
+Fri, 18 Dec 2026 01:15:11 GMT
+
+https://www.cbr.com/dragon-ball-strongest-characters-never-entered-tournament-of-power/
+
+Dragon Ball's Tournament of Power assembled the multiverse's finest, but there are some strong heavy hitters that weren't given the chance to compete.
+---------
+
+# Marvel's Sentry and The Void: Backstory, Powers, and Abilities Explained
+
+Comics, Marvel
+
+Fri, 18 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/marvel-sentry-void-backstory-powers-and-abilities-explained/
+
+Who is Robert "Bob" Reynolds, otherwise known as the Sentry, and how is he connected to the Void?
+---------
+
+# One Piece Brings Back Nami's Gorgeous Wano Design With 3 New 2027 Releases
+
+Anime, One Piece
+
+Fri, 18 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/one-piece-nami-wano-statues-2027/
+
+One Piece brings Nami's breathtaking Wano design to life like never before with three exciting new releases confirmed for 2027.
+---------
+
+# The Magic: The Gathering Fantasy Movie is LOTR Meets Arcane
+
+Movies, Magic The Gathering, Stranger Things, The Lord of the Rings
+
+Fri, 18 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/magic-the-gathering-movie-is-the-lord-of-the-rings-meets-arcane/
+
+Stranger Things' Maya Hawke will be featured in the Magic: The Gathering movie, which will be a perfect blend between Lord of the Rings and Arcane.
+---------
+
+# 5 Classic Studio Ghibli Movies That Are Still Untouchable
+
+Anime, Studio Ghibli
+
+Fri, 18 Dec 2026 00:15:12 GMT
+
+https://www.cbr.com/untouchable-classic-studio-ghibli-movies/
+
+Some Ghibli movies aren't just evergreen, they remain untouchable in terms of the deep themes perfect visuals they deliver.
+---------
+
+# Apple TV's 'Unfilmable' Space Opera Series Beats Star Wars at Its Own Game
+
+TV, Foundation, Apple TV, Sci-Fi
+
+Fri, 18 Dec 2026 00:00:11 GMT
+
+https://www.cbr.com/apple-tv-foundation-beats-star-wars-at-sci-fi/
+
+Foundation is Apple TV's best sci-fi show, and while it was thought impossible to adapt, it secretly is everything Star Wars wants to be.
+---------
+
+# Netflix’s Biggest Fantasy Series Officially Returns in 2027 for Final Season
+
+TV News, Avatar: The Last Airbender, Netflix, Fantasy
+
+Fri, 18 Dec 2026 01:30:12 GMT
+
+https://collider.com/netflix-avatar-the-last-airbender-live-action-season-3-release-window-2027/
+
+Netflix's biggest ever fantasy series officially returns in 2027 for its third and final season. Find out more details here.
+---------
+
+# HBO's 8-Part Crime Thriller Miniseries Is Perfect From Start to Finish
+
+TV Features, The Night Of, John Turturro, Riz Ahmed, HBO
+
+Fri, 18 Dec 2026 01:13:12 GMT
+
+https://collider.com/the-night-of-hbo-miniseries-perfect-start-to-finish/
+
+John Turturro and Emmy winner Riz Ahmed's brilliant crime drama The Night Of is a perfect HBO miniseries with no bad episodes.
+---------
+
+# 6 Elite Thriller Movies That Defined the 2000s
+
+Movie, 2000s, Thriller, American Psycho, Casino Royale
+
+Fri, 18 Dec 2026 01:11:12 GMT
+
+https://collider.com/thriller-movies-defined-2000s/
+
+American Psycho, Casino Royale, and The Dark Knight are among the best thrillers of the 2000s.
+---------
+
+# 'Will Trent' Finally Reveals Amanda's Replacement in Official Season 5 Trailer
+
+TV News, Will Trent, ABC, Ramon Rodriguez, The Pitt
+
+Fri, 18 Dec 2026 01:00:12 GMT
+
+https://collider.com/will-trent-season-5-trailer/
+
+The official Will Trent Season 5 trailer finally introduces the GBI's new boss, Birdie Palmer, and shows Will's new work partner.
+---------
+
+# Warner Bros.' $86 Million Fantasy Flop Gets an Unexpected Box Office Boost
+
+Movie News, The Cat in the Hat, Dune: Part Three, Warner Bros., Box Office
+
+Fri, 18 Dec 2026 01:00:12 GMT
+
+https://collider.com/the-cat-in-the-hat-8-percent-box-office-boost/
+
+Warner Bros.' The Cat in the Hat scores an unexpected 8% Monday box office boost despite struggling to reach $100 million worldwide.
+---------
+
+# The Batman’s Robert Pattinson and Matt Reeves Officially Reunite for Sci-Fi Detective Remake
+
+Movie News, Matt Reeves, Robert Pattinson, The Batman, Sci-Fi
+
+Fri, 18 Dec 2026 00:37:01 GMT
+
+https://collider.com/robert-pattinson-matt-reeves-the-hidden-remake/
+
+Ahead of The Batman: Part 2, Robert Pattinson and Matt Reeves are reuniting for a remake of the sci-fi detective movie, The Hidden
+---------
+
+# The ‘Outlander’ Franchise Is Already Expanding Again After Its Series Finale
+
+TV News, Outlander, Starz, Diana Gabaldon, Caitriona Balfe
+
+Fri, 18 Dec 2026 00:30:12 GMT
+
+https://collider.com/outlander-stage-adaptation-producer-brendan-walsh/
+
+Seven months after the series finale on Starz, Outlander is getting another adaptation, but with no premiere date announced yet.
+---------
+
+# The 8 Greatest Book Dragons of All Time, Ranked
+
+Books and Comics, Books, Fantasy, A Song of Ice and Fire, The Hobbit
+
+Fri, 18 Dec 2026 00:21:12 GMT
+
+https://collider.com/best-book-dragons-all-time-ranked/
+
+From fierce beasts like A Song of Ice and Fire's Drogon to vicious foes like The Hobbit's Smaug, the best book dragons are icons of might and legend.
+---------
+
+# These 10 Cozy Mystery Books Are the Perfect Weekend Binge
+
+TV, Mystery, Books, Crime, Weekend
+
+Fri, 18 Dec 2026 00:12:12 GMT
+
+https://collider.com/best-mystery-books-cozy-binge-read-weekend/
+
+These cozy mystery books pair puzzling crimes with quirky characters and lighthearted humor, from A Deadly Inside Scoop to Homicide in Hardcover.
+---------
+
+# New Lord of the Rings Release Announced for 2027 Ahead of ‘The Hunt for Gollum’
+
+Books and Comics News, The Lord of the Rings, The Lord of the Rings: The Hunt for Gollum, The Lord of the Rings: The Rings of Power, The Lord of the Rings: Legolas
+
+Fri, 18 Dec 2026 00:00:12 GMT
+
+https://collider.com/the-lord-of-the-rings-franchise-middle-earth-guide-book-june-2027/
+
+Robert Foster’s Middle-earth guide returns in a new paperback edition on June 3, 2027 as a new arrival for the franchise.
+---------
+
+# Penélope Cruz Filmed Taxing 'La Bola Negra' Scene 1 Hour After Possible Life-Threatening Diagnosis
+
+Movie News, La Bola Negra, War, Penelope Cruz
+
+Fri, 18 Dec 2026 01:33:13 GMT
+
+https://movieweb.com/penelope-cruz-la-bola-negra-health-scare/
+
+The award-winning actor addresses "crazy" health scare while filming one of the biggest movies of the year.
+---------
+
+# 'Avengers: Doomsday' Scores Big With Audiences on Rotten Tomatoes: "Don't Believe the Critics"
+
+Movie News, Avengers: Doomsday, Rotten Tomatoes, Action, Adventure, Drama, Fantasy
+
+Fri, 18 Dec 2026 01:08:25 GMT
+
+https://movieweb.com/avengers-doomsday-rotten-tomatoes-audience-score/
+
+While 'Avengers: Doomsday' is not performing well with critics, early general audience reviews tell a much different story for the MCU's new sequel.
+---------
+
+# Who Died and Who Survived In 'Avengers: Doomsday'
+
+Movie Lists, Avengers: Doomsday, Marvel Cinematic Universe
+
+Fri, 18 Dec 2026 00:09:22 GMT
+
+https://movieweb.com/avengers-doomsday-deaths-and-survivors/
+
+Some mysteries will be resolved in 'Avengers: Secret Wars.'
+---------
+
+# Leonardo DiCaprio & Walton Goggins' 165-Minute Western Action Hit Resurfaces on Free Streaming
+
+Movie News, Django Unchained, Leonardo DiCaprio, Walton Goggins, Western, Hot on Streaming, Pluto TV
+
+Fri, 18 Dec 2026 00:01:17 GMT
+
+https://movieweb.com/django-unchained-dicaprio-goggins-pluto-stream-december-2026/
+
+The revisionist Western was the recipient of two Academy Awards in 2013.
+---------
+
+# 'Avengers: Doomsday' Star Calls Out Marvel Over Cut Scenes Hours Before The Movie Opens
+
+Movie News, Avengers: Doomsday, Letitia Wright, Action, Adventure, Drama, Fantasy
+
+Thu, 17 Dec 2026 23:36:43 GMT
+
+https://movieweb.com/avengers-doomsday-letitia-wright-cut-fight-scenes/
+
+While 'Avengers: Doomsday' is said to be jam-packed with action, not all of what was filmed on set made it to the final cut, according to a big star.
+---------
+
+# 'Tulsa King' Showrunner Teases Season 5's Move To New York Ahead Of Season 4 Finale
+
+Exclusives, Tulsa King, Terence Winter, Crime, Drama, Comedy, Thriller, Paramount Plus
+
+Thu, 17 Dec 2026 23:16:50 GMT
+
+https://movieweb.com/tulsa-king-season-5-new-york/
+
+Terence Winter, the showrunner of 'Tulsa King,' spoke about how Season 5 will be vastly different yet familiar for Sylvester Stallone's protagonist.
+---------
+
+# Why Doctor Doom Looks Like Iron Man In 'Avengers: Doomsday'
+
+Features, Avengers: Doomsday, Marvel Cinematic Universe
+
+Thu, 17 Dec 2026 23:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-doom-tony-stark-explained/
+
+Robert Downey, Jr's casting as Doctor Doom turned the MCU on its head. Now, Avengers: Doomsday begins to explain why MCU Victor has Tony Stark's face.
+---------
+
 # Prime Video's Chris Evans Action Movie With Near-Perfect RT Audience Score Has One Of Its Best Casts
 
 Movies, Masked Recs
