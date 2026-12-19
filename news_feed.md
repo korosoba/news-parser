@@ -1,3 +1,355 @@
+# Netflix’s 25-Episode Fantasy Epic Based On A Bestselling Trilogy Delivers Peak Worldbuilding
+
+Streaming TV, Masked Recs
+
+Sat, 19 Dec 2026 07:15:18 GMT
+
+https://screenrant.com/a-discovery-of-witches-netflix-fantasy-epic-bestselling-trilogy-worldbuilding/
+
+Netflix’s A Discovery of Witches adapts Deborah Harkness’s bestselling All Souls trilogy into a 25-episode fantasy epic rich in history and magic.
+---------
+
+# Jujutsu Kaisen Season 4 Drops Official Release Date And First Major Look
+
+Anime, Jujutsu Kaisen
+
+Sat, 19 Dec 2026 07:01:12 GMT
+
+https://screenrant.com/jujutsu-kaisen-season-4-release-date-new-trailer/
+
+After months of silence, MAPPA finally drops Jujutsu Kaisen season 4's official release date and a stunning brand-new trailer.
+---------
+
+# Syfy's 88-Episode Multiverse Series Deserves A Modern Revival
+
+TV, Masked Recs
+
+Sat, 19 Dec 2026 07:00:17 GMT
+
+https://screenrant.com/sliders-syfy-series-deserves-modern-revival/
+
+Introducing a new reality in every episode, SyFy's classic '90s show had a premise that demands a modern reboot, but has not received one yet.
+---------
+
+# Lord Of The Rings Legolas Prequel Game Has Fans Seriously Excited
+
+Gaming, The Lord of the Rings, The Lord of the Rings: Legolas
+
+Sat, 19 Dec 2026 07:00:17 GMT
+
+https://screenrant.com/lord-of-the-rings-legolas-prequel-game-fan-reactions/
+
+The Lord of the Rings: Legolas was one of the most left-field announcements at The Game Awards, and it understandably has fans very excited.
+---------
+
+# Wheel Of Time Will Officially Return In 2027's War Of The Dragon
+
+Gaming, The Wheel of Time
+
+Sat, 19 Dec 2026 06:30:17 GMT
+
+https://screenrant.com/wheel-of-time-2027-return-war-of-dragon-psa/
+
+The Wheel of Time remains one of the most beloved fantasy franchises in history, and its return in 2027 is set to be huge.
+---------
+
+# Tom Hanks & Bryan Cranston’s 12-Episode HBO Space Epic Is Perfect From Start To Finish
+
+Streaming TV, Masked Recs
+
+Sat, 19 Dec 2026 06:14:17 GMT
+
+https://screenrant.com/from-the-earth-to-the-moon-tom-hanks-bryan-cranston-hbo-perfect-space-series/
+
+Tom Hanks and Bryan Cranston’s HBO miniseries From the Earth to the Moon chronicles the Apollo space program across 12 meticulously crafted episodes.
+---------
+
+# All 93 Episodes Of HBO’s R-Rated Horror Masterpiece Are Worth Watching
+
+Classic TV, Masked Recs
+
+Sat, 19 Dec 2026 06:00:17 GMT
+
+https://screenrant.com/tales-from-the-crypt-horror-masterpiece-must-watch/
+
+HBO isn't primarily known for its horror masterpieces these days, yet it previously produced one of the first ever to appear on the small screen.
+---------
+
+# Dungeon Crawler Carl: Mobs Of Mordecai Officially Available Now
+
+Gaming, Dungeon Crawler Carl
+
+Sat, 19 Dec 2026 06:00:17 GMT
+
+https://screenrant.com/dungeon-crawler-carl-mobs-mordecai-expansion-release-psa/
+
+Pre-order Dungeon Crawler Carl: Mobs Of Mordecai miniatures to enhance your gameplay and collect stunning figures.
+---------
+
+# Fallout Unity Is A New Remake Of The Very First Fallout Game
+
+Gaming, Fallout, Triple-A Games
+
+Sat, 19 Dec 2026 06:00:17 GMT
+
+https://screenrant.com/fallout-unity-remake-original-game-fan-made/
+
+If you've already exhausted everything you can in Fallout 3 and 4, and are waiting on 5, do yourself a favor and revisit the first game.
+---------
+
+# The Elder Scrolls: Winterhold Officially Releases 2027
+
+Gaming, The Elder Scrolls
+
+Sat, 19 Dec 2026 05:30:17 GMT
+
+https://screenrant.com/elder-scrolls-winterhold-2027-release-window/
+
+Discover The Elder Scrolls Online: Winterhold, launching in 2027 with a new zone and story expansion.
+---------
+
+# Jujutsu Kaisen Season 4 Officially Confirms October 2027 Release With First Trailer
+
+Anime, Jujutsu Kaisen
+
+Sat, 19 Dec 2026 07:01:13 GMT
+
+https://www.cbr.com/jujutsu-kaisen-season-4-release-trailer/
+
+Jujutsu Kaisen finally reveals the release window for Season 4, The Culling Game Part 2, with its first official trailer.
+---------
+
+# Fallout Team Partners With Xbox to Adapt Another Iconic RPG Into a TV Series
+
+TV, Warcraft, world of warcraft
+
+Sat, 19 Dec 2026 04:56:17 GMT
+
+https://www.cbr.com/warcraft-tv-series-skydance-xbox/
+
+After the success of Fallout, the same team is plotting another TV show based on a popular RPG franchise.
+---------
+
+# Donnie Darko Sequel Plans With Jake Gyllenhaal's Return Revealed by Original Director
+
+Movies, Donnie Darko
+
+Sat, 19 Dec 2026 04:47:09 GMT
+
+https://www.cbr.com/donnie-darko-sequel-update-richard-kelly/
+
+Donnie Darko director Richard Kelly knows how to revisit the mind-bending story.
+---------
+
+# Classic Fox Kids Anime Still Worth Watching Today
+
+Anime, The Vision of Escaflowne, Innovation, Digimon
+
+Sat, 19 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/classic-fox-kids-anime-worth-watching-today/
+
+Fox Kids introduced an entire generation to anime, and some of its most beloved series remain just as enjoyable today.
+---------
+
+# Batman: Every Robin And Who They Became After
+
+Comics, DC Comics
+
+Sat, 19 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/batman-every-robin-and-who-they-became-after/
+
+Several DC characters have fought alongside Batman as Robin. Each brought unique strengths to the role and became an independent hero.
+---------
+
+# Paramount+'s 9-Part Horror Thriller Is 1 of the Tightest Adaptations of a Stephen King Novel
+
+TV, Paramount, The Stand, Horror
+
+Sat, 19 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/paramount-the-stand-best-stephen-king-adaptation-ever/
+
+Paramount+'s adaptation of a classic Stephen King novel offers a fresh interpretation that corrects the original's anticlimactic ending.
+---------
+
+# It's the End of an Era for Marvel Games in 2027
+
+Games, Marvel
+
+Sat, 19 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/marvel-games-end-of-an-era-2027/
+
+Things are about to drastically change for Marvel in 2027.
+---------
+
+# Lord of the Rings & Westworld Stars Unite for New Braveheart-Style Historical Epic
+
+Movies, Westworld, The Lord of the Rings
+
+Sat, 19 Dec 2026 04:02:52 GMT
+
+https://www.cbr.com/first-warrior-historical-epic-cast-director-confirmed/
+
+A gripping new film about the true story of a warrior fighting against colonization adds Westworld and The Lord of the Rings stars to its cast.
+---------
+
+# 5 Strongest Summoning Animals in Naruto, Ranked
+
+Anime, Naruto
+
+Sat, 19 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/naruto-strongest-summoning-animals-ranked/
+
+Summoning animals in Naruto bring their own flair to the battlefield, and the strongest of them reshape every fight they enter.
+---------
+
+# Avengers: Doomsday Already Hits $300M Before Its First Full Day in US Theaters
+
+Movies, Avengers: Doomsday
+
+Sat, 19 Dec 2026 03:32:51 GMT
+
+https://www.cbr.com/avengers-doomsday-300m-box-office-previews-report/
+
+The internet may be divided on Avengers: Doomsday, but the box office reports indicate Marvel has another hit on its hands.
+---------
+
+# This 3-Part Space Opera Is the Perfect ‘Godfather’ Replacement
+
+Movie Features, The Godfather, Dune, Dune: Part Three, Denis Villeneuve
+
+Sat, 19 Dec 2026 05:22:12 GMT
+
+https://collider.com/dune-part-3-trilogy-perfect-better-than-godfather/
+
+As the Dune trilogy comes to a close, a pattern emerges that draws parallels between Denis Villeneuve's film and a gangster classic.
+---------
+
+# Forget 'The Dark Knight,' HBO Max's Near-Perfect Thriller Is the Perfect Replacement
+
+Movie Features, Batman: Knightfall Part 1: Knightfall, Batman Knightfall Part 2: Knightquest, The Dark Knight, Batman
+
+Sat, 19 Dec 2026 05:08:12 GMT
+
+https://collider.com/batman-knightfall-part-1-dark-knight-hbo-max-streaming-hit-december-2026/
+
+Batman: Knightfall — Part 1 debuted as the number one movie streaming on HBO Max, offering fans the perfect replacement for The Dark Knight trilogy.
+---------
+
+# This Novel Spin on ‘A Christmas Carol’ Shifts the Focus From Scrooge to Marley
+
+Books and Comics, Books, Charles Dickens, A Christmas Carol, Christmas
+
+Sat, 19 Dec 2026 05:05:12 GMT
+
+https://collider.com/jacob-t-marley-a-christmas-carol-companion-book/
+
+A Christmas Carol is a well-known classic, but one of its most intriguing versions shifts the focus away from Scrooge to the doomed Jacob Marley.
+---------
+
+# Forget 'Sicario,' Taylor Sheridan's Western Is a Masterpiece From Start to Finish
+
+Movie Features, Taylor Sheridan, Hell or High Water, Sicario, Jeff Bridges
+
+Sat, 19 Dec 2026 04:59:12 GMT
+
+https://collider.com/taylor-sheridan-hell-or-high-water-sicario-streaming-hbo-max-january-2026/
+
+Taylor Sheridan's finest work, Hell or High Water, a 2016 neo-Western with Chris Pine and Jeff Birdges, is even better than Sicario.
+---------
+
+# Every Zendaya Movie of 2026, Ranked
+
+Movie, Dune: Part Three, Zendaya, Spider-Man: Brand New Day, The Odyssey
+
+Sat, 19 Dec 2026 04:48:12 GMT
+
+https://collider.com/zendaya-movies-2026-ranked/
+
+Zendaya has had a remarkable 2026, starring in some massive movies like Spider-Man: Brand New Day and Dune: Part Three, but which is the best?
+---------
+
+# Netflix’s 2-Season Thriller Masterpiece Isn’t an Easy Binge, but It’s Worth Every Minute
+
+TV Features, Mindhunter, David Fincher, Jonathan Groff, Holt McCallany
+
+Sat, 19 Dec 2026 04:48:12 GMT
+
+https://collider.com/mindhunter-netflix-thriller-masterpiece-david-fincher-hard-binge/
+
+David Fincher’s Netflix series Mindhunter remains a gripping crime thriller, despite ending after two seasons.
+---------
+
+# Netflix’s 8-Part True-Story Miniseries Delivers a Masterclass in Crime Dramas
+
+TV Features, The Altruists, Anthony Boyle, Julia Garner, Netflix
+
+Sat, 19 Dec 2026 04:09:12 GMT
+
+https://collider.com/netflix-the-altruists-true-story-miniseries-masterclass/
+
+Netflix's The Altruists examines the collapse of a tech company through the relationship between Anthony Boyle and Julia Garner's characters.
+---------
+
+# Forget ‘Behemoth,’ Netflix's 107-Minute Psychological Music Drama Is Better
+
+Movie Features, Whiplash, Miles Teller, J.K. Simmons, Behemoth!
+
+Sat, 19 Dec 2026 04:09:12 GMT
+
+https://collider.com/whiplash-behemoth-pedro-pascal-netflix-streaming-december-2026/
+
+Pedro Pascal may have a Golden Globe nomination for Behemoth!, but 2014's Whiplash, now streaming on Netflix, is the greatest music drama of all time.
+---------
+
+# 8 Movie Trilogies That Are 10/10 Masterpieces
+
+Movie, The Lord of the Rings: The Fellowship of the Ring, Star Wars, Dune: Part Three, The Dark Knight
+
+Sat, 19 Dec 2026 03:44:12 GMT
+
+https://collider.com/movie-trilogies-perfect-masterpieces/
+
+From the science-fantasy epic Dune movies to Christopher Nolan’s Dark Knight films, these cinematic trilogies are considered genuine masterpieces.
+---------
+
+# 'The Last of Us' Meets 'The Walking Dead' in This 13-Episode Thriller Made for Your Next Binge
+
+TV Features, Containment, The Walking Dead, The Last of Us, Thriller
+
+Sat, 19 Dec 2026 03:27:12 GMT
+
+https://collider.com/the-last-of-us-walking-dead-replacement-containment-thriller/
+
+Containment expands on the post-apocalyptic outbreaks in shows like The Walking Dead and The Last of Us in a realistic way.
+---------
+
+# Why Jessica Is Barely In ‘Dune: Part Three’ & What the Movie Doesn’t Reveal
+
+Features, Dune: Part Three, Dune, Sci-Fi
+
+Sat, 19 Dec 2026 03:00:26 GMT
+
+https://movieweb.com/dune-part-three-jessica-reveal/
+
+Rebecca Ferguson's Bene Gesserit mother to Paul Atreides appears very briefly in 'Dune: Part Three', but there's a good reason for her absence.
+---------
+
+# Alan Ritchson's New Prime Video Action Movie Dominates Streaming With 1.1B Minutes Viewed in 1 Week
+
+Movie News, Alan Ritchson, The Man with the Bag, Christmas, Prime Video
+
+Fri, 18 Dec 2026 22:43:13 GMT
+
+https://movieweb.com/the-man-with-the-bag-nielsen-ratings-update/
+
+The 'Reacher' star keeps delivering streaming hits for Prime Video.
+---------
+
 # How HBO's Harry Potter Hero Differs From Daniel Radcliffe's The Boy Who Lived Clarified By New Star
 
 TV, Harry Potter, Harry Potter - Season 1, HBO Max
