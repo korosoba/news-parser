@@ -1,3 +1,399 @@
+# How HBO's Harry Potter Hero Differs From Daniel Radcliffe's The Boy Who Lived Clarified By New Star
+
+TV, Harry Potter, Harry Potter - Season 1, HBO Max
+
+Sat, 19 Dec 2026 01:35:03 GMT
+
+https://screenrant.com/harry-potter-season-1-daniel-radcliffe-difference-dominic-mclaughlin/
+
+Harry Potter's new star, Dominic McLaughlin, shares insights into how The Boy Who Lived will differ slightly from Daniel Radcliffe's version.
+---------
+
+# Netflix’s 4-Part Sherlock Holmes Murder Mystery Is The Perfect Binge
+
+Streaming TV, Sherlock Holmes
+
+Sat, 19 Dec 2026 01:15:18 GMT
+
+https://screenrant.com/the-final-problem-netflix-sherlock-holmes-tv-show-perfect-binge/
+
+Cozy crime season is in full swing, and Netflix has served up the ideal four-part festive treat for fans of murder mystery pioneer Arthur Conan Doyle.
+---------
+
+# 3 Best Movies To Watch On HBO Max This Weekend (December 19-20)
+
+Movies, HBO Max, Recommendation
+
+Sat, 19 Dec 2026 01:01:02 GMT
+
+https://screenrant.com/best-hbo-max-movies-watch-weekend-december-19/
+
+The best movies to watch on HBO Max this weekend are a Star Wars meets Game of Thrones space opera, Hugh Jackman's crime thriller, and a sports drama.
+---------
+
+# DC Reveals The Flash’s New Costume Ahead Of Next Appearance
+
+DC Comics, The Flash
+
+Sat, 19 Dec 2026 01:00:12 GMT
+
+https://screenrant.com/new-flash-costume-next-appearance/
+
+DC replaces the Flash's iconic superhero costume with a completely new version of the Scarlet Speedster's suit, upgrading it with special gear.
+---------
+
+# One Of One Piece's Best Villains Officially Returns In 2027
+
+Streaming TV, One Piece
+
+Sat, 19 Dec 2026 00:45:17 GMT
+
+https://screenrant.com/one-piece-season-3-crocodile-returns/
+
+Netflix's One Piece has already included some iconic villains, but season 3 is set to bring one of the manga's absolute best into the spotlight.
+---------
+
+# Batman Just Broke Character, And It Only Makes Him Better
+
+Comics, DC, Batman
+
+Sat, 19 Dec 2026 00:30:17 GMT
+
+https://screenrant.com/batman-trust-superman-best-moment/
+
+The new Detective Comics storyline has shown Batman breaking character in a major way, but it's to the Caped Crusader's benefit for his latest case.
+---------
+
+# Apple TV's 2-Part Sci-Fi Masterpiece Has One Of The Best Opening Lines In History
+
+TV, Masked Recs
+
+Sat, 19 Dec 2026 00:30:17 GMT
+
+https://screenrant.com/severance-best-opening-line-sci-fi-history/
+
+Apple TV's iconic sci-fi series turns a simple exchange into a doorway to its dark satire, unsettling twists, and one of the genre's creepiest plots.
+---------
+
+# Taylor Sheridan’s Yellowstone Spinoff Gets An Unexpected Reaction Over A Returning Character
+
+TV, Marshals, Yellowstone
+
+Sat, 19 Dec 2026 00:21:53 GMT
+
+https://screenrant.com/marshals-jimmy-return-logan-marshall-green-reaction-yellowstone/
+
+One of Taylor Sheridan's Yellowstone spinoff series will see the return of a beloved character triggering an unexpected reaction from its star.
+---------
+
+# Star Wars: Knights Of The Old Republic Remake New Content Confirmed
+
+Gaming, STAR WARS: Knights of the Old Republic Remake
+
+Sat, 19 Dec 2026 00:04:28 GMT
+
+https://screenrant.com/star-wars-knights-of-the-old-republic-remake-changes/
+
+The KOTOR remake has a lot to live up to, but Saber seems to understand what made the original such a beloved RPG and what it will take to bring it ba
+---------
+
+# Why Dune 3 Scrapped Major Original Character Return Clarified By Denis Villeneuve
+
+Movies, Dune: Part Three, Dune
+
+Fri, 18 Dec 2026 23:37:09 GMT
+
+https://screenrant.com/dune-part-three-josh-brolin-gurney-halleck-missing-explained-denis-villeneuve/
+
+While most of the cast returned for Denis Villeneuve's Dune: Part Three, the filmmaker explains why one original character did not feature.
+---------
+
+# 10 Unwatchable '90s Anime That Were Once Considered Masterpieces
+
+Anime, Initial D, Mobile Fighter G Gundam, Ninja Scroll, Innovation
+
+Sat, 19 Dec 2026 01:45:11 GMT
+
+https://www.cbr.com/unwatchable-90s-anime-once-considered-masterpieces/
+
+The 1990s contained several masterful works of art, but revisiting these once-considered masterpieces today proves to be harder than viewers expect.
+---------
+
+# Pinball Meets Dungeons & Dragons In New Action Roguelike Coming to Steam
+
+CBR Exclusives, Pinball, Dungeons and Dragons, Video Games
+
+Sat, 19 Dec 2026 01:30:11 GMT
+
+https://www.cbr.com/pinball-meets-dnd-action-roguelike-steam/
+
+Players guide adventurers through pinball levels, where beating score thresholds opens the way to gear and stat boosts.
+---------
+
+# 10 Lovecraftian Eldritch Horror Books that are 10/10 Masterpieces
+
+Books, Horror, H.P. Lovecraft
+
+Sat, 19 Dec 2026 01:30:11 GMT
+
+https://www.cbr.com/must-read-lovecraft-eldritch-horror-books-list/
+
+Inspired by the terrifying and incomprehendable monsters in H.P. Lovecraft's stories, these eldritch horror novels are must-read masterpieces
+---------
+
+# Beef's Netflix Future Gets an Update After Golden Globe Nominations
+
+TV, Beef
+
+Sat, 19 Dec 2026 01:27:03 GMT
+
+https://www.cbr.com/beef-season-3-netflix-in-the-works/
+
+Beef Season 2 was a critical hit, though not as big of a hitter on streaming as Season 1.
+---------
+
+# 7 Strongest Gundam Mobile Armor of All Time, Ranked
+
+Anime, Gundam
+
+Sat, 19 Dec 2026 01:15:11 GMT
+
+https://www.cbr.com/strongest-gundam-mobile-armor-of-all-time-ranked/
+
+The Gundam franchise has introduced countless mobile armors, but these are the strongest of them all.
+---------
+
+# How Avengers: Doomsday's Post-Credits Scene Sets Up Secret Wars
+
+Movies, MCU, Avengers: Doomsday, Avengers: Secret Wars
+
+Sat, 19 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/avengers-doomsdays-post-credit-secret-wars-set-up/
+
+The ending of Avengers: Doomsday, including two post-credits scenes, are both evocative of what cans can expect in 2027's Secret Wars film in the MCU.
+---------
+
+# 10 Greatest Single-Player Games of the Last 5 Years, Ranked
+
+Games, Video Games, Grand Theft Auto, God of War, Elden Ring
+
+Sat, 19 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/greatest-single-player-games-last-5-years-ranked/
+
+The best single-player gaming experiences of the last five years include Final Fantasy VII Rebirth and GTA 6.
+---------
+
+# 10 Times Doctor Doom Defeated the Fantastic Four, Ranked
+
+Comics, Marvel
+
+Sat, 19 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/best-doctor-doom-fantastic-four-defeats/
+
+Being the greatest enemy to the Fantastic Four for decades, Doctor Doom has gotten the better of them multiple times in their long comic history.
+---------
+
+# Gundam’s Record-Breaking Movie Meets Its Match With New $6.8 Million Anime Debut
+
+Anime, The Apothecary Diaries, Gundam, Mobile Suit Gundam SEED Freedom
+
+Sat, 19 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/apothecary-diaries-movie-gundam-box-office/
+
+The Apothecary Diaries: The Late Lady's Treasure's domestic box office performance rivals that of Mobile Suit Gundam's highest-grossing film to date.
+---------
+
+# 10 Best Anime of the Last 5 Years (#1 Is a 10/10 Masterpiece)
+
+Anime, Bocchi the Rock!, Dandadan, Frieren: Beyond Journey's End
+
+Sat, 19 Dec 2026 00:45:11 GMT
+
+https://www.cbr.com/best-anime-last-5-years-perfect-masterpiece/
+
+From 2022 to today, anime series have continued to roll out and captivate viewers, and these ten stand out as the very best.
+---------
+
+# ‘Breaking Bad’ Meets ‘The Sopranos’ in Netflix’s Perfect 4-Part Crime Series
+
+TV Features, Ozark, Jason Bateman, Netflix, Laura Linney
+
+Sat, 19 Dec 2026 01:39:12 GMT
+
+https://collider.com/ozark-netflix-breaking-bad-meets-sopranos-crime-series/
+
+Jason Bateman delivers a powerful performance in Netflix's Ozark, combining elements of hit crime dramas like Breaking Bad and Sopranos together.
+---------
+
+# ‘Avengers: Doomsday’ Gets Some Good News After Franchise-Low Reviews
+
+Movie News, Avengers: Doomsday, Marvel Studios, Superhero, MCU
+
+Sat, 19 Dec 2026 01:30:12 GMT
+
+https://collider.com/avengers-doomsday-audience-rotten-tomatoes-score/
+
+Avengers: Doomsday may not be winning over critics, but audiences are being much kinder to the new MCU film.
+---------
+
+# Fans Are Worried About Greta Gerwig's Narnia Movie — 10 Reasons Why
+
+Movie, Greta Gerwig, Narnia: The Magician's Nephew, Narnia, The Chronicles of Narnia
+
+Sat, 19 Dec 2026 01:11:12 GMT
+
+https://collider.com/greta-gerwig-netflix-narnia-movie-why-fans-are-worried/
+
+From a psychedelic atmosphere to Meryl Streep's controversial performance as Aslan, here's why fans are worried about Narnia: The Magician's Nephew.
+---------
+
+# 'Emily in Paris' Season 6 Needs To Address These 5 Things Before It Ends
+
+TV, Emily in Paris, Lily Collins, Netflix, Romance
+
+Sat, 19 Dec 2026 01:02:12 GMT
+
+https://collider.com/emily-in-paris-season-6-things-to-address-before-series-finale/
+
+Before Emily in Paris releases its sixth and final season, the Netflix series desperately needs to address these things before the series finale.
+---------
+
+# Prime Video’s ‘The Lord of the Rings’ Replacement Officially Sets 2027 Return Date
+
+TV News, The Legend of Vox Machina, Prime Video, Critical Role, Andy Serkis
+
+Sat, 19 Dec 2026 01:00:12 GMT
+
+https://collider.com/the-legend-of-vox-machina-season-5-release-date-prime-video-april-2027/
+
+The Legend of Vox Machina Season 5 premieres in April 2027 on Prime Video, with Andy Serkis returning as the Whispered One.
+---------
+
+# 3 Elite Prime Video Series to Binge This Weekend (Dec 19-20)
+
+TV, Maxton Hall: The World Between Us, Undone, Countdown, Prime Video
+
+Sat, 19 Dec 2026 00:43:12 GMT
+
+https://collider.com/prime-video-shows-binge-december-19-2026/
+
+Maxton Hall, Countdown, and Undone make up our list of the best Prime Video shows to watch this weekend.
+---------
+
+# 5 Best Thriller Shows To Watch With Your Family, Ranked
+
+TV, Thriller, Death In Paradise, Only Murders in the Building, Sherlock
+
+Fri, 18 Dec 2026 23:44:12 GMT
+
+https://collider.com/best-thriller-shows-watch-with-family-ranked/
+
+These thriller shows make solving mysteries a family affair, with plenty of suspense and clever twists, from Sherlock to Agatha Christie's Poirot.
+---------
+
+# In Just 24 Hours, ‘Avengers: Doomsday’ and ‘Dune: Part 3’ Have Demolished Box Office Expectations
+
+Movie News, Dune: Part Three, Dune: Part Two, Avengers: Doomsday, Regal
+
+Fri, 18 Dec 2026 23:05:59 GMT
+
+https://collider.com/avengers-doomsday-dune-part-3-box-office-record-regal/
+
+The combination of Avengers: Doomsday and Dune: Part 3 has led to Regal’s biggest Thursday opening in the company’s entire history.
+---------
+
+# 10 Best Movie Endings That Are Open to Interpretation
+
+Movie, Ending, Inception, Hello, My Name Is Doris, Big Fish
+
+Fri, 18 Dec 2026 22:59:12 GMT
+
+https://collider.com/best-movie-endings-open-to-interpretation/
+
+Great movies like Inception, The Wizard of Oz, and Big Fish have endings that are open to interpretation.
+---------
+
+# The 10 Most Unwatchable Netflix Shows, Ranked
+
+Netflix, Haters Back Off, Real Rob, Hype House
+
+Fri, 18 Dec 2026 22:57:12 GMT
+
+https://collider.com/unwatchable-netflix-shows-ranked/
+
+Explore 10 poorly received Netflix original shows, including Blockbuster, Hoops, and Hype House.
+---------
+
+# Why Steve Rogers Couldn’t [SPOILER] at the End of Avengers: Doomsday'
+
+Features, Avengers: Doomsday, Marvel Cinematic Universe
+
+Sat, 19 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-steve-rogers-cant-call-mjolnir/
+
+Three alternate theories break down this pivotal 'Doomsday' moment.
+---------
+
+# ‘Avengers: Doomsday’ Post-Credits Scene Details Revealed
+
+Movie News, Avengers: Doomsday, Marvel Cinematic Universe, Disney
+
+Sat, 19 Dec 2026 00:01:06 GMT
+
+https://movieweb.com/avengers-doomsday-post-credits-scene-details/
+
+Only a fraction of film-goers this weekend will get to see this scene firsthand.
+---------
+
+# 17 Ways 'Dune: Part Three' Rewrites Frank Herbert's Original Novel
+
+Movie Lists, Dune: Part Three, Sci-Fi
+
+Sat, 19 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/dune-part-three-biggest-book-changes/
+
+'Dune Messiah' is in this movie… somewhere.
+---------
+
+# Megan Fox's (Very) R-Rated 105-Minute Thriller Is a Free Streaming Smash
+
+Movie News, Jennifer's Body, Tubi, Hot on Streaming, Thriller
+
+Fri, 18 Dec 2026 23:31:16 GMT
+
+https://movieweb.com/jennifers-body-stream-free-tubi-december-2026/
+
+Megan Fox is officially returning for the sequel.
+---------
+
+# Kate Hudson Leads New Taylor Sheridan-Esque Crime Thriller From Prime Video
+
+TV News, Kate Hudson, Thriller, Prime Video
+
+Fri, 18 Dec 2026 23:02:55 GMT
+
+https://movieweb.com/kate-hudson-calamities-prime-video/
+
+Hudson will star as a sheriff in a Texan border town plagued by violence.
+---------
+
+# 3 Unmissable Prime Video Series to Binge-Watch This Weekend (Dec 19-20)
+
+TV Lists, Prime Video, The Legend of Vox Machina
+
+Fri, 18 Dec 2026 23:01:16 GMT
+
+https://movieweb.com/prime-video-series-binge-december-19-2026/
+
+Prime Video has series for every taste, and this week's best viewing options include a historical drama, sci-fi thriller, and fantasy epic.
+---------
+
 # Prime Video's 48-Episode Dragon Series Is An R-Rated Lord Of The Rings
 
 Streaming TV, The Lord of the Rings
