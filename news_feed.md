@@ -1,3 +1,421 @@
+# 12 Best RPGs You Need To Play This Winter
+
+Gaming, RPG, Triple-A Games, PC
+
+Sat, 19 Dec 2026 23:30:18 GMT
+
+https://screenrant.com/best-winter-rpgs-all-time/
+
+Nothing hits quite like an RPG during the winter months, and the best options lean into the weather with appropriately frosty settings.
+---------
+
+# All 8 Episodes Of Prime Video's Hit Mystery Series Give One Of The Year's Best Genre Mashups
+
+Streaming TV, Masked Recs
+
+Sat, 19 Dec 2026 23:30:17 GMT
+
+https://screenrant.com/sterling-point-prime-video-series-best-genre-mashup/
+
+Prime Video's hit coming-of-age mystery series, Sterling Point, combines a complex and tragic family conspiracy with heartwarming, realistic romance.
+---------
+
+# GTA 6: Should You Disarm DWNPLY Or Do Nothing In "Headliners"?
+
+Gaming, Grand Theft Auto 6, PC
+
+Sat, 19 Dec 2026 23:21:53 GMT
+
+https://screenrant.com/gta-6-dwnply-disarm-do-nothing-headliners/
+
+After you've selected your VIPs in GTA 6 and the festivities are underway at VYB, things take a turn when DWNPLY decides to crash the party.
+---------
+
+# 10 Superheroes Who Got 10x Better After Their Powers Were Nerfed
+
+Comics, Marvel, DC
+
+Sat, 19 Dec 2026 23:02:03 GMT
+
+https://screenrant.com/superheroes-got-better-after-powers-nerfed/
+
+See how Daredevil, Superman, and other heroes adapted when their powers or abilities were taken away.
+---------
+
+# 'The Expanse Meets Battlestar Galactica' In New Adaptation Of Acclaimed Space Opera Series
+
+TV, Masked Recs
+
+Sat, 19 Dec 2026 23:00:17 GMT
+
+https://screenrant.com/expeditionary-force-tv-series-pilot-expanse-battlestar-galactica/
+
+Based on a 20-book saga of intense military action starring a reluctant hero and his unlikely ally, this adaptation can be the next epic sci-fi hit.
+---------
+
+# New Resident Evil Remakes Teased Following Veronica
+
+Gaming, Resident Evil
+
+Sat, 19 Dec 2026 23:00:17 GMT
+
+https://screenrant.com/resident-evil-remakes-new-games-teased-capcom/
+
+Capcom hints at future Resident Evil remakes alongside new numbered entries.
+---------
+
+# Why Robin Weigert's Teddi Bruin Left Tracker After Season 1
+
+Network TV, Tracker
+
+Sat, 19 Dec 2026 22:45:18 GMT
+
+https://screenrant.com/why-robin-weigert-teddi-bruin-left-tracker/
+
+Robin Weigert starred as Teddi Bruin in the main cast of Tracker season 1, but the actress left the show prior to the season 2 premiere.
+---------
+
+# Rick Riordan’s New Approach To The Percy Jackson Universe Is The Perfect Move
+
+Books, Percy Jackson & The Olympians
+
+Sat, 19 Dec 2026 22:30:17 GMT
+
+https://screenrant.com/rick-riordan-percy-jackson-universe-new-approach/
+
+Rick Riordan’s Camp Half-Blood series introduces four demigods and new authors to the larger Percy Jackson lore.
+---------
+
+# The Walking Dead Fans Shouldn't Miss This Free Steam Zombie Game
+
+Gaming, The Walking Dead
+
+Sat, 19 Dec 2026 22:30:17 GMT
+
+https://screenrant.com/walking-dead-steam-free-game-zombie-shooter/
+
+The Walking Dead remains one of the most popular franchises around, and with a lack of adaptations coming up, a new game should scratch the same itch.
+---------
+
+# Dave Bautista's 94-Minute Cyberpunk John Wick Replacement Is a Streaming Hit 8 Years Later
+
+Movies, Hotel Artemis, STARZ, Thriller
+
+Sat, 19 Dec 2026 23:30:11 GMT
+
+https://www.cbr.com/hotel-artemis-starz-streaming-success-december-2026/
+
+This movie was a box office failure, but it's currently rising in the streaming charts.
+---------
+
+# 5 Steamy Netflix Movies Worth Watching Over and Over Again
+
+Movies, Netflix
+
+Sat, 19 Dec 2026 23:30:11 GMT
+
+https://www.cbr.com/steamy-netflix-movies-worth-watching-over-and-over-again/
+
+Looking for steamy Netflix movies with more than just attractive leads? These five films bring plenty of passion, drama & memorable intimate moments.
+---------
+
+# Dragon Ball Super: Beerus Reveals New Goku Design for Universe 6 Saga
+
+Anime, Dragon Ball, Dragon Ball Super: Beerus, Dragon Ball Super
+
+Sat, 19 Dec 2026 23:25:11 GMT
+
+https://www.cbr.com/dragon-ball-super-beerus-universe-6-saga-goku-design-vjump/
+
+V Jump magazine's latest issue gives fans a first-look at Dragon Ball Super: Beerus' next arc: the Universe 6 Tournament Saga.
+---------
+
+# 4 Most Valuable Eeveelution Pokémon Cards Released in 2026, Ranked by Price
+
+Games, Pokemon, Pokemon Trading Card Game, Pokemon TCG, TCG
+
+Sat, 19 Dec 2026 23:15:11 GMT
+
+https://www.cbr.com/most-valuable-2026-eeveelution-pokemon-cards/
+
+Eevee and its many evolutions haven't been a major focus of the Pokémon TCG in 2026, but there are still a few worth adding to the collection binder.
+---------
+
+# Nicolas Cage's Unofficial James Bond Movie Is a Streaming Hit 30 Years Later
+
+Movies, Action, The Rock
+
+Sat, 19 Dec 2026 23:00:11 GMT
+
+https://www.cbr.com/nicolas-cage-the-rock-digital-success-december-2026/
+
+Michael Bay's 1996 film The Rock rose to The Top 10 on streaming charts.
+---------
+
+# Supernatural Goes Full True Detective in HBO's 10-Part Stephen King Horror Thriller
+
+TV, The Outsider, Supernatural, True Detective
+
+Sat, 19 Dec 2026 23:00:11 GMT
+
+https://www.cbr.com/supernatural-meets-true-detective-in-hbo-stephen-king-horror/
+
+This overlooked Stephen King HBO thriller blends the heightened situations of Supernatural with the grounded mystery of True Detective.
+---------
+
+# Snoopy's Best Stories Are Officially Confirmed For A Major Re-Release
+
+Comics, Peanuts
+
+Sat, 19 Dec 2026 23:00:11 GMT
+
+https://www.cbr.com/your-choice-snoopy-peanuts-collection/
+
+Peanuts' most famous canine receives his own comic collection just in time for holiday gift-buying season.
+---------
+
+# What's Coming to Peacock in January 2027? Everything Arriving Next Month
+
+TV, Peacock
+
+Sat, 19 Dec 2026 22:30:11 GMT
+
+https://www.cbr.com/what-coming-peacock-january-2027-full-list/
+
+December is a month of joy and Christmas movies, but January will feature brand-new releases on Peacock.
+---------
+
+# Black Clover Season 2, Episode 12 Review
+
+Anime, Black Clover, Innovation
+
+Sat, 19 Dec 2026 22:20:11 GMT
+
+https://www.cbr.com/black-clover-season-2-episode-12-review/
+
+The return of Yami and Nacht gives Black Clover Season 2, Episode 12 a welcome boost as the heroes struggle against Lucifero.
+---------
+
+# 10 Anime Series You Can Finish in a Weekend That Are 10/10, No Notes
+
+Anime, Baccano!, Erased, Cyberpunk: Edgerunners, Innovation
+
+Sat, 19 Dec 2026 22:15:11 GMT
+
+https://www.cbr.com/perfect-single-weekend-anime-binges/
+
+A weekend is best spent with a bowl of popcorn and a small anime series, and these ten masterpieces can be completed in a two-day window easily.
+---------
+
+# Michael Bay’s Very Divisive WWII Blockbuster Says Goodbye to Free Streaming
+
+Movie News, Pearl Harbor, Michael Bay, Ben Affleck, Tubi
+
+Sat, 19 Dec 2026 23:30:12 GMT
+
+https://collider.com/michael-bay-ww2-movie-pearl-harbor-leaving-tubi-january-2027/
+
+Michael Bay's World War II blockbuster, Pearl Harbor, is officially being removed from its free streaming home. Find out more.
+---------
+
+# ‘John Wick’ Meets ‘Jason Bourne’ in Jon Bernthal’s 122-Minute Spy Sensation on HBO Max
+
+Movie News, The Amateur, Jon Bernthal, John Wick, Jason Bourne
+
+Sat, 19 Dec 2026 23:15:12 GMT
+
+https://collider.com/jon-bernthal-the-amateur-streaming-hbo-max-december-2026/
+
+Jon Bernthal's two-hour spy thriller with shades of John Wick and Jason Bourne is officially streaming on HBO Max. Find out more details here.
+---------
+
+# 6 Fantasy Movies From the 2010s That Defined a Generation of Moviegoers
+
+Movie, Fantasy, How to Train Your Dragon, Harry Potter and the Deathly Hallows - Part 2, Frozen
+
+Sat, 19 Dec 2026 23:05:12 GMT
+
+https://collider.com/fantasy-movies-defined-2010s/
+
+How to Train Your Dragon, Frozen, and Harry Potter and the Deathly Hallows are among the best fantasy movies of the 2010s.
+---------
+
+# 5 Greatest Video Games You Didn't Realize Were Sequels
+
+Gaming, Video Game, Rockstar Games, Metal Gear Solid, sequels
+
+Sat, 19 Dec 2026 23:05:12 GMT
+
+https://collider.com/best-video-games-sequels-you-didnt-realize/
+
+Some video games prove to be so overwhelmingly successful that they completely overshadow the games that they were sequels to in the first place.
+---------
+
+# ‘Ready or Not’ Meets ‘Happy Death Day’ in Goodreads’ Best Horror Book of 2026
+
+Books and Comics News, Books, Horror, Sci-Fi, Ready or Not
+
+Sat, 19 Dec 2026 23:00:12 GMT
+
+https://collider.com/kiss-slay-replay-rachel-harrison-goodreads-best-horror-book-2026/
+
+Rachel Harrison’s Kiss Slay Replay officially wins Goodreads’ 2026 Readers’ Favorite Horror award with 43,929 votes. Read on for more.
+---------
+
+# Florence Pugh’s Gripping Spy Thriller Miniseries Takes Less Than 6 Hours To Binge
+
+TV Features, The Little Drummer Girl, AMC, Florence Pugh, Alexander Skarsgard
+
+Sat, 19 Dec 2026 22:47:12 GMT
+
+https://collider.com/florence-pugh-spy-thriller-miniseries-little-drummer-girl-amc/
+
+Florence Pugh's The Little Drummer Girl, a gripping spy thriller based on John le Carré’s novel, deserves to be your next weekend binge.
+---------
+
+# 10 Burning Questions We Have After Watching ‘Avengers: Doomsday’
+
+Movie, Avengers: Doomsday, Superhero, MCU, Marvel
+
+Sat, 19 Dec 2026 22:30:12 GMT
+
+https://collider.com/avengers-doomsday-burning-questions/
+
+Fans have many questions after Avengers: Doomsday, including the fate of certain characters and whether Secret Wars will actually come out in 2027.
+---------
+
+# Marvel’s Best Series Officially Conquers the World Ahead of ‘Avengers: Doomsday’
+
+TV News, Loki, Marvel, Disney+, Streaming
+
+Sat, 19 Dec 2026 22:30:12 GMT
+
+https://collider.com/loki-streaming-hit-disney-plus-december-2026/
+
+As Avengers: Doomsday finally takes to the stage, Marvel's best series is a streaming hit once more. Read on for more details.
+---------
+
+# Forget 'Pride and Prejudice,' Prime Video's 3-Part Historical Miniseries Is Your Weekend Binge
+
+TV Features, Pride and Prejudice, Death Comes to Pemberley, Jane Austen, Prime Video
+
+Sat, 19 Dec 2026 22:10:12 GMT
+
+https://collider.com/pride-and-prejudice-replacement-series-death-comes-to-pemberley/
+
+After Netflix's new Pride and Prejudice series, Death Comes to Pemberley is the perfect follow-up, blending Austen romance and a murder mystery.
+---------
+
+# Keanu Reeves’ Very R-Rated ‘John Wick’ Sequel Is Leaving Free Streaming
+
+Movie News, John Wick: Chapter 3 - Parabellum, John Wick, Keanu Reeves, Tubi
+
+Sat, 19 Dec 2026 22:00:12 GMT
+
+https://collider.com/keanu-reeves-john-wick-3-parabellum-leaving-tubi-january-2027/
+
+The critically acclaimed third installment of the John Wick franchise is officially being removed from its free streaming home. Find out more.
+---------
+
+# Morgan Freeman's R-Rated 99-Minute Sci-Fi Thriller Flop Is Shooting Up the Global Streaming Charts
+
+Movie News, 57 Seconds, Morgan Freeman, Sci-Fi, Hot on Streaming
+
+Sat, 19 Dec 2026 22:22:01 GMT
+
+https://movieweb.com/57-seconds-prime-video-december-2026/
+
+The forgotten time-travel thriller is now a global streaming hit.
+---------
+
+# Robert Downey Jr.'s Marvel Return Officially Smashes an All-Time Box Office Record
+
+Movie News, Avengers: Doomsday, Disney, Superhero
+
+Sat, 19 Dec 2026 22:21:16 GMT
+
+https://movieweb.com/avengers-doomsday-box-office-record/
+
+Audiences are turning out in droves to see RDJ back in action.
+---------
+
+# Taylor Sheridan's 4-Part Thriller Is Officially a 7-Week Streaming Smash Hit with 439 Million Minutes
+
+TV News, Tulsa King, Crime, Taylor Sheridan
+
+Sat, 19 Dec 2026 22:10:26 GMT
+
+https://movieweb.com/tulsa-king-streaming-hit/
+
+The TV mogul continues to dominate the streaming landscape.
+---------
+
+# 19 MCU Characters Who Are Unaccounted For, Ranked By How Likely They Are to Appear in 'Avengers: Secret Wars'
+
+Movie Lists, Avengers: Secret Wars, Marvel Cinematic Universe, Superhero, Avengers: Doomsday
+
+Sat, 19 Dec 2026 22:06:00 GMT
+
+https://movieweb.com/mcu-characters-avengers-secret-wars/
+
+What were all of these characters doing during 'Doomsday'?
+---------
+
+# The 8 Most Powerful Mistborn Characters, Officially Ranked
+
+TV Lists, Mistborn, Brandon Sanderson, Fantasy
+
+Sat, 19 Dec 2026 22:01:16 GMT
+
+https://movieweb.com/mistborn-most-powerful-characters/
+
+Brandon Sanderson's intricate magic system gives its characters some extraordinary advantages, from healing abilities to godlike power.
+---------
+
+# Dwayne Johnson and Chris Evans' 'Red One' Sequel Gets Update From Director & Producer
+
+Exclusives, Red One, Hiram Garcia, Jake Kasdan, Action, Adventure, Fantasy, Comedy
+
+Sat, 19 Dec 2026 21:52:38 GMT
+
+https://movieweb.com/red-one-sequel/
+
+After grossing about $186 million in theaters, a 'Red One' sequel is still on many viewers' minds during the heart of the holiday season.
+---------
+
+# Bourne Director's New R-Rated Movie Officially Exits 1800+ Theaters After Landing Stellar RT Scores
+
+Movie News, Behemoth!, Drama, Box Office Milestones
+
+Sat, 19 Dec 2026 21:40:52 GMT
+
+https://movieweb.com/behemoth-box-office-theater-drop-december-2026/
+
+Its critical reception is positive, but commercially it is underperforming.
+---------
+
+# HBO's 'Harry Potter' Reboot Officially Gets a Major Update From Its New Snape
+
+TV News, Harry Potter, Fantasy, HBO Max
+
+Sat, 19 Dec 2026 21:08:02 GMT
+
+https://movieweb.com/harry-potter-hbo-season-2-filming-update/
+
+HBO's ambitious fantasy reboot has received an encouraging production update just days ahead of its long-awaited premiere.
+---------
+
+# Netflix’s Gothic Thriller Is the Perfect 'Haunting of Hill House' Replacement
+
+Features, The Fall of the House of Usher, Netflix, Thriller, The Haunting of Hill House
+
+Sat, 19 Dec 2026 21:00:16 GMT
+
+https://movieweb.com/fall-of-house-usher-hill-house-replacement/
+
+Netflix's Gothic thriller has eight episodes and will appeal to anyone who enjoyed Mike Flanagan's 'The Haunting of Hill House.'
+---------
+
 # Doctor Who’s Amy Pond Star Considers Potential Return As New Time Lord After Rose Tyler Twist
 
 TV, Doctor Who
