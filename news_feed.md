@@ -1,3 +1,432 @@
+# Doctor Who’s Amy Pond Star Considers Potential Return As New Time Lord After Rose Tyler Twist
+
+TV, Doctor Who
+
+Sat, 19 Dec 2026 20:42:26 GMT
+
+https://screenrant.com/doctor-who-amy-pond-time-lord-return-karen-gillan/
+
+Following Billie Piper's unexpected Doctor Who return, Karen Gillan addresses whether she would return to the sci-fi series as a Time Lord.
+---------
+
+# Paul Atreides’ Age In Dune 3 Confirmed By Denis Villeneuve
+
+Movies, Dune: Part Three, Dune
+
+Sat, 19 Dec 2026 20:38:30 GMT
+
+https://screenrant.com/dune-part-three-paul-atreides-age-clarified-denis-villeneuve/
+
+With Dune: Part Three featuring a massive time jump from the first two movies, Denis Villeneuve clarifies Paul Atreides' age throughout the trilogy.
+---------
+
+# Alan Ritchson Still Needs To Adapt 4 Reacher Books Before Prime Video's Series Ends
+
+Streaming TV
+
+Sat, 19 Dec 2026 20:30:17 GMT
+
+https://screenrant.com/reacher-tv-series-must-adapt-books-before-end/
+
+Lee Child's Jack Reacher series has so many books, it will be impossible for Reacher to adapt them all, but the show must cover these before it ends.
+---------
+
+# Ra's Al Ghul Names The 1 Superhero He Respects As Much As Batman
+
+Comics, DC, Batman
+
+Sat, 19 Dec 2026 20:00:17 GMT
+
+https://screenrant.com/batman-ra-al-ghul-respect-superman/
+
+Though Ra's al Ghul is best known as one of Batman's greatest enemies, there's another DC hero he respects as much as the Caped Crusader.
+---------
+
+# Call Of Duty Zombies Meets Minecraft In New Shooter You Can Play Free Now
+
+Gaming, Call of Duty, Minecraft
+
+Sat, 19 Dec 2026 20:00:17 GMT
+
+https://screenrant.com/call-of-duty-zombies-meets-minecraft-new-shooter-free-demo/
+
+Call of Duty Zombies remains one of the most iconic game modes in history, and a new game asks what it would be like if it were more blocky.
+---------
+
+# Chani’s Sandworm Scene In Dune 3's Final Act Goes Viral As Zendaya Breaks Down The Challenges
+
+Movies, Dune: Part Three
+
+Sat, 19 Dec 2026 19:49:06 GMT
+
+https://screenrant.com/dune-part-three-chani-sandworm-final-act-reactions-zendaya/
+
+2026 is Zendaya's year, and Dune: Part Three continues the winning streak, as the viral dancing scene gets an official response from the star.
+---------
+
+# Zelda Meets Hades In Action RPG Available For 90% Off
+
+Gaming, Sparklite, The Legend of Zelda, Indie Games, PC
+
+Sat, 19 Dec 2026 19:46:28 GMT
+
+https://screenrant.com/zelda-meets-hades-sparklite-rpg-steam-winter-sale/
+
+If the adventure of Zelda and the addicting grind of Hades sound like an enticing combination, this major Steam sale discount could be perfect.
+---------
+
+# Stranger Things Meets Over the Garden Wall In Disney's 2-Part Animated Masterpiece
+
+Classic TV, Masked Recs
+
+Sat, 19 Dec 2026 19:45:17 GMT
+
+https://screenrant.com/gravity-falls-disney-family-friendly-masterpiece-series/
+
+Disney is responsible for making a two-part fantasy masterpiece that feels like a perfect combination of Stranger Things and Over the Garden Wall.
+---------
+
+# Prime Video’s Fallout Season 3 Shifts Lucy & Hank’s Dynamic In New Episodes
+
+TV, Fallout
+
+Sat, 19 Dec 2026 19:41:09 GMT
+
+https://screenrant.com/prime-video-fallout-season-3-lucy-hank-relationship-kyle-maclachlan/
+
+Kyle Maclachlan teases that Hank and Lucy’s dynamic is set to undergo some changes in Fallout season 3 following the explosive season 2 finale.
+---------
+
+# DC Unveils New Batman Replacement Image Ahead Of Bruce Wayne’s Return
+
+DC Comics, Batman
+
+Sat, 19 Dec 2026 19:15:18 GMT
+
+https://screenrant.com/dc-batman-jace-fox-batman-replacement/
+
+DC shares a new official look at Bruce Wayne's Batman successor in his next adventure, sporting a more streamlined version of his armored Batsuit.
+---------
+
+# 7 Strongest Transformers Autobots Without the Matrix of Leadership
+
+Anime, Transformers
+
+Sat, 19 Dec 2026 20:15:11 GMT
+
+https://www.cbr.com/transformers-strongest-autobots-no-matrix-of-leadership/
+
+Autobots like Optimus Prime have the advantage of the Matrix of Leadership, but plenty of strong Transformers have emerged without its great power.
+---------
+
+# Netflix's New 6-Part Bestselling Book Adaptation Debuts to More Than Half a Billion Views
+
+TV, Pride and Prejudice, Netflix, Pride And Prejudice
+
+Sat, 19 Dec 2026 20:00:11 GMT
+
+https://www.cbr.com/pride-and-prejudice-nielsen-success-netflix-december-2026/
+
+Netflix's controversial adaptation of a beloved classic, Pride and Prejudice, had one of the biggest debuts on streaming.
+---------
+
+# 10 Unfunniest Sitcoms of All Time, Ranked
+
+TV, Sitcoms, Joey, Two and a Half Men
+
+Sat, 19 Dec 2026 20:00:11 GMT
+
+https://www.cbr.com/unfunniest-sitcoms-ever-ranked-list/
+
+Sitcoms have dominated network TV for decades, but some have failed to hit the mark, delivering unfunny, un-entertaining, and often offensive stories.
+---------
+
+# New Harry Potter Star Gets Daniel Radcliffe's Seal of Approval After Officially Meeting: 'He's Incredible'
+
+TV, Harry Potter, Daniel Radcliffe
+
+Sat, 19 Dec 2026 19:41:11 GMT
+
+https://www.cbr.com/dominic-mclaughlin-daniel-radcliffe-meeting/
+
+The magic is happening again.
+---------
+
+# 7 Best Fantasy Anime of All Time, Ranked Once and for All
+
+Anime, Shonen, Fantasy, Innovation
+
+Sat, 19 Dec 2026 19:15:11 GMT
+
+https://www.cbr.com/best-fantasy-anime-all-time-ranked-once-and-for-all/
+
+There's no shortage of great fantasy anime, but some stand far above the others as masterpieces.
+---------
+
+# Gambit’s Massive New X-Men Team: Every Member and Their Powers, Explained
+
+Comics, X-Men, Gambit, age of apocalypse
+
+Sat, 19 Dec 2026 19:00:12 GMT
+
+https://www.cbr.com/gambit-gone-3-new-x-men-team-explained/
+
+The raging Cajun and X-Men favorite, Gambit, is leading his own X-Men team on an alternate-universe adventure of apocalyptic proportions.
+---------
+
+# 10 Masterpiece Fantasy Books That Feel Like Anime
+
+Books, Anime, Fantasy
+
+Sat, 19 Dec 2026 19:00:12 GMT
+
+https://www.cbr.com/fantasy-books-like-anime-list/
+
+These fantasy books have the epic battles, powerful heroes, unique worlds, and magic systems that anime fans will love.
+---------
+
+# The Walking Dead Is Entering Its Boldest New Era Since 2010
+
+TV, The Walking Dead, AMC
+
+Sat, 19 Dec 2026 18:30:11 GMT
+
+https://www.cbr.com/the-walking-dead-new-era-anime/
+
+The Walking Dead is back on track to being one of the top television franchises with its new spinoff.
+---------
+
+# Marvel's Original Avengers 5 Writer Burns Scrapped MCU Movie's Script as Doomsday Opens
+
+Movies, Avengers: Doomsday, Ant-Man & the Wasp: Quantumania
+
+Sat, 19 Dec 2026 18:15:50 GMT
+
+https://www.cbr.com/jeff-loveless-avengers-the-kang-dynasty-script/
+
+It's safe to say that he won't be collaborating with Marvel again.
+---------
+
+# 10 Unplayable MMORPGS That Failed
+
+Games, RPG, Video Games, Warhammer 40K
+
+Sat, 19 Dec 2026 18:15:11 GMT
+
+https://www.cbr.com/unplayable-mmorpgs-that-failed/
+
+From WildStar to APB: All Points Bulletin, these MMORPGs promised big but failed to deliver.
+---------
+
+# Forget 'The Boys,' Netflix's 6-Episode Superhero Thriller Is Officially Returning for Season 2
+
+TV Features, Supacell, Netflix, Superhero, Thriller
+
+Sat, 19 Dec 2026 20:27:12 GMT
+
+https://collider.com/supacell-season-2-return-netflix-superhero-thriller/
+
+Supacell Season 2 has wrapped production, bringing its grounded superhero story closer to returning.
+---------
+
+# 10 Opening Quotes That Changed Literature Forever
+
+Books and Comics, Books, Pride and Prejudice, A Tale Of Two Cities, Anna Karenina
+
+Sat, 19 Dec 2026 20:17:12 GMT
+
+https://collider.com/opening-quotes-changed-literature-forever/
+
+Book masterpieces like Pride and Prejudice and The Catcher in the Rye have opening quotes so powerful that they outright changed the medium for good.
+---------
+
+# ‘NCIS’ Is Officially Returning in 2027 With a Very Big Twist
+
+TV News, NCIS, NCIS: Origins, NCIS: New York
+
+Sat, 19 Dec 2026 20:00:12 GMT
+
+https://collider.com/ncis-franchise-2027-cbs-comeback/
+
+CBS has officially set a massive 2027 comeback for the NCIS franchise. Find out more details here.
+---------
+
+# Marvel's Failed Disney+ Series Had a Better Setup for the Avengers Than 'Doomsday'
+
+TV Features, Avengers: Doomsday, Secret Invasion, Marvel, Disney+
+
+Sat, 19 Dec 2026 19:38:12 GMT
+
+https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/
+
+Secret Invasion reintroduced the Skrulls as a shapeshifting threat to Earth and could have been a better setup than Doctor Doom in Avengers: Doomsday.
+---------
+
+# Snoopy Is ‘A Charlie Brown Christmas’ Biggest Problem
+
+TV Features, Christmas, A Charlie Brown Christmas, CBS, Peanuts
+
+Sat, 19 Dec 2026 19:38:12 GMT
+
+https://collider.com/a-charlie-brown-christmas-snoopy-problem-apple-tv/
+
+Snoopy’s behavior in A Charlie Brown Christmas highlights the special’s contrast between holiday commercialization and lasting friendship.
+---------
+
+# Toni Collette’s Very Twisted Christmas Horror Movie Is Officially a Streaming Hit
+
+Movie News, Krampus, Toni Collette, Christmas Movies, Horror
+
+Sat, 19 Dec 2026 19:30:12 GMT
+
+https://collider.com/toni-collette-krampus-netflix-global-top-10-december-2026/
+
+Toni Collette’s Krampus hits No. 10 on FlixPatrol’s worldwide Netflix movie chart, 11 years after the Christmas horror comedy opened in theaters.
+---------
+
+# 28 Years Later, Disney’s 8-Part Supernatural Series Is a Streaming Hit
+
+TV News, Charmed, Disney+, Streaming, Fantasy
+
+Sat, 19 Dec 2026 19:00:12 GMT
+
+https://collider.com/charmed-streaming-hit-disney-plus-december-2026/
+
+The series Charmed, 28 years after debuting, is back among the streaming best. Read on for more.
+---------
+
+# ‘Avengers: Doomsday’ Just Broke a 14-Year Franchise Streak
+
+Movie News, Avengers: Doomsday, MCU, Marvel Studios, Avengers: Age of Ultron
+
+Sat, 19 Dec 2026 18:59:58 GMT
+
+https://collider.com/avengers-doomsday-cinemascore/
+
+Avengers: Doomsday earned a B CinemaScore, ending a 14-year streak of A grades for the Avengers movies.
+---------
+
+# Apple TV’s Sci-Fi Masterpiece Has One of TV’s Most Disturbing Premieres
+
+TV Features, Pluribus, Apple TV, Sci-Fi, Rhea Seehorn
+
+Sat, 19 Dec 2026 18:48:12 GMT
+
+https://collider.com/apple-tv-masterpiece-sci-fi-series-pluribus-disturbing-apocalypse-premiere/
+
+The unique and organized end-of-the-world event in Apple TV's Pluribus is a terrifying sequence that raises questions about identity and free will.
+---------
+
+# The Stephen King Adaptation That Rivals ‘The Shining’ Is Leaving Free Streaming
+
+Movie News, Stephen King, 1408, Horror, Tubi
+
+Sat, 19 Dec 2026 18:30:12 GMT
+
+https://collider.com/john-cusack-stephen-king-1408-leaving-tubi-january-2027/
+
+Stephen King's underrated horror film 1408, starring John Cusack and Samuel L. Jackson, is officially being removed from Tubi.
+---------
+
+# Mark Wahlberg & Michael Keaton's 107-Minute Action Hit Is Officially Being Cut From Netflix
+
+Movie News, The Other Guys, Netflix, Coming/Leaving Streaming, Mark Wahlberg, Action, Michael Keaton
+
+Sat, 19 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/the-other-guys-leaving-netflix-stream-december-2026/
+
+Somehow, this movie cost $100 million to make.
+---------
+
+# The Bloodiest & Most R-Rated Ancient Roman Action Series  Ever Made Finally Returns
+
+Features, Spartacus: House of Ashur, Drama, Action
+
+Sat, 19 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/spartacus-house-of-ashur-returns/
+
+Early in 2026, it seemed like the bloodiest ancient Roman TV show had officially ended. Things have now changed, and it'll soon return on MGM+.
+---------
+
+# Netflix's New 7-Part Military Thriller Scores 767 Million Minutes Despite Bombing on Rotten Tomatoes
+
+TV News, Trinity, Netflix, Thriller
+
+Sat, 19 Dec 2026 19:07:54 GMT
+
+https://movieweb.com/trinity-netflix-nielsen-ratings/
+
+The seven-part military thriller has outperformed several established streaming franchises despite its overwhelmingly negative reception.
+---------
+
+# Chris Evans’ 8-Episode Apple TV Miniseries Is a Masterclass in Mystery Storytelling
+
+Features, Defending Jacob, Apple TV, Chris Evans, Mystery
+
+Sat, 19 Dec 2026 19:00:16 GMT
+
+https://movieweb.com/defending-jacob-streaming-recommendation/
+
+Chris Evans leads an all-star cast in this twisty adaptation of an acclaimed crime novel.
+---------
+
+# All 4 Upcoming Harlan Coben Thriller Series
+
+TV Lists, Harlan Coben, Thriller, Netflix
+
+Sat, 19 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/harlan-coben-netflix-shows-upcoming/
+
+One beloved character from Harlan Coben's books is getting his own TV series.
+---------
+
+# Tom Hardy's $856 Million Sci-Fi Action Epic Is Coming to Free Streaming
+
+Movie News, Venom, Tubi, Coming/Leaving Streaming, Sci-Fi, Action, Tom Hardy
+
+Sat, 19 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/venom-stream-free-tubi-december-2026/
+
+Despite a 31% Rotten Tomatoes score, it holds an 80% audience rating.
+---------
+
+# All '30 Rock' Christmas Episodes, Ranked
+
+TV Lists, 30 Rock, Christmas
+
+Sat, 19 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/30-rock-every-christmas-episode-ranked/
+
+Dysfunctional families, a fake religion, and Elaine Stritch's Emmy-nominated turns make these sitcom holiday episodes worth revisiting.
+---------
+
+# Netflix's (Very) R-Rated Thriller Shoots to No. 1 on Streaming With 1.7 Billion Minutes
+
+TV News, Netflix, The Hunting Wives, Thriller
+
+Sat, 19 Dec 2026 17:59:37 GMT
+
+https://movieweb.com/the-hunting-wives-nielsen-ratings-december-2026/
+
+A third season is already in production.
+---------
+
+# Audiences Officially Break a 14-Year Tradition With Their Verdict on 'Avengers: Doomsday'
+
+Movie News, Avengers: Doomsday, Marvel Cinematic Universe, Superhero
+
+Sat, 19 Dec 2026 17:48:10 GMT
+
+https://movieweb.com/avengers-doomsday-cinemascore/
+
+The reaction is a far cry from 'Infinity War' and 'Endgame.'
+---------
+
 # 10 Best Movies Like Gladiator That Everyone Needs To Watch
 
 Movies, Gladiator
