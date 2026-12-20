@@ -1,3 +1,443 @@
+# Prime Video's New 8-Episode Superhero Series Fills The Void Left By Lanterns
+
+Streaming TV, Masked Recs
+
+Sun, 20 Dec 2026 22:30:17 GMT
+
+https://screenrant.com/vought-rising-fills-lanterns-void/
+
+With the second season of HBO's Lanterns yet to be confirmed, another superhero mystery series is ready to fill the void it has left in 2027.
+---------
+
+# 62 Years Later, Clint Eastwood's Coldest Movie Quote Is Still The Hardest Line In Western History
+
+Movies, Clint Eastwood, Masked Recs, A Fistful of Dollars
+
+Sun, 20 Dec 2026 22:15:17 GMT
+
+https://screenrant.com/clint-eastwood-a-fistful-of-dollars-hardest-western-movie-quote/
+
+Clint Eastwood's coldest Western one-liner is an absolute a masterclass in deadpan delivery, ruthless confidence, and perfectly timed humour.
+---------
+
+# Avengers: Doomsday Reviewed By Marvel Comics Writers
+
+Movies, Avengers: Doomsday, Marvel Cinematic Universe
+
+Sun, 20 Dec 2026 22:14:56 GMT
+
+https://screenrant.com/avengers-doomsday-marvel-comics-writers-review/
+
+Even Marvel writers are divided on Avengers: Doomsday, with some loving it and others calling it an uneven entry in the MCU canon.
+---------
+
+# How Ryan Gosling's Barbie Performance Influenced Project Hail Mary
+
+Movies, Project Hail Mary, Barbie
+
+Sun, 20 Dec 2026 22:02:17 GMT
+
+https://screenrant.com/project-hail-mary-ryan-gosling-barbie-ken-influence/
+
+Ryan Gosling has starred in several of the biggest movies of the past decade, and two of the biggest have more in common than anyone realized.
+---------
+
+# Breaking Bad: Why Todd Looks So Different in El Camino
+
+Classic TV, Breaking Bad, El Camino: A Breaking Bad Movie
+
+Sun, 20 Dec 2026 22:00:19 GMT
+
+https://screenrant.com/el-camino-todd-older-breaking-bad-theory/
+
+The Todd Breaking Bad and El Camino appearances feature a radically different-looking Jesse Plemons - here's why the Todd actor's looks changed.
+---------
+
+# 8 Most Advanced Alien Races In Sci-Fi Books
+
+Books, Sci-Fi
+
+Sun, 20 Dec 2026 22:00:17 GMT
+
+https://screenrant.com/most-advanced-alien-races-sci-fi-books/
+
+The technological superiority of some of sci-fi's most advanced alien races extends far beyond faster ships, smarter computers, and bigger weapons.
+---------
+
+# The Full Dune Timeline Explained, Clearly & Concisely
+
+Books, Dune
+
+Sun, 20 Dec 2026 22:00:17 GMT
+
+https://screenrant.com/dune-book-timeline-explained/
+
+Dune spans over 15,000 years of human history, and getting a grasp on the entire timeline can be overwhelming for even the most die-hard sci-fi fans.
+---------
+
+# New God Of War Collector’s Set Officially Releasing May 2027
+
+Gaming, God of War Laufey
+
+Sun, 20 Dec 2026 22:00:17 GMT
+
+https://screenrant.com/god-of-war-laufey-collectors-box-may-2027/
+
+God of War Laufey's $149.99 Collector's Box comes with some interesting goodies, but there's one pretty glaring omission that fans won't love.
+---------
+
+# Wednesday: Every Addams Family Member’s Outcast Powers Explained
+
+TV, Wednesday, The Addams Family
+
+Sun, 20 Dec 2026 21:45:18 GMT
+
+https://screenrant.com/wednesday-show-addams-family-members-powers/
+
+The Addams Family has a powerful supernatural history in Netflix's Wednesday series. Here are all the abilities exhibited by the iconic characters.
+---------
+
+# The First & Second "Greatest Movies Of All Time" Are Being Cut From Streaming In Two Weeks
+
+Movies, Masked Recs
+
+Sun, 20 Dec 2026 21:45:17 GMT
+
+https://screenrant.com/best-movies-imdb-shawshank-redemption-godfather-leave-streaming-january-2026/
+
+You've only got two weeks left to revisit the first and second greatest films of all time (according to IMDb) before they exit streaming.
+---------
+
+# Nintendo Switch & Switch 2 Officially Remove Games This January
+
+Games, Nintendo
+
+Sun, 20 Dec 2026 22:25:11 GMT
+
+https://www.cbr.com/nintendo-switch-2-games-officially-removed-january-6/
+
+As Nintendo introduces new guidelines to the eShop, numerous Switch and Switch 2 games are about to be officially delisted.
+---------
+
+# 10 Perfect Action Anime That Make Solo Leveling's Power System Look Conventional
+
+Anime, Solo Leveling
+
+Sun, 20 Dec 2026 22:15:11 GMT
+
+https://www.cbr.com/perfect-action-anime-power-systems-better-than-solo-leveling/
+
+These flawless action anime offer innovative power systems that put Solo Leveling's to shame.
+---------
+
+# The 30 Most Powerful Ultimate Universe X-Men, Ranked
+
+Comics, X-Men
+
+Sun, 20 Dec 2026 22:00:11 GMT
+
+https://www.cbr.com/most-powerful-ultimate-universe-x-men-ranked/
+
+The X-Men boast some of the world's strongest mutants, but the Ultimate Universe X-Men have proven themselves even more powerful.
+---------
+
+# Denzel Washington's 92% RT Answer to Chinatown Is a Global Netflix Hit 31 Years Later
+
+Movies, Devil in a Blue Dress, Noir, Thriller
+
+Sun, 20 Dec 2026 22:00:11 GMT
+
+https://www.cbr.com/devil-in-a-blue-dress-crime-netflix-success-december-2026/
+
+Denzel Washington's 1995 critical hit Devil in a Blue Dress is finding huge success on Netflix more than 3 decades after its release.
+---------
+
+# Dragon Ball Super: Beerus Episode 11 Review
+
+Anime, Dragon Ball Super: Beerus, Dragon Ball, Dragon Ball Super
+
+Sun, 20 Dec 2026 21:40:11 GMT
+
+https://www.cbr.com/dragon-ball-super-beerus-episode-11-review/
+
+Dragon Ball Super: Beerus Episode 11 ends the Golden Frieza Saga on a high note, though it's not enough to completely salvage one of DBS' weaker arcs.
+---------
+
+# HBO's Perry Mason Is a Perfect Matlock & Bosch Mashup
+
+TV, Perry Mason, Bosch, Crime
+
+Sun, 20 Dec 2026 21:30:11 GMT
+
+https://www.cbr.com/hbo-perry-mason-perfect-matlock-bosch-mashup/
+
+HBO's crime drama based on a book series, Perry Mason, is a must-watch for Bosch and Matlock fans.
+---------
+
+# 9 Reasons the Critics Are Wrong About Avengers: Doomsday
+
+Movies, Avengers: Doomsday, MCU, superheroes
+
+Sun, 20 Dec 2026 21:30:11 GMT
+
+https://www.cbr.com/avengers-doomsday-reasons-critics-are-wrong-list/
+
+Avengers: Doomsday is finally out in theaters, and it's one of the MCU's worst-rated movies. Here's why the critics are wrong.
+---------
+
+# 10 Most Powerful Monsters in Anime, Ranked
+
+Anime, Hunter X Hunter, Jujutsu Kaisen, Naruto
+
+Sun, 20 Dec 2026 21:15:11 GMT
+
+https://www.cbr.com/most-powerful-anime-monsters-ranked/
+
+Anime monsters vary in strength and abilities, but these ten stand above all others in terms of power and potential for destruction.
+---------
+
+# Invincible Unleashes a Massive Wave of Action-Packed Team-Up Variant Covers
+
+Comics, Invincible (TV Show)
+
+Sun, 20 Dec 2026 21:04:08 GMT
+
+https://www.cbr.com/invincible-team-up-variants-image-comics/
+
+As part of its second annual Invincible Month, Image Comics has announced a slew of new Invincible Team-Up variant covers
+---------
+
+# Anya Taylor-Joy's 98-Minute Space Adventure Debuts to Almost 1 Billion Minutes Viewed
+
+Movies, The Super Mario Galaxy Movie, Animation, Gaming
+
+Sun, 20 Dec 2026 21:00:24 GMT
+
+https://www.cbr.com/anya-taylor-joy-the-super-mario-galaxy-movie-nielsen-charts-december-2026/
+
+The Dune Actress Continues Her Record-Breaking Year, As The Animated Sequel to The Super Mario Brothers Movie Dominated The Nielsen Streaming Charts.
+---------
+
+# James Cameron’s Forgotten CBS Crime Series Is Officially Leaving Streaming
+
+TV News, True Lies, James Cameron, CBS, Paramount Plus
+
+Sun, 20 Dec 2026 22:30:11 GMT
+
+https://collider.com/james-cameron-true-lies-cbs-series-removed-from-streaming/
+
+James Cameron's forgotten network TV series has officially been pulled from streaming. Find out more details here.
+---------
+
+# The 3 Most Unwatchable MCU Movies, Ranked
+
+Movie, MCU, Marvel, Superhero, Ant-Man & the Wasp: Quantumania
+
+Sun, 20 Dec 2026 22:24:12 GMT
+
+https://collider.com/most-unwatchable-mcu-movies-ranked/
+
+Thor: Love and Thunder and Captain America: Brave New World are among the worst, most unwatchable Marvel movies in the MCU.
+---------
+
+# Paramount+’s 4-Season Mafia Drama Beats ‘Yellowstone’ at Its Own Game
+
+TV Features, Paramount Plus, Tulsa King, Frisco King, Yellowstone
+
+Sun, 20 Dec 2026 22:22:12 GMT
+
+https://collider.com/yellowstone-replacement-tulsa-king-paramount-plus-crime-series/
+
+While Yellowstone helped Taylor Sheridan build his television empire, Tulsa King is proving to be the breakout hit.
+---------
+
+# 7 Near-Perfect Netflix Thriller Series With Less Than 10 Episodes
+
+TV, Netflix, Thriller, Bodyguard, Ripley
+
+Sun, 20 Dec 2026 22:21:12 GMT
+
+https://collider.com/netflix-thriller-shows-less-than-10-episodes/
+
+These are the best Netflix thrillers with fewer than 10 episodes, featuring gripping stories and unforgettable performances, from Ripley to Bodyguard.
+---------
+
+# DC Officially Introduces a New Dark Knight in Its Very R-Rated ‘Batman’ Movie
+
+Movie News, Batman Knightfall Part 2: Knightquest, Warner Bros. Animation, DC, Batman
+
+Sun, 20 Dec 2026 22:15:12 GMT
+
+https://collider.com/batman-knightfall-part-2-knightquest-azrael-release/
+
+Pablo Schreiber’s Azrael officially takes over as Batman in DC’s R-rated Batman: Knightfall Part 2: Knightquest, available now on digital and disc.
+---------
+
+# This 8-Part ‘Silo’ Replacement Miniseries Is Near-Perfect From Start to Finish
+
+TV Features, Outcasts, Sci-Fi, Silo, BBC
+
+Sun, 20 Dec 2026 22:14:12 GMT
+
+https://collider.com/outcasts-bbc-tv-series-sci-fi-silo-replacement/
+
+The 2011 sci-fi show Outcasts aired on BBC One for only a single season and was cancelled right as it was finding its voice.
+---------
+
+# A24's Best Movie of 2026 Officially Removed From 800 Theaters
+
+Movie News, Club Kid, A24, Jordan Firstman, Box Office
+
+Sun, 20 Dec 2026 22:00:12 GMT
+
+https://collider.com/a24-club-kid-removed-from-800-theaters-box-office-digital-debut/
+
+Jordan Firstman's critically acclaimed drama, Club Kid, has lost hundreds of theaters ahead of its digital debut. Find out more.
+---------
+
+# Prime Video’s 6-Part Psychological Thriller Is a Masterpiece From Start to Finish
+
+TV Features, Dead Ringers, Prime Video, Rachel Weisz, Thriller
+
+Sun, 20 Dec 2026 21:47:12 GMT
+
+https://collider.com/prime-video-masterpiece-psychological-thriller-dead-ringers-series/
+
+Dead Ringers stars Rachel Weisz as twin gynecologists whose ambition pushes them past the limits of medical ethics in this Prime Video thriller.
+---------
+
+# HBO’s ‘Harry Potter’ Reboot Will Explore Scenes the Original Films Left Behind
+
+TV News, Harry Potter, Bel Powley, HBO, Fantasy
+
+Sun, 20 Dec 2026 21:45:12 GMT
+
+https://collider.com/harry-potter-series-new-scenes-bel-powley-daniel-rigby/
+
+Stars of the new Harry Potter series, Bel Powley and Daniel Rigby, have teased a selection of new scenes in the upcoming series. Read on for more.
+---------
+
+# 9 Movie Trilogies That Are Better Than Dune
+
+Movie, Dune: Part Three, The Godfather, Star Wars, The Lord of the Rings
+
+Sun, 20 Dec 2026 21:35:12 GMT
+
+https://collider.com/movie-trilogies-better-than-dune/
+
+Some trilogies from cinema history are even stronger and more consistent than Denis Villeneuve's Dune, like Evil Dead and The Human Condition.
+---------
+
+# HBO Max's New 4-Part Hit Officially Remains the No. 1 Series on Streaming
+
+TV News, The Gilded Age, HBO Max, Hot on Streaming
+
+Sun, 20 Dec 2026 22:30:15 GMT
+
+https://movieweb.com/the-gilded-age-stream-hbo-december-2026/
+
+The hit series holds a 91% Rotten Tomatoes score.
+---------
+
+# Olivia Wilde’s Holiday Fantasy Movie Reaches Major Milestone Ahead of 2027 Release
+
+Movie News, Olivia Wilde, Christmas, Naughty
+
+Sun, 20 Dec 2026 22:06:47 GMT
+
+https://movieweb.com/naughty-olivia-wilde-holiday-fantasy-wraps-filming/
+
+The "Cocaine Bear meets Bridesmaids" Christmas project just revealed a significant production update.
+---------
+
+# ABC's Hit Crime Procedural Is Officially 2026's Top-Rated Show Without Airing a Single New Episode This Fall
+
+TV News, High Potential, Crime, Kaitlin Olson
+
+Sun, 20 Dec 2026 22:01:14 GMT
+
+https://movieweb.com/high-potential-abc-broadcast-ratings/
+
+The show has grown year-over-year, attracting a wider audience as it goes on.
+---------
+
+# All 37 'Avengers: Doomsday' Performances, Ranked
+
+Movie Lists, Avengers: Doomsday, The Avengers, Superhero, Marvel Cinematic Universe
+
+Sun, 20 Dec 2026 22:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-performances-ranked/
+
+Does Robert Downey Jr.'s new role outshine the rest of the cast, or can the newest Avengers roster topple their predecessor?
+---------
+
+# Taylor Sheridan's Action Thriller Spin-off Is Officially 2026's Most-Watched Show With 18.6M Viewers
+
+TV News, Taylor Sheridan, Marshals, Western
+
+Sun, 20 Dec 2026 21:31:26 GMT
+
+https://movieweb.com/marshals-most-watched-network-tv-2026/
+
+Taylor Sheridan's pivot to network TV has officially paid dividends.
+---------
+
+# 'Ted Lasso' & 'Shrinking' Are Great, But Their Creator's New Crime Hit Is Already Beating Both on Apple TV
+
+TV News, Bad Monkey, Hot on Streaming, Apple TV
+
+Sun, 20 Dec 2026 21:29:08 GMT
+
+https://movieweb.com/bad-monkey-apple-tv-streaming-december-2026/
+
+Bill Lawrence's acclaimed crime series is giving his biggest Apple TV hits some serious competition.
+---------
+
+# "Get Off My Lawn": 8 Great Clint Eastwood Lines That Outlived Their Movies
+
+Movie Lists, Clint Eastwood
+
+Sun, 20 Dec 2026 21:00:16 GMT
+
+https://movieweb.com/clint-eastwood-memorable-movie-lines/
+
+These gruff one-liners left their films behind and entered politics, the military, and everyday speech, often by way of people who never saw them.
+---------
+
+# 'Landman' Is Good, But Billy Bob Thornton's 4-Part Hit Just Landed on Netflix
+
+TV News, Goliath, Netflix, Coming/Leaving Streaming, Landman, Billy Bob Thornton
+
+Sun, 20 Dec 2026 21:00:16 GMT
+
+https://movieweb.com/goliath-stream-netflix-december-2026/
+
+The series was released as an Amazon Prime Original, but Netflix has stolen it.
+---------
+
+# Robert De Niro's New 105-Minute Sequel Sets Digital Release After Losing 500+ Theaters
+
+Movie News, Robert De Niro, Focker-In-Law, Comedy
+
+Sun, 20 Dec 2026 20:35:32 GMT
+
+https://movieweb.com/focker-in-law-digital-release-date/
+
+Ben Stiller and Robert De Niro's long-awaited reunion is already heading home.
+---------
+
+# Netflix's 100% RT Thriller Miniseries Is the Perfect Blend of Agatha Christie & Sherlock Holmes
+
+Features, Thriller, Netflix, The Final Problem, Sherlock Holmes, Agatha Christie
+
+Sun, 20 Dec 2026 20:30:16 GMT
+
+https://movieweb.com/the-final-problem-netflix-recommendation/
+
+This four-episode Spanish mystery has a clever setup and a terrific cast, and it's incredible bingeable.
+---------
+
 # Harry Potter Season 1 Unveils First Look At Lucius Malfoy
 
 TV, Harry Potter
