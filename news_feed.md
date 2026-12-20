@@ -1,3 +1,399 @@
+# 6 Biggest LOTR Mysteries Solved By The Rings Of Power Season 3
+
+Streaming TV, The Lord of the Rings: The Rings of Power, The Lord of the Rings
+
+Sun, 20 Dec 2026 03:00:27 GMT
+
+https://screenrant.com/the-rings-of-power-season-3-lotr-mysteries-solved/
+
+Rings of Power season 3 had the job of filling in a lot of additional details to Tolkien's canon story to solve some long-running mysteries.
+---------
+
+# GTA 6 Fans Convinced Rockstar Just Teased Story DLC
+
+Gaming, Grand Theft Auto 6
+
+Sun, 20 Dec 2026 03:00:27 GMT
+
+https://screenrant.com/gta-6-story-dlc-hopes/
+
+GTA 6 fans see possible story DLC clues in comments about the map’s long-term plans.
+---------
+
+# 14 TV Shows That Inspired GTA 6
+
+Classic TV, Grand Theft Auto 6
+
+Sun, 20 Dec 2026 02:46:17 GMT
+
+https://screenrant.com/grand-theft-auto-vi-tv-show-influences-references/
+
+Grand Theft Auto VI draws inspiration from a wide range of TV shows to incorporate foundational parts of the game and minor easter eggs throughout.
+---------
+
+# All 11 Taylor Sheridan Protagonists Ranked
+
+Streaming TV, Taylor Sheridan
+
+Sun, 20 Dec 2026 02:30:17 GMT
+
+https://screenrant.com/taylor-sheridan-protagonists-ranked/
+
+Taylor Sheridan might be known for reviving the Western genre, but his best protagonists are surprisingly varied, and not all are heroic cowboys.
+---------
+
+# Peacock's 38-Episode Series Successfully Reboots One Of The Greatest Shows Of All Time
+
+Classic TV, Masked Recs
+
+Sun, 20 Dec 2026 02:15:17 GMT
+
+https://screenrant.com/bel-air-peacock-reboot-fresh-prince/
+
+Peacock absolutely cooked with their Fresh Prince of Bel-Air reboot, Bel-Air, creating a contemporary story that builds on the success of the original
+---------
+
+# God Emperor Doom Explained: How He's Different & How Powerful He Is
+
+Superheroes, Doctor Doom, Avengers: Doomsday, Marvel Cinematic Universe, Avengers: Secret Wars
+
+Sun, 20 Dec 2026 02:09:51 GMT
+
+https://screenrant.com/god-emperor-doom-avengers-doomsday/
+
+God Emperor Doom is one of the most powerful iterations of Victor von Doom, capable of creating an entire world and reality of his own design.
+---------
+
+# 10 Fantasy Shows With The Best Creatures & Monsters
+
+Classic TV, Fantasy
+
+Sun, 20 Dec 2026 02:00:17 GMT
+
+https://screenrant.com/fantasy-shows-best-creatures-monsters/
+
+Horror might have given viewers some iconic monsters, but the fantasy genre should not be ignored, often presenting a different kind of creature
+---------
+
+# Nintendo Switch Online Subscribers Treated To New Wave Of Zelda Rewards
+
+Gaming, Nintendo Switch 2, The Legend of Zelda, The Legend of Zelda: Ocarina of Time, Nintendo Switch Online
+
+Sun, 20 Dec 2026 02:00:17 GMT
+
+https://screenrant.com/nintendo-switch-online-ocarina-of-time-new-rewards/
+
+Nintendo Switch Online comes with a bunch of worthwhile bonuses, and subscribers can pick up some Zelda customization options for their profiles.
+---------
+
+# 8 ’80s Kids Shows That Adults Still Love Today
+
+Classic TV
+
+Sun, 20 Dec 2026 01:45:17 GMT
+
+https://screenrant.com/kids-tv-show-1980s-adults-love-now/
+
+The 1980s were a decade full of incredible creativity, with a number of kids' shows that left a lasting impression on their young viewers.
+---------
+
+# Harry Potter’s New Hermione Granger Star Confirms Differences From Emma Watson’s Movie Version
+
+TV, Harry Potter, Harry Potter - Season 1
+
+Sun, 20 Dec 2026 01:34:17 GMT
+
+https://screenrant.com/harry-potter-philosophers-stone-show-hermione-granger-emma-watson-difference-arabella-stanton/
+
+Harry Potter's new Hermione Granger star, Arabella Stanton, confirms how her television version differs from Emma Watson's in the movies.
+---------
+
+# Alan Ritchson's New 113-Minute Prime Video Movie Is the Most-Watched Film on Streaming
+
+Movies, Prime Video, The Man with the Bag, Adventure
+
+Sun, 20 Dec 2026 03:00:21 GMT
+
+https://www.cbr.com/alan-ritchson-the-man-with-the-bag-nielsen-charts-december-debut/
+
+The adventure movie set a new record for Alan Ritchson in 2026 but it was a success.
+---------
+
+# The 5-Season HBO Drama George RR Martin Says Has the Best Finale in TV History (He's Right)
+
+TV, Six Feet Under, Game Of Thrones, hbo
+
+Sun, 20 Dec 2026 03:00:21 GMT
+
+https://www.cbr.com/george-rr-martin-praise-six-feet-under-hbo/
+
+After five seasons, HBO's Six Feet Under gave every character a goodbye—and one famous fantasy writer says no finale tops it.
+---------
+
+# 10 Best NES Exclusives, Ranked Once and for All
+
+Games, Video Games, The Legend of Zelda, Nintendo
+
+Sun, 20 Dec 2026 03:00:21 GMT
+
+https://www.cbr.com/best-nes-exclusives-ranked-once-and-for-all/
+
+The NES introduced gamers to some of the greatest titles of all time, including several games exclusive to the system.
+---------
+
+# Netflix Says Goodbye to 1 of the Greatest Gangster Movies of All Time
+
+Movies, Netflix, Scarface, Crime
+
+Sun, 20 Dec 2026 02:58:22 GMT
+
+https://www.cbr.com/netflix-says-goodbye-greatest-gangster-movie-scarface/
+
+In a few days, Netflix will delete the gangster movie that has molded generations.
+---------
+
+# 7 Anime With Tournament Arcs Like Yu Yu Hakusho
+
+Anime, Yu Yu Hakusho, Innovation
+
+Sun, 20 Dec 2026 02:45:11 GMT
+
+https://www.cbr.com/anime-tournament-arcs-like-yu-yu-hakusho/
+
+One of Yu Yu Hakusho's shining qualities has always been the series' tournament arcs, and these anime live up to the same hype.
+---------
+
+# 5 Unwatchable Animated Disney Movies That Were Once Considered Masterpieces
+
+Movies, Disney, Peter Pan
+
+Sun, 20 Dec 2026 02:30:11 GMT
+
+https://www.cbr.com/unwatchable-animated-disney-movies-that-were-once-perfect-list/
+
+These 5 movies might have once been considered Disney animated classics, but they're completely unwatchable today.
+---------
+
+# 'Yo, Adrian!': Sylvester Stallone & Talia Shire Reunite in New Photo 50 Years After Rocky
+
+Movies, Rocky, sylvester stallone
+
+Sun, 20 Dec 2026 02:29:21 GMT
+
+https://www.cbr.com/rocky-reunion-sylvester-stallone-talia-shire/
+
+Rocky and Adrian are together again in a touching new image 50 years after Rocky.
+---------
+
+# 10 Unplayable PlayStation Games That Were Once Considered Masterpieces
+
+Games, Video Games, PlayStation (Original), Assassin's Creed, Grand Theft Auto
+
+Sun, 20 Dec 2026 02:25:11 GMT
+
+https://www.cbr.com/unplayable-playstation-games-once-considered-masterpieces/
+
+Some beloved PlayStation games haven't aged as well as others.
+---------
+
+# Dune: Part Three Suffers New Box Office Setback as Key Market Cancels Premiere
+
+Movies, Dune, Dune: Part Two, Dune: Part Three
+
+Sun, 20 Dec 2026 02:18:25 GMT
+
+https://www.cbr.com/dune-part-three-suffers-new-box-office-setback/
+
+Dune: Part Three is suddenly facing a possible ban that would cost it hundreds of millions of dollars.
+---------
+
+# Twenty Five Years Ago, Jessica Jones Made Her Debut as Marvel Began a Shocking New Era
+
+Comics, Jessica Jones, CSBG, look back
+
+Sun, 20 Dec 2026 02:16:56 GMT
+
+https://www.cbr.com/jessica-jones-marvel-max-debut/
+
+In a Look Back to 2001, see how Jessica Jones' debut launched Marvel's new explicit content line of comic books, Marvel Max
+---------
+
+# 7 Reasons It’s Hard To Watch Harry Potter Today
+
+Movie, Harry Potter, Harry Potter and the Deathly Hallows - Part 2, Daniel Radcliffe, Alan Rickman
+
+Sun, 20 Dec 2026 02:33:12 GMT
+
+https://collider.com/harry-potter-hard-watch-today/
+
+From questionable attempts at diversity to confusing characterization, there are a few reasons why it’s hard to enjoy Harry Potter today.
+---------
+
+# Apple TV’s 10-Part Wintry Neo-Western Is the Perfect Series for Taylor Sheridan Fans
+
+TV Features, Apple TV, Taylor Sheridan, Western, The Last Frontier
+
+Sun, 20 Dec 2026 02:30:12 GMT
+
+https://collider.com/best-taylor-sheridan-replacement-series-apple-tv-last-frontier/
+
+The Last Frontier is a 10-episode Apple TV neo-Western starring Jason Clarke as a U.S. marshal hunting escaped prisoners in the Alaskan wilderness.
+---------
+
+# 8 Shows That I've Completely Changed My Mind About
+
+TV, Television, The Big Bang Theory, How I Met Your Mother, Better Call Saul
+
+Sun, 20 Dec 2026 02:03:12 GMT
+
+https://collider.com/shows-i-changed-my-mind-about/
+
+My personal opinions on TV shows like Better Call Saul, Lost, and The Big Bang Theory have changed years after they aired, for better and for worse.
+---------
+
+# Simu Liu's 8-Episode Spy Thriller Is a Perfect 'Reacher' Replacement
+
+TV Features, The Copenhagen Test, Reacher, Simu Liu, Melissa Barrera
+
+Sun, 20 Dec 2026 02:01:12 GMT
+
+https://collider.com/copenhagen-test-peacock-reacher-replacement/
+
+Peacock's The Copenhagen Test delivers eight episodes of a thrilling sci-fi spy story starring Simu Liu and Melissa Barrera.
+---------
+
+# HBO Max Officially Says Goodbye to Denzel Washington's 109-Minute Action Thriller
+
+Movie Features, Denzel Washington, Antoine Fuqua, The Equalizer 3, Dakota Fanning
+
+Sun, 20 Dec 2026 02:01:12 GMT
+
+https://collider.com/denzel-washington-equalizer-3-leaving-hbo-max-december-2027/
+
+Denzel Washington's 2023 action thriller The Equalizer 3, which finished out his Equalizer trilogy, is leaving HBO Max on December 31.
+---------
+
+# Anya Taylor-Joy’s ‘Queen’s Gambit’ Follow-Up Is Leaving the Netflix Spotlight
+
+Movie News, Sacrifice, Anya Taylor-Joy, Netflix, The Queen's Gambit
+
+Sun, 20 Dec 2026 02:00:12 GMT
+
+https://collider.com/anya-taylor-joy-sacrifice-netflix-streaming-disappointment-december-2026/
+
+Anya Taylor-Joy's official return to Netflix after The Queen's Gambit is riding off onto the sunset on Netflix. Find out more details here.
+---------
+
+# M. Night Shyamalan’s Very Twisted Horror Classic Is Challenging ‘Dune’ on Apple TV
+
+Movie News, The Sixth Sense, Apple, Thriller, Streaming
+
+Sun, 20 Dec 2026 01:45:12 GMT
+
+https://collider.com/bruce-willis-the-sixth-sense-streaming-hit-itunes-charts-december-2026/
+
+Bruce Willis' The Sixth Sense has become Dune's rival on the Apple charts. Read on for more details.
+---------
+
+# 5 Netflix Miniseries Adapted From Great Books, Ranked
+
+TV, Netflix, East of Eden, Ripley, Painkiller (2023)
+
+Sun, 20 Dec 2026 01:41:11 GMT
+
+https://collider.com/netflix-miniseries-based-on-books-ranked/
+
+Great books come to life in these Netflix miniseries, which capture the spirit of their source material, from Lord of the Flies to Ripley.
+---------
+
+# Disney’s Hit Fantasy Adaptation Continues To Dominate Streaming Charts as Fans Await Season 4
+
+TV News, Percy Jackson & the Olympians, Percy Jackson & The Olympians, Disney+, Fantasy
+
+Sun, 20 Dec 2026 01:30:12 GMT
+
+https://collider.com/percy-jackson-and-the-olympians-season-3-disney-plus-streaming-success-december-2026/
+
+Percy Jackson and the Olympians dominates Disney+'s streaming charts following its Season 3 finale, but will the show return?
+---------
+
+# James Cameron’s 3-Part Sci-Fi Epic Is a Streaming Smash Despite Uncertain Future
+
+Movie News, Avatar: Fire and Ash, Avatar: The Way of Water, Avatar, Disney Plus
+
+Sun, 20 Dec 2026 01:15:12 GMT
+
+https://collider.com/disney-sci-fi-franchise-avatar-streaming-success-december-2026/
+
+Disney's three-part sci-fi franchise is soaring on streaming right now despite doubts about the next installment. Read on for more details.
+---------
+
+# 10 Major 'Dune' Events From the Books That Happen After ‘Part Three’
+
+Features, Dune: Part Three, Dune, Sci-Fi
+
+Sun, 20 Dec 2026 03:00:26 GMT
+
+https://movieweb.com/dune-part-three-major-book-events/
+
+Denis Villeneuve's epic sci-fi sequel 'Dune: Part Three' covers most of Frank Herbert's 'Dune Messiah' novel, but the 'Dune' story goes much deeper.
+---------
+
+# The One Scene That Undoes 'Avengers: Doomsday'
+
+Features, Avengers: Doomsday, The Avengers, Superhero, Marvel Cinematic Universe
+
+Sun, 20 Dec 2026 02:00:15 GMT
+
+https://movieweb.com/avengers-doomsday-doctor-doom-flashback/
+
+'Avengers: Doomsday' has numerous flaws, but one small change could have saved it from the negative reviews.
+---------
+
+# Audiences Officially Deliver Their Verdict on Scarlett Johansson's New 119-Minute Sci-Fi Thriller
+
+Movie News, Ray Gunn, Scarlett Johansson, Noir, Sci-Fi, Animation, Mystery
+
+Sun, 20 Dec 2026 01:31:31 GMT
+
+https://movieweb.com/ray-gunn-rotten-tomatoes-audience-score/
+
+After her work in 'Jurassic Park' and Marvel, Johansson teams up with one of the best animated directors in the business for her next movie.
+---------
+
+# Samuel L. Jackson's 'Frisco King' Co-Stars Open Up About Working With The Iconic Actor
+
+Exclusives, Frisco King, Samuel L. Jackson, Crime, Drama, Comedy, Paramount Plus
+
+Sun, 20 Dec 2026 00:03:39 GMT
+
+https://movieweb.com/frisco-king-samuel-l-jackson-costars/
+
+The new cast of 'Frisco King' has the chance to team up with industry legend Samuel L. Jackson, as they reflect on that experience in the spin-off.
+---------
+
+# The Biggest Death In 'Avengers: Doomsday' Sets Up A Major 'Secret Wars' Scene
+
+Features, Avengers: Doomsday, Avengers: Secret Wars, Marvel Cinematic Universe
+
+Sun, 20 Dec 2026 00:00:15 GMT
+
+https://movieweb.com/avengers-doomsday-thor-death/
+
+The most impactful death in 'Avengers: Doomsday' actually sets the stage for one of the most epic moments to come out of the 'Secret Wars' comics.
+---------
+
+# 8 Most Influential American Martial Arts Movies of All Time
+
+Movie Lists, Martial Arts, Action
+
+Sun, 20 Dec 2026 00:00:15 GMT
+
+https://movieweb.com/influential-american-martial-arts-movies/
+
+From genre classics to the latest martial arts movies that redefine expectations, these American films changed everything.
+---------
+
 # 12 Best RPGs You Need To Play This Winter
 
 Gaming, RPG, Triple-A Games, PC
