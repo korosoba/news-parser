@@ -1,3 +1,443 @@
+# Harry Potter Season 1 Unveils First Look At Lucius Malfoy
+
+TV, Harry Potter
+
+Sun, 20 Dec 2026 19:19:55 GMT
+
+https://screenrant.com/harry-potter-season-1-lucius-malfoy-johnny-flynn-first-look/
+
+Harry Potter season 1 brings iconic characters to life once again, and this time, fans get a first look at the iconic character Lucius Malfoy.
+---------
+
+# Rachel Gillig Meets Harry Potter In This Stunning Upcoming Gothic Fantasy
+
+Books, Fantasy
+
+Sun, 20 Dec 2026 19:00:18 GMT
+
+https://screenrant.com/what-the-night-devoured-zoey-draven-fantasy-release-like-harry-potter/
+
+Fnas who enjoyed the magical school aspect of Harry Potter and the darkness of Rachel Gillig's books need to check out this upcoming gothic fantasy.
+---------
+
+# 25-Episode HBO Series Delivered The Best Monologue In TV History
+
+Classic TV, Masked Recs
+
+Sun, 20 Dec 2026 19:00:18 GMT
+
+https://screenrant.com/the-newsroom-will-mcavoy-america-monologue/
+
+The Newsroom is a 25-episode HBO series from Aaron Sorkin that opens with one of television's great monologues, even if it is a bit cheesy.
+---------
+
+# GTA 6 Multiplayer Mode Release Window Rumor Leaves Gamers Disappointed
+
+Gaming, Grand Theft Auto, Grand Theft Auto 6
+
+Sun, 20 Dec 2026 19:00:18 GMT
+
+https://screenrant.com/gta-6-multiplayer-mode-release-rumors-fan-reactions/
+
+There are millions of players waiting in the wings for GTA 6's refreshed online experience, but the latest update hasn't gone down well.
+---------
+
+# 21 Years Later, One Cartoon Network Anime Is Aging Worse Than Any Other
+
+Anime, Cartoon Network
+
+Sun, 20 Dec 2026 19:00:18 GMT
+
+https://screenrant.com/cartoon-network-anime-aging-the-worst/
+
+After 21 years, this cult classic Cartoon Network anime has aged poorly for many reasons, but it still desperately needs a modern reboot.
+---------
+
+# Dracula Meets Dorian Gray In Disney+'s Upcoming Korean Fantasy Show
+
+Streaming TV, Masked Recs
+
+Sun, 20 Dec 2026 18:30:17 GMT
+
+https://screenrant.com/disney-plus-korean-fantasy-portraits-of-delusion-series/
+
+Among Disney+'s upcoming 2027 releases is a new South Korean TV show that is a combination of Dracula and Dorian Gray, with horror and romance.
+---------
+
+# Disney+’s Dark Riverdale Reboot Hits Major Filming Milestone
+
+TV, Afterlife With Archie, Riverdale, Disney+
+
+Sun, 20 Dec 2026 18:25:46 GMT
+
+https://screenrant.com/afterlife-with-archie-filming-start-confirmed-disney-plus/
+
+Disney+'s dark Riverdale reboot Afterlife With Archie has reached a major filming milestone, marking an important development for the upcoming series.
+---------
+
+# Why The Simpsons Movie 2's Future-Set Premise Is Perfect For The Franchise
+
+Movies, The Simpsons
+
+Sun, 20 Dec 2026 18:15:17 GMT
+
+https://screenrant.com/the-simpsons-movie-2-future-premise-characters-aging/
+
+The Simpsons franchise is finally getting a second theatrically released film, and the first trailer premiered last week.
+---------
+
+# Avengers: Doomsday Has One Of The Best Deaths In MCU History (& Exposes The Movie's Big Problem)
+
+Movies, Avengers: Doomsday, Marvel Cinematic Universe
+
+Sun, 20 Dec 2026 18:10:17 GMT
+
+https://screenrant.com/avengers-doomsday-ant-man-best-mcu-death-problem/
+
+There's no shortage of tragedy in Avengers: Doomsday, but it has one of the best deaths in the MCU, ironically highlighting its narrative issue.
+---------
+
+# Andrew Scott & Olivia Colman’s New R-Rated Drama Removed From 768 Theaters
+
+Movies, Elsinore, Box Office
+
+Sun, 20 Dec 2026 18:00:18 GMT
+
+https://screenrant.com/elsinore-box-office-theater-removal-week-5/
+
+The new Oscar-buzzy R-rated drama movie starring Andrew Scott and Olivia Colman is removed from nearly 800 theaters during its fourth weekend.
+---------
+
+# 10 Crunchyroll Anime Where Every Episode Earns a 10/10
+
+Anime, The Apothecary Diaries, Fullmetal Alchemist
+
+Sun, 20 Dec 2026 19:15:11 GMT
+
+https://www.cbr.com/crunchyroll-anime-every-episode-perfect/
+
+Many of the best anime on Crunchyroll deserve absolutely perfect ratings.
+---------
+
+# What's Coming to Paramount+ in January 2027? Everything Arriving Next Month
+
+TV, Paramount Plus
+
+Sun, 20 Dec 2026 19:00:11 GMT
+
+https://www.cbr.com/what-coming-paramount-january-2027-full-list/
+
+Paramount+ is kicking off 2027 with highly anticipated returns, big finales, Hollywood's biggest stars and playoff action.
+---------
+
+# 10 Fantasy Series Better Than The Wheel of Time
+
+Books, The Wheel of Time
+
+Sun, 20 Dec 2026 19:00:11 GMT
+
+https://www.cbr.com/fantasy-series-better-than-the-wheel-of-time-list/
+
+Perfect for any fan of The Wheel of Time, these books offer the epic scope and incredible adventures to rival Robert Jordan's famous series.
+---------
+
+# Hulu's 2-Season Stephen King Horror Show Did the Multiverse Better Than Marvel
+
+TV, Castle Rock, MCU
+
+Sun, 20 Dec 2026 18:30:11 GMT
+
+https://www.cbr.com/castle-rock-show-stephen-king-multiverse/
+
+Stephen King’s Castle Rock did what Marvel could not with the Multiverse.
+---------
+
+# 5 Most Valuable Charizard Pokémon Cards Released in 2026, Ranked by Price
+
+Games, Pokemon, Pokemon Trading Card Game, Pokemon TCG, TCG, Tabletop
+
+Sun, 20 Dec 2026 18:15:11 GMT
+
+https://www.cbr.com/most-valuable-2026-charizard-pokemon-cards-ranked-by-price/
+
+Charizard has always been a fan favorite Pokémon TCG chase card and still is in 2026.
+---------
+
+# Why Removing Superman's Secret Identity Was Always A Mistake
+
+Comics, DC Comics, Superman, clark kent
+
+Sun, 20 Dec 2026 18:00:11 GMT
+
+https://www.cbr.com/why-removing-supermans-secret-identity-was-always-a-mistake/
+
+Superman's secret identity is a key component of his character, and DC Comics was always going to be fail when they revealed it.
+---------
+
+# Japan’s No. 1 Anime Movie of 2026 Officially Sets U.S. Release Date
+
+Anime, GKIDS
+
+Sun, 20 Dec 2026 18:00:11 GMT
+
+https://www.cbr.com/chiikawa-anime-movie-north-american-release-date/
+
+North American content distributor GKIDS finally sets a North American release date for Japan's most popular anime film of 2026.
+---------
+
+# Buffy the Vampire Slayer's Scariest Episode Didn't Need a Single Monster
+
+TV, Buffy The Vampire Slayer, Horror
+
+Sun, 20 Dec 2026 17:30:11 GMT
+
+https://www.cbr.com/buffy-the-vampire-slayers-scariest-episode-the-body/
+
+In its best moments, Buffy the Vampire Slayer was always about the humanity of it all.
+---------
+
+# Florence Pugh Dominates Dunesday With Massive Box Office Record
+
+Movies, box office, Avengers: Doomsday, Dune: Part Three
+
+Sun, 20 Dec 2026 17:26:06 GMT
+
+https://www.cbr.com/florence-pugh-dunesday-box-office-record/
+
+Florence Pugh had a massive opening weekend with Dunesday.
+---------
+
+# 10 Anime Masterpieces That Are Almost Impossible to Watch Today
+
+Anime, Fullmetal Alchemist, Berserk
+
+Sun, 20 Dec 2026 17:15:11 GMT
+
+https://www.cbr.com/anime-masterpieces-almost-impossible-to-watch-today/
+
+These anime were absolute masterpieces when they first came out, but they're just about unwatchable in 2026.
+---------
+
+# The 10 Most Disturbing Fantasy Books of All Time, Ranked
+
+Books and Comics, A Song of Ice and Fire, Fantasy, Horror, Books
+
+Sun, 20 Dec 2026 19:11:12 GMT
+
+https://collider.com/most-disturbing-fantasy-books-ranked/
+
+From Pilgrim to Between Two Fires, these are the most unsettling and disturbing fantasy books ever written.
+---------
+
+# Removed From 200 Theaters, Quentin Tarantino’s New Movie Officially Hits Netflix This Week
+
+Movie News, The Further Mis-Adventures of Cliff Booth, David Fincher, Brad Pitt, Quentin Tarantino
+
+Sun, 20 Dec 2026 19:00:12 GMT
+
+https://collider.com/quentin-tarantino-cliff-booth-netflix-streaming-release-december-2026/
+
+After losing 200 theaters, Quentin Tarantino and David Fincher’s The Further Mis-Adventures of Cliff Booth arrives on Netflix soon.
+---------
+
+# David Lynch's 18-Episode Thriller Masterpiece Is the Strangest Show on TV
+
+TV Features, Twin Peaks, Twin Peaks The Return, David Lynch, Kyle MacLachlan
+
+Sun, 20 Dec 2026 18:58:11 GMT
+
+https://collider.com/twin-peaks-the-return-david-lynch-thriller-masterpiece-hard-binge/
+
+David Lynch’s surreal sequel Twin Peaks: The Return isn't an easy binge, but this brilliant final work is worth every minute.
+---------
+
+# ‘Sunrise on the Reaping’ Sets Digital Release Date After Being Removed from 1,000 Theaters
+
+Movie News, The Hunger Games: Sunrise on the Reaping, Box Office, The Hunger Games, Sci-Fi
+
+Sun, 20 Dec 2026 18:30:11 GMT
+
+https://collider.com/the-hunger-games-sunrise-on-the-reaping-digital/
+
+The Hunger Games: Sunrise on the Reaping officially sets its digital release date after losing 1,000 theaters.
+---------
+
+# 6 Near-Perfect Thriller Books That Defined the 1990s
+
+Books and Comics, Primal Fear, Books, Thriller, Michael Crichton
+
+Sun, 20 Dec 2026 18:03:12 GMT
+
+https://collider.com/thriller-books-1990s-near-perfect/
+
+Jurassic Park by Michael Crichton and The Secret History by Donna Tartt are among the best thriller books of the 1990s.
+---------
+
+# Ben Stiller’s ‘Meet the Parents’ Sequel Officially Sets Digital Release Date
+
+Movie News, Ben Stiller, Focker-In-Law, Robert De Niro, Ariana Grande
+
+Sun, 20 Dec 2026 18:00:12 GMT
+
+https://collider.com/ben-stiller-focker-in-law-digital/
+
+Ben Stiller’s Focker In-Law officially sets its digital release date after losing more than 500 theaters.
+---------
+
+# 10 Greatest Easter Eggs in 'Avengers: Doomsday,' Ranked
+
+Movie, Avengers: Doomsday, MCU, Marvel, Superhero
+
+Sun, 20 Dec 2026 17:06:12 GMT
+
+https://collider.com/best-avengers-doomsday-easter-eggs-ranked/
+
+From clever callbacks to an iconic rock needle drop, Avengers: Doomsday features many Easter eggs to previous MCU movies and Marvel comics lore.
+---------
+
+# Disney+’s 2-Part Sci-Fi Series Is Easily the Best Show on the Streamer
+
+TV Features, Andor, Disney+, Star Wars, Diego Luna
+
+Sun, 20 Dec 2026 16:54:12 GMT
+
+https://collider.com/andor-disney-plus-best-show/
+
+Andor stands out as Disney+'s best sci-fi show of all time, earning high praise and awards for its gripping story and production.
+---------
+
+# ’Dune: Part Three’ Opens to Massive Box Office Total
+
+Movie News, Dune: Part Three, Box Office, Denis Villeneuve, Sci-Fi
+
+Sun, 20 Dec 2026 16:33:14 GMT
+
+https://collider.com/dune-part-3-box-office-opening-weekend-180-million/
+
+Denis Villeneuve’s Dune: Part Three reaches another major box office milestone in its opening weekend frame.
+---------
+
+# 'Avengers: Doomsday’ Officially Grosses Nearly $1 Billion at the Box Office
+
+Movie News, Avengers: Doomsday, Box Office, Marvel Studios, Robert Downey Jr
+
+Sun, 20 Dec 2026 16:26:22 GMT
+
+https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend/
+
+Marvel’s Avengers: Doomsday officially crosses nearly $1 billion at the worldwide box office in its opening weekend despite mixed reviews.
+---------
+
+# Prime Video's Smash Hit With 94% On Rotten Tomatoes Delivers the Perfect Blend of Action and Sci-Fi
+
+Features, Fallout, Sci-Fi, Prime Video, Action
+
+Sun, 20 Dec 2026 19:00:16 GMT
+
+https://movieweb.com/fallout-blends-genres/
+
+Prime Video's faithful adaptation combines the action and science-fiction genres to deliver a memorable story with great world-building.
+---------
+
+# 'Avengers: Doomsday' Officially Dethrones Marvel's Biggest Hero of 2026 at the Box Office
+
+Movie News, Avengers: Doomsday, Action, Adventure, Drama, Fantasy, Spider-Man: Brand New Day
+
+Sun, 20 Dec 2026 18:20:41 GMT
+
+https://movieweb.com/avengers-doomsday-box-office-opening-weekend/
+
+Even with wildly mixed reviews, 'Avengers: Doomsday' is unstoppable at the box office during its opening weekend.
+---------
+
+# 25 Years Later, Jake Gyllenhaal's Cult-Classic Sci-Fi Thriller Gets Official Sequel Update
+
+Movie News, Donnie Darko, Jake Gyllenhaal, Sci-Fi, Thriller
+
+Sun, 20 Dec 2026 18:04:19 GMT
+
+https://movieweb.com/donnie-darko-sequel-update/
+
+Beloved sci-fi cult classic may have a far bigger future than audiences anticipated.
+---------
+
+# Netflix’s 8-Part Supernatural Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes
+
+Features, Lockwood & Co., Netflix, Thriller
+
+Sun, 20 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/lockwood-co-streaming-recommendation/
+
+Netflix's eight-episode thriller is based on an award-winning book series with five novels and tells a unique supernatural sotry.
+---------
+
+# Denzel Washington & Chris Pratt's Remake of a Western Classic Is Being Cut From Free Streaming
+
+Movie News, Denzel Washington, Chris Pratt, The Magnificent Seven, Western, Tubi, Coming/Leaving Streaming
+
+Sun, 20 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/the-magnificent-seven-pratt-washington-tubi-stream-leave-december-2026/
+
+Despite an A-list cast, this one seems to have vanished from the public memory.
+---------
+
+# Netflix Officially Cancels Chuck Lorre's New 2-Part Series, but CBS Is Already Eyeing a Rescue
+
+TV News, Leanne, Comedy, Netflix
+
+Sun, 20 Dec 2026 17:53:22 GMT
+
+https://movieweb.com/leanne-netflix-cancelled-cbs/
+
+It joins the long list of multi-camera sitcoms cancelled by Netflix.
+---------
+
+# Amazon’s Bond Reboot Gets Perfect Villain Candidate in 2026's Highest-Rated Movie
+
+Movie News, Nathan Fielder, James Bond, Action
+
+Sun, 20 Dec 2026 17:29:20 GMT
+
+https://movieweb.com/james-bond-villain-candidate-nathan-fielder/
+
+Bond director says this deadpan comedian would make a "terrifying Bond villain."
+---------
+
+# The 10 Best R-Rated Movies of 2026
+
+Features
+
+Sun, 20 Dec 2026 17:00:16 GMT
+
+https://movieweb.com/best-r-rated-movies-2026/
+
+2026 boasted a strong portfolio of intense and captivating R-rated movies, with entries originating from the entire spectrum of cinematic genres.
+---------
+
+# Cillian Murphy's '28 Years Later 3' Gets a Major Change of Plans After $58M Box Office Flop
+
+Movie News, 28 Years Later: The Bone Temple, Horror
+
+Sun, 20 Dec 2026 16:43:04 GMT
+
+https://movieweb.com/28-years-later-3-cillian-murphy-update/
+
+The long-awaited return to the zombie franchise may take longer than expected
+---------
+
+# Disney Scores Big With Its Perfect-Scoring Fantasy Adventure as It Nears Half a Billion Minutes on Streaming
+
+TV News, Percy Jackson & the Olympians, Disney+, Fantasy
+
+Sun, 20 Dec 2026 16:38:41 GMT
+
+https://movieweb.com/percy-jackson-olympians-season-3-ratings/
+
+Ratings are very solid, if not as strong as for the first two seasons.
+---------
+
 # Prime Video's 5-Part D&D Universe Keeps Getting Better & It's Coming Back In 2027
 
 Streaming TV, Masked Recs
