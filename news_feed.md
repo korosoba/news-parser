@@ -1,3 +1,388 @@
+# Hulu's 9-Part Historical Thriller Is Perfect From Start To Finish
+
+Streaming TV, Masked Recs
+
+Mon, 21 Dec 2026 01:30:17 GMT
+
+https://screenrant.com/say-nothing-hulu-tv-historical-perfect-start-to-finish/
+
+Among Hulu's impressive back catalog of miniseries series, this flawless masterpiece based on real historical events deserves far more attention.
+---------
+
+# 7 Times Doctor Doom Joined the Fantastic Four
+
+Comics, Doctor Doom, Fantastic Four
+
+Mon, 21 Dec 2026 01:00:17 GMT
+
+https://screenrant.com/times-doctor-doom-joined-fantastic-four/
+
+From restoring his intellect to helping deliver Reed’s daughter, Doom’s alliances come with deeply personal ties.
+---------
+
+# Dungeons & Dragons Releases Free New Druid Subclass In Unearthed Arcana
+
+Tabletop, Dungeons and Dragons, tabletop games
+
+Mon, 21 Dec 2026 01:00:17 GMT
+
+https://screenrant.com/dungeons-dragons-new-free-subclass-druid-december-2026/
+
+A new Druid subclass for Dungeons and Dragons has been released for free in Unearthed Arcana, and it already feels like a huge step forward.
+---------
+
+# Keanu Reeves' New Sci-Fi Series Creator Teases An Unconventional Viewing Experience
+
+TV, Cyberpunk: Night City Stories
+
+Mon, 21 Dec 2026 00:37:57 GMT
+
+https://screenrant.com/keanu-reeves-cyberpunk-night-city-stories-unconventional-adaptation/
+
+The creator of Keanu Reeves' upcoming science fiction TV series will allow audiences to experience the massive franchise like never before.
+---------
+
+# Groundbreaking 6-Episode Agatha Christie Series Has One Of TV's Best Amateur Detective Duos
+
+Streaming TV, Masked Recs
+
+Mon, 21 Dec 2026 00:30:17 GMT
+
+https://screenrant.com/agatha-christie-tommy-tuppence-best-amateur-detective-duo/
+
+BritBox's groundbreaking Agatha Christie adaptation features one of TV's best new amateur detective duos, as they're reimagined for the 21st century.
+---------
+
+# 5 Best New Netflix Series To Binge-Watch This Week (December 21–25, 2026)
+
+Streaming TV, Netflix, What to Watch on Netflix
+
+Mon, 21 Dec 2026 00:15:17 GMT
+
+https://screenrant.com/best-new-netflix-series-binge-watch-week-december-21-25-2026/
+
+Netflix’s best new shows to binge this Christmas week, December 21–25, 2026, include Tantara, Sorry for Your Loss, Emily in Paris & SAS: Rogue Heroes.
+---------
+
+# 9 Books That Prove The '80s Was The Best Decade For Fantasy
+
+Books, Fantasy
+
+Mon, 21 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/best-80s-fantasy-books/
+
+The 1980s was an amazing time for fantasy readers, and these novels all make it clear why it's still considered a golden age for the genre.
+---------
+
+# Studio Ghibli Meets The Legend Of Zelda In Breathtaking New RPG
+
+Gaming, Studio Ghibli, The Legend of Zelda
+
+Mon, 21 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/studio-ghibli-meets-zelda-journey-of-adashino/
+
+Explore a Japanese folklore-inspired adventure launching in 2027.
+---------
+
+# 15 Funniest Comedy Manhwa Every Fan Must Read
+
+Anime, Webtoon
+
+Sun, 20 Dec 2026 23:45:18 GMT
+
+https://screenrant.com/funniest-comedy-manhwa-you-should-be-reading/
+
+Manhwa fans have plenty of worthwhile options when it comes to entertaining comedy titles, ranging from rom-coms to refreshing isekai stories.
+---------
+
+# Heated Rivalry Star's New Sci-Fi Thriller Gets Redemption on Streaming After Being Panned by Critics
+
+Movies, April X, Heated Rivalry, Sci-Fi
+
+Mon, 21 Dec 2026 01:30:11 GMT
+
+https://www.cbr.com/connor-storrie-april-x-sci-fi-thriller-success-hbo-december-2026/
+
+Heated Rivalry's Connor Storrie's latest sci-fi thriller, April X, is one of the most-watched movies on streaming.
+---------
+
+# 5 Best Turn-Based RPGs for Becoming Overpowered Early
+
+Games, Video Games, Final Fantasy, RPG
+
+Mon, 21 Dec 2026 01:30:11 GMT
+
+https://www.cbr.com/best-turn-based-rpgs-overpowered-early/
+
+Masterpiece RPGs like Final Fantasy VIII can be broken with ease.
+---------
+
+# 10 Anime Series That Are 10/10 From Start to Finish
+
+Anime, Cowboy Bebop
+
+Mon, 21 Dec 2026 01:15:11 GMT
+
+https://www.cbr.com/perfect-anime-series-start-to-finish-list/
+
+Anime like Cowboy Bebop are so perfectly written that they never lose steam, from the beginning to the very end.
+---------
+
+# Crystal Lake Season 2 May Be Setting Up the Return of Friday the 13th's Roy Burns
+
+TV, Crystal Lake, Friday The 13th, Friday the 13th: A New Beginning
+
+Mon, 21 Dec 2026 01:10:36 GMT
+
+https://www.cbr.com/crystal-lake-season-2-friday-the-13th-new-beginning/
+
+Friday the 13th fans are convinced the divisive sequel will be acknowledged by Crystal Lake Season 2.
+---------
+
+# Zelda: Ocarina of Time Drops New Holiday Nintendo Store Release Available Now
+
+Games, The Legend of Zelda: Ocarina of Time
+
+Mon, 21 Dec 2026 01:10:11 GMT
+
+https://www.cbr.com/zelda-ocarina-of-time-new-nintendo-store-release-available-now/
+
+The Nintendo Store has added a new Zelda: Ocarina of Time available for 500 Platinum Points.
+---------
+
+# Willy Wonka: The Controversial Truth Behind the Oompa Loompas
+
+Movies, Willy Wonka and the Chocolate Factory, Charlie and the Chocolate Factory, Wonka
+
+Mon, 21 Dec 2026 01:00:12 GMT
+
+https://www.cbr.com/willy-wonka-oompa-loompa-slaves-roald-dahl/
+
+Willy Wonka’s chocolate factory was one of secrecy. The cheerful songsters Oompa Loompas revealed the dirty truth behind the chocolatier’s success.
+---------
+
+# 2024's Record-Breaking Fantasy Returns as a Global Streaming Hit 2 Years Later
+
+Movies, Wicked
+
+Mon, 21 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/wicked-fantasy-apple-tv-success-december-2026/
+
+One of the biggest fantasy movies of all time is officially finding new life on streaming years after its release.
+---------
+
+# The 6-Part Apple TV Crime Thriller Stephen King Hailed as a 'Masterpiece'
+
+TV, Black Bird, Thriller, Apple TV
+
+Mon, 21 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/apple-tv-black-bird-stephen-king-praise/
+
+Stephen King had every reason to praise the riveting Apple TV crime thriller Black Bird.
+---------
+
+# 10 Star Wars Villains Who Would Work In The Marvel Universe
+
+Comics, Star Wars
+
+Mon, 21 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/star-wars-villains-who-would-work-in-the-marvel-universe/
+
+These Star Wars villains are terrifying in their own universe and would cause death and destruction in a new world.
+---------
+
+# 10 Greatest Single-Player Games Released Before 2010, Ranked
+
+Games, Video Games, Nintendo, Chrono Trigger, The Legend of Zelda
+
+Mon, 21 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/greatest-single-player-games-released-before-2010/
+
+Games like Chrono Trigger and Silent Hill 2 showcase how great single-player gaming was before 2010.
+---------
+
+# 5 Best Rachel McAdams Drama Movies, Ranked
+
+Movie, Rachel McAdams, About Time, Drama, Spotlight
+
+Mon, 21 Dec 2026 01:39:12 GMT
+
+https://collider.com/best-rachel-mcadams-drama-movies-ranked/
+
+About Time, Disobedience, and Spotlight are among the best drama movies starring Oscar nominee Rachel McAdams.
+---------
+
+# 2026's Sci-Fi Masterpiece Loses 1,500+ Theaters in the Wake of "Dunesday"
+
+Movie News, Project Hail Mary, Ryan Gosling, Box Office, Sci-Fi
+
+Mon, 21 Dec 2026 01:30:12 GMT
+
+https://collider.com/ryan-gosling-project-hail-mary-removed-from-1500-theaters-box-office/
+
+The sci-fi sensation of 2026, Project Hail Mary, has officially lost more than 1,500 theaters following its recent re-release. Find out more.
+---------
+
+# ‘Landman’ Star’s Very R-Rated Christmas Classic Is a Major Streaming Hit
+
+Movie News, Bad Santa, Billy Bob Thornton, Landman, Paramount Plus
+
+Mon, 21 Dec 2026 01:15:12 GMT
+
+https://collider.com/bad-santa-billy-bob-thornton-streaming-success-paramount-plus-december-2026/
+
+Billy Bob Thornton's holiday dark crime comedy Bad Santa is climbing the streaming charts ahead of his Season 3 return to Landman.
+---------
+
+# ‘Harry Potter’ Already Made Its Biggest Mistake on the HBO Series
+
+TV Features, Harry Potter, Series, HBO, HBO Max
+
+Mon, 21 Dec 2026 01:11:12 GMT
+
+https://collider.com/harry-potter-hbo-series-textbook-typography-mistake/
+
+Harry Potter's HBO reboot is facing criticism over its modern-looking textbook typography, a surprising worldbuilding mistake fans can't ignore.
+---------
+
+# The 10 Most Universally Loved TV Shows of All Time, Ranked
+
+TV, Breaking Bad, The Sopranos, The Wire, Sesame Street
+
+Mon, 21 Dec 2026 01:02:12 GMT
+
+https://collider.com/most-universally-loved-shows-all-time-ranked/
+
+These great TV shows have captured hearts around the world, from fan-favorite sitcoms like The Office to acclaimed dramas like Breaking Bad.
+---------
+
+# Mark Wahlberg’s 132-Minute Ridley Scott Crime Thriller Finds Redemption on Netflix
+
+Movie News, All the Money in the World, Mark Wahlberg, Ridley Scott, Netflix
+
+Mon, 21 Dec 2026 01:00:12 GMT
+
+https://collider.com/mark-wahlberg-all-the-money-in-the-world-netflix-streaming-success-december-2026/
+
+Mark Wahlberg's 132-minute crime thriller from director Ridley Scott is finding new life on Netflix in America. Read on for more details.
+---------
+
+# Dwayne Johnson's New ‘Jumanji’ Sequel Officially Honors Robin Williams With a Clever Twist
+
+Movie News, Jumanji, Jumanji: Open World, Jumanji: Welcome to the Jungle, Jumanji: The Next Level
+
+Mon, 21 Dec 2026 00:45:12 GMT
+
+https://collider.com/jumanji-open-world-robin-williams-original-dice-dwayne-johnson-tribute/
+
+Dwayne Johnson has revealed how he's paying tribute to the late Robin Williams in Jumanji: Open World using a prop from the original 1995 movie.
+---------
+
+# Sam Rockwell’s Oscar Contender Officially Removed From Nearly 2,000 Theaters
+
+Movie News, Sam Rockwell, John Malkovich, Box Office, Wild Horse Nine
+
+Mon, 21 Dec 2026 00:30:12 GMT
+
+https://collider.com/sam-rockwell-wild-horse-nine-removed-from-2000-theaters-box-office/
+
+Martin McDonagh's Wild Horse Nine, starring Sam Rockwell and John Malkovich, has officially lost nearly 2,000 theaters at the box office.
+---------
+
+# Forget ‘Landman,’ Billy Bob Thornton’s Gritty Crime Drama Is a Near-Perfect Weekend Binge
+
+TV Features, Goliath, Billy Bob Thornton, Prime Video, Crime
+
+Mon, 21 Dec 2026 00:27:12 GMT
+
+https://collider.com/billy-bob-thornton-goliath-gritty-crime-drama-prime-video-binge/
+
+Landman isn't the only time Billy Bob Thornton has played a man dealing with morally gray issues, as he was a key part of Prime Video's Goliath.
+---------
+
+# HBO’s Hit Crime Thriller Is Finally Returning After a Nearly 5-Year-Wait
+
+TV News, HBO, True Detective, Mare of Easttown, Kate Winslet
+
+Mon, 21 Dec 2026 00:15:11 GMT
+
+https://collider.com/hbo-mare-of-easttown-renewed-season-2-kate-winslet/
+
+HBO is developing Mare of Easttown Season 2, with Kate Winslet expected to return and filming likely in 2027. Read on for more.
+---------
+
+# Viral ‘Avengers: Doomsday’ Theory Reveals How 4 “Dead” Characters Can Return In ‘Secret Wars’
+
+Features, Avengers: Doomsday, Avengers: Secret Wars, Marvel Cinematic Universe
+
+Mon, 21 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-quantum-realm-theory/
+
+Comic books resurrect supposedly "dead" characters all the time, but 'Avengers: Doomsday' may have just set up a particularly clever return.
+---------
+
+# The 10 Most-Anticipated Fantasy Movies & TV Shows of 2027, Ranked
+
+Movie Lists, Fantasy, The Lord of the Rings: The Hunt for Gollum, A Knight Of The Seven Kingdoms, The Legend of Zelda
+
+Mon, 21 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/fantasy-movies-shows-most-anticipated-2027/
+
+The most exciting releases hail from major franchises, with a couple adaptations feeling long overdue.
+---------
+
+# 'The Incredibles' Director Brad Bird Wants His Next Movie After Netflix's 'Ray Gunn' To Be Live-Action
+
+Exclusives, Ray Gunn, Brad Bird, The Incredibles, Action, Animation, Sci-Fi, Noir, Crime
+
+Sun, 20 Dec 2026 23:45:18 GMT
+
+https://movieweb.com/brad-bird-live-action-movie/
+
+Brad Bird finally brought 'Ray Gunn' to audiences after 30 years, but now, he seems to want to move away from animation for the time being.
+---------
+
+# Johnny Depp's New 115-Minute Gothic Fantasy Sets Digital Release After Scoring Big With Audiences
+
+Movie News, Ebenezer, Johnny Depp, Paramount Plus
+
+Sun, 20 Dec 2026 23:09:55 GMT
+
+https://movieweb.com/johnny-depp-ebenezer-home-release/
+
+Daisy Ridley and Sir Ian McKellen co-star.
+---------
+
+# People Say This All The Time, But 'Avengers: Doomsday' Truly Ruined My Childhood
+
+Features, Avengers: Doomsday, Superhero, X-Men
+
+Sun, 20 Dec 2026 23:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-x-men-wasted/
+
+Avengers: Doomsday' brings back several beloved characters only to cruelly kill them off.
+---------
+
+# The 10 Best Superhero Movies & TV Shows of 2026, Ranked
+
+TV Lists, Superhero
+
+Sun, 20 Dec 2026 23:00:16 GMT
+
+https://movieweb.com/superhero-movies-shows-2026/
+
+Did 'Avengers: Doomsday' make the cut? Should it have?
+---------
+
 # Prime Video's New 8-Episode Superhero Series Fills The Void Left By Lanterns
 
 Streaming TV, Masked Recs
