@@ -1,3 +1,355 @@
+# PlayStation Plus Adds Free 10/10 Super Mario Replacement To Game Catalog
+
+Gaming, PlayStation Plus, PC, Astro Bot
+
+Mon, 21 Dec 2026 08:00:17 GMT
+
+https://screenrant.com/ps-plus-free-super-mario-10-10-replacement/
+
+PS Plus subscribers can grab a critically acclaimed 10/10 platformer that's PlayStation's addictive answer to Super Mario.
+---------
+
+# Steam Drops 3 Free Downloads To Celebrate 2026 Winter Sale
+
+Gaming, Steam, PC
+
+Mon, 21 Dec 2026 07:30:18 GMT
+
+https://screenrant.com/steam-3-free-downloads-winter-sale-2026/
+
+Steam users looking to make the most out of the 2026 Winter Sale can grab these three free downloads right now.
+---------
+
+# New Lord Of The Rings Game Will Adapt The Entirety Of Return Of The King “Chapter By Chapter”
+
+Gaming, The Lord of the Rings, The Lord of the Rings: The Return of the King
+
+Mon, 21 Dec 2026 06:30:17 GMT
+
+https://screenrant.com/lord-of-the-rings-new-game-adaptation-return-of-the-king/
+
+The Lord of the Rings: The Return of the King Trick-Taking Game is the final effort in the series, and it's a very in-depth adaptation.
+---------
+
+# 15-Part Fantasy Series On Netflix Has An Unmatched Magic System
+
+Streaming TV, Masked Recs
+
+Mon, 21 Dec 2026 06:30:17 GMT
+
+https://screenrant.com/avatar-the-last-airbender-best-magic-system/
+
+Whether you prefer hard or soft magic systems in your fantasy, Netflix has the perfect TV show that strikes the right, satisfying balance.
+---------
+
+# A New God Of War Game Starring Kratos Has Been Officially Confirmed
+
+Gaming, God of War, God of War Laufey, Kratos
+
+Mon, 21 Dec 2026 06:00:17 GMT
+
+https://screenrant.com/god-of-war-laufey-follow-up-kratos-return/
+
+Kratos is one of the most iconic characters in gaming, and he isn't done being the face of God of War just yet.
+---------
+
+# New Resident Evil Prequel Officially Announced For 2027
+
+Gaming, Resident Evil 9
+
+Mon, 21 Dec 2026 05:30:17 GMT
+
+https://screenrant.com/resident-evil-requiem-prequel-2027-release-confirmed/
+
+Resident Evil Requiem’s Echoes of Spencer DLC follows Canine on a snowy mission to find Ozwell E. Spencer.
+---------
+
+# Steam Gamers Can Kick Off Their Week With 8 New Free Games (December 21)
+
+Gaming, Steam
+
+Mon, 21 Dec 2026 05:00:18 GMT
+
+https://screenrant.com/steam-8-free-games-december-21-2026/
+
+Discover eight free Steam games, including horror, roguelite, zombie survival, and co-op titles.
+---------
+
+# Marvel Only Has 1 Superhero Friendship Equal To Batman and Superman
+
+Comics, Marvel
+
+Mon, 21 Dec 2026 04:59:17 GMT
+
+https://screenrant.com/wolverine-spider-man-friendship-batman-superman/
+
+Batman and Superman may be the premier superhero besties, but Wolverine and Spider-Man’s friendship keeps getting better as time goes on.
+---------
+
+# Godzilla X Kong: Supernova Is Lying About SpaceGodzilla - Monsterverse Theory Explained
+
+Movies, Godzilla x Kong: Supernova
+
+Mon, 21 Dec 2026 04:57:30 GMT
+
+https://screenrant.com/godzilla-x-kong-supernova-spacegodzilla-not-real-villain-theory/
+
+Little effort is being made to hide the debut of SpaceGodzilla in Godzilla x Kong: Supernova, so much so that the movie may be hiding something else.
+---------
+
+# Apple TV's 3-Part Sci-Fi Epic Redeems Will Smith's $353 Million Movie
+
+Streaming TV, Masked Recs
+
+Mon, 21 Dec 2026 04:50:10 GMT
+
+https://screenrant.com/foundation-apple-tv-i-robot-will-smith-asimov-adaptation/
+
+Apple TV is the streaming home of a highly acclaimed sci-fi masterpiece that manages to redeem Will Smith’s $353 million movie from the early 2000s.
+---------
+
+# Zelda: Ocarina of Time Gets First Nintendo Switch 2 Discount Since Release
+
+Games, Nintendo, The Legend of Zelda
+
+Mon, 21 Dec 2026 04:59:11 GMT
+
+https://www.cbr.com/zelda-ocarina-of-time-gets-first-nintendo-switch-2-discount-since-release/
+
+An added bonus for gamers still waiting to explore Hyrule.
+---------
+
+# Halo Movie Announcement Has Fans Calling for TV's Biggest Action Star to Play Master Chief
+
+Movies, Halo
+
+Mon, 21 Dec 2026 04:59:09 GMT
+
+https://www.cbr.com/halo-movie-alan-ritchson-master-chief/
+
+A popular fan pick quickly emerged as the perfect actor to play Master Chief.
+---------
+
+# Donnie Darko Director's Rod Serling Biopic Gets New Update After Years in Development Hell
+
+Movies, The Twilight Zone, Night Gallery, Rod Serling: Submitted for Your Approval
+
+Mon, 21 Dec 2026 04:55:20 GMT
+
+https://www.cbr.com/rod-serling-biopic-donnie-darko-creator-update/
+
+Donnie Darko filmmaker Richard Kelly speaks about his Rod Serling biopic script.
+---------
+
+# 5 Masterpiece Complete Anime Series Without a Single Flaw
+
+Anime
+
+Mon, 21 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/flawless-masterpiece-complete-anime-series-list/
+
+Some complete anime series not only manage to be entertaining, but also maintain exceptional quality from beginning to end.
+---------
+
+# Netflix’s 8-Part Philip K. Dick Adaptation Will Show Silo & Fallout How Dystopian Drama Is Done
+
+TV, Netflix, Sci-Fi
+
+Mon, 21 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/netflix-philip-k-dick-the-future-is-ours-sci-fi-adaptation/
+
+This adaptation of one of Dick's early novels has the potential to eclipse the fascinating futures created in Apple TV and Prime Video's hit shows.
+---------
+
+# 7 Years Later, Marvel's Greatest Avengers Quote Is Still the Most Devastating In MCU History
+
+Movies, Avengers: Infinity War, Spider-Man
+
+Mon, 21 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/avengers-infinity-war-saddest-quote-peter-parker-spider-man-i-dont-want-to-go/
+
+After decades of content, only one quote tugs at the heartstrings this much.
+---------
+
+# 10 Marvel Characters Who Could Actually Defeat Santa Claus
+
+Comics, Marvel
+
+Mon, 21 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/marvel-characters-defeat-santa/
+
+While Marvel fans might forget that Santa actually features in continuity, there's an array of heroes who might actually be able to defeat him.
+---------
+
+# 10 RPGs Released Since 2020 That Are 10/10 Masterpieces
+
+Games, RPG, Cyberpunk: Edgerunners, Digimon
+
+Mon, 21 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/rpgs-2020s-perfect-masterpieces/
+
+Games like Hades and Cassette Beasts show how RPGs are thriving in the 2020s.
+---------
+
+# Free Steam Games in December 2026 Bring Christmas Cheer, Pixel Art, & Combat
+
+Games
+
+Mon, 21 Dec 2026 04:08:11 GMT
+
+https://www.cbr.com/free-steam-games-december-2026-christmas-pixel-art-combat/
+
+All of these four new games are available now.
+---------
+
+# 50 Years Ago, Superman and Captain Marvel Clashed For the First Time Ever
+
+Comics, Justice League, CSBG, look back
+
+Mon, 21 Dec 2026 04:05:12 GMT
+
+https://www.cbr.com/superman-captain-marvel-shazam-clash-first-ever/
+
+In a Look Back to 1976, see Superman and Captain Marvel's first ever clash, and see why it was a bit of a letdown
+---------
+
+# ‘Mayfair Witches’ Season 3 Is Officially ’Charmed’s Best Replacement | Review
+
+TV Reviews, Mayfair Witches, Alexandra Daddario, AMC, Harry Hamlin
+
+Mon, 21 Dec 2026 08:00:12 GMT
+
+https://collider.com/mayfair-witches-season-3-salem-coven-review/
+
+Mayfair Witches finally embraces the best version of itself in Season 3 while setting up a complicated future for its lead.
+---------
+
+# ‘Alien: Earth’ Is Officially Breaking the Movies’ Survival Horror Formula in Season 2
+
+TV Features, Alien: Earth, Alien, Noah Hawley, FX
+
+Mon, 21 Dec 2026 04:59:12 GMT
+
+https://collider.com/alien-earth-season-2-wendy-powers-formula-change/
+
+Wendy’s new powers in Alien: Earth risk breaking the franchise’s core suspense and horror in the series' upcoming Season 2.
+---------
+
+# 7 Best Series With Exactly 5 Books, Ranked
+
+Books and Comics, Books, The Hunger Games, The Hitchhiker's Guide to the Galaxy
+
+Mon, 21 Dec 2026 04:48:12 GMT
+
+https://collider.com/the-8-greatest-series-with-exactly-five-books-ranked/
+
+From 'The Hunger Games' to 'The Hitchhiker's Guide to the Galaxy,' these five-book series are fantastic reads.
+---------
+
+# Forget ‘The Dropout,’ Netflix’s 6-Part True-Crime Drama Is a Masterclass in Tension
+
+TV Features, Kaitlyn Dever, Netflix, Apple Cider Vinegar, Drama
+
+Mon, 21 Dec 2026 04:32:12 GMT
+
+https://collider.com/the-dropout-replacement-series-apple-cider-vinegar-kaitlyn-dever/
+
+Apple Cider Vinegar stars Kaitlyn Dever as Belle Gibson, the wellness influencer who built a business on a false cancer diagnosis.
+---------
+
+# 8 '90s Sitcoms That Are Almost As Good as 'Frasier,' Ranked
+
+TV, Frasier, Sitcom, Friends, Everybody Loves Raymond
+
+Mon, 21 Dec 2026 04:22:12 GMT
+
+https://collider.com/sitcoms-90s-almost-as-good-as-frasier-ranked/
+
+The Cheers spin-off, Frasier, is one of the best ’90s sitcoms, but TV shows like Friends, Everybody Loves Raymond, and Martin were just as good.
+---------
+
+# This ‘Avengers: Doomsday' Star's 108-Minute Thriller Is a Masterclass
+
+Movie Features, Ready or Not 2: Here I Come, Kathryn Newton, Avengers: Doomsday, Ant-Man and the Wasp: Quantumania
+
+Mon, 21 Dec 2026 04:17:26 GMT
+
+https://collider.com/kathryn-newton-ready-or-not-2-avengers-doomsday-hulu-streaming-december-20206/
+
+Though she's the MCU's Cassie Lang, Kathryn Newton is one of our era's great scream queens, with 2026's Ready or Not 2 an example of her stellar work.
+---------
+
+# ‘The Gilded Age’ Stars Get Real on Oscar and Enid’s Future After the Season 4 Finale
+
+Interviews, The Gilded Age, Taissa Farmiga, Blake Ritson, Kelley Curran
+
+Mon, 21 Dec 2026 04:00:12 GMT
+
+https://collider.com/the-gilded-age-season-4-finale-taissa-farmiga-blake-ritson-kelley-curran/
+
+Taissa Farmiga, Blake Ritson and Kelley Curran discuss The Gilded Age Season 4, Gladys' family, and the future of Oscar and Enid's relationship.
+---------
+
+# 13 Years Ago, Marvel Released Its First Divisive Film (But It’s Aged Like Wine)
+
+Movie Features, Iron Man 3, Robert Downey Jr, MCU, Avengers: Doomsday
+
+Mon, 21 Dec 2026 03:59:11 GMT
+
+https://collider.com/iron-man-3-better-than-you-remember-robert-downey-jr-avengers-doomsday-marvel/
+
+Iron Man 3 got a mixed response from audiences, but looking back, the hate it gets might not be warranted.
+---------
+
+# ‘The Gilded Age’s Carrie Coon and Morgan Spector Officially Confirm Where Bertha and George Stand After Season 4
+
+Interviews, The Gilded Age, Carrie Coon, Morgan Spector, HBO Max
+
+Mon, 21 Dec 2026 03:05:19 GMT
+
+https://collider.com/the-gilded-age-season-4-finale-george-bertha-marriage-carrie-coon-morgan-spector/
+
+Carrie Coon and Morgan Spector discuss The Gilded Age Season 4, Bertha's isolation, George's downward spiral, and where things are left in the finale.
+---------
+
+# ‘The Gilded Age’ Stars Unpack Marian and Larry’s Game-Changing Season 4 Finale Moment
+
+Interviews, The Gilded Age, Louisa Jacobson, Harry Richardson, HBO Max
+
+Mon, 21 Dec 2026 03:00:04 GMT
+
+https://collider.com/the-gilded-age-season-4-larry-marian-wedding-louisa-jacobson-harry-richardson/
+
+Louisa Jacobson and Harry Richardson discuss The Gilded Age Season 4, the challenges Marian and Larry faced, and their finale moment.
+---------
+
+# 7 Sci-Fi Thrillers With Terrifying Villains That Beat 'The Terminator' At Its Own Game
+
+Movie Lists, Sci-Fi, The Terminator, Mad Max: Fury Road, The Thing, Predator, Alien, Blade Runner
+
+Mon, 21 Dec 2026 03:00:25 GMT
+
+https://movieweb.com/sci-fi-pursuit-thriller-villains/
+
+The terrifying aliens and malevolent cyborgs in these sci-fi movies make the Terminator look quaint by comparison.
+---------
+
+# 12 Reasons 'Avengers: Doomsday' Has Failed
+
+Movie Lists, Avengers: Doomsday, Superhero, Marvel Cinematic Universe
+
+Mon, 21 Dec 2026 02:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-reasons-failed/
+
+Perplexing story choices are among the reasons this is the most critically panned MCU movie to date.
+---------
+
 # Hulu's 9-Part Historical Thriller Is Perfect From Start To Finish
 
 Streaming TV, Masked Recs
