@@ -1,3 +1,355 @@
+# Square Enix's Greatest JRPG Is 100% Free With Xbox Game Pass
+
+Gaming, Xbox Game Pass, JRPG, Triple-A Games, PC
+
+Tue, 22 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/square-enix-final-fantasy-xbox-game-pass-free/
+
+One of the best JRPGs ever made, a Square Enix masterpiece, is 100% free to download and play on Xbox Game Pass, but you’d better move fast.
+---------
+
+# Prime Video's 24-Episode High Fantasy Masterpiece Is Officially Returning As An RPG
+
+Gaming, The Wheel of Time
+
+Tue, 22 Dec 2026 06:30:19 GMT
+
+https://screenrant.com/wheel-of-time-prime-video-rpg-revival-war-of-dragon/
+
+War of the Dragon: The Wheel of Time is a strategy board game arriving in 2027 with Hero and Epic modes.
+---------
+
+# Steam Adds 11 New Free Games You Can Keep Forever (December 22)
+
+Gaming, Steam, PC
+
+Tue, 22 Dec 2026 06:00:19 GMT
+
+https://screenrant.com/steam-11-free-games-keep-forever-december-22-2026/
+
+Steam drops eleven new free games ahead of the holiday break that you can download now and play during your well-deserved time off.
+---------
+
+# HBO’s 10-Part Stephen King Thriller Series Has One Of Its Best Plot Twists
+
+TV, Masked Recs
+
+Tue, 22 Dec 2026 06:00:19 GMT
+
+https://screenrant.com/the-outsider-hbo-stephen-king-best-twist/
+
+A small-town murder case seems grounded in hard evidence, until an airtight alibi makes the mystery far stranger in HBO's Stephen King masterpiece.
+---------
+
+# Game Of Thrones: Dragonfire - One Eyed King Officially Announced
+
+Gaming, Game of Thrones, Game Of Thrones: Dragonfire
+
+Tue, 22 Dec 2026 05:30:19 GMT
+
+https://screenrant.com/game-of-thrones-dragonfire-one-eyed-king/
+
+Game of Thrones: Dragonfire is one of the newest adaptations attached to the IP, and they've just confirmed that Aemond is set to debut soon.
+---------
+
+# Stardew Valley Meets No Man's Sky In Steam's Free New Sci-Fi Adventure
+
+Gaming, Steam, Stardew Valley, No Man's Sky, PC
+
+Tue, 22 Dec 2026 05:00:19 GMT
+
+https://screenrant.com/stardew-valley-no-mans-sky-free-steam-sci-fi/
+
+Stardew Valley and No Man's Sky collide in this new free-to-play sci-fi exploration game you can check out now on Steam.
+---------
+
+# 40 Biggest Marvel Heroes Missing From Avengers: Doomsday, Ranked By How Badly Secret Wars Needs Them
+
+Superheroes, Avengers: Doomsday, Marvel Cinematic Universe, Avengers: Secret Wars
+
+Tue, 22 Dec 2026 04:55:52 GMT
+
+https://screenrant.com/avengers-doomsday-missing-mcu-characters-secret-wars/
+
+Although Avengers: Doomsday featured a truly impressive number of heroes, there were still some absences that may become crucial for Secret Wars.
+---------
+
+# Apple TV’s Matrix-Like Sci-Fi Series Already Feels Like A Documentary
+
+Streaming TV, Masked Recs
+
+Tue, 22 Dec 2026 04:46:19 GMT
+
+https://screenrant.com/apple-tv-neuromancer-matrix-documentary-2027/
+
+Apple TV will soon be the streaming home of a Matrix-like cyberpunk series, which is already starting to feel like a documentary in more ways than one
+---------
+
+# HBO's 6-Part Crime Thriller Series Has One Of Its Best Casts
+
+Streaming TV, Masked Recs
+
+Tue, 22 Dec 2026 04:30:19 GMT
+
+https://screenrant.com/hbo-we-own-this-city-crime-thriller-series-cast-best/
+
+HBO's masterpiece crime thriller with six episodes has a stellar cast that is one of its best, and it comes with massive superhero franchise stars.
+---------
+
+# Blade Runner 2099 Embraces The Philip K. Dick Book That Inspired Ridley Scott
+
+Streaming TV, Blade Runner 2099
+
+Tue, 22 Dec 2026 03:45:19 GMT
+
+https://screenrant.com/prime-video-blade-runner-2099-philip-k-dick-ridley-scott/
+
+Prime Video’s Blade Runner 2099 embraces some incredibly intriguing elements from the original Philip K. Dick book that first inspired Ridley Scott.
+---------
+
+# Deadpool Creator Roasts Wade Wilson After Avengers: Doomsday
+
+Movies, Avengers: Doomsday
+
+Tue, 22 Dec 2026 04:57:51 GMT
+
+https://www.cbr.com/avengers-doomsday-deadpool-rob-liefeld/
+
+Deadpool creator Rob Liefeld hilariously reacts to Avengers: Doomsday.
+---------
+
+# 10 Greatest Anime Rivalries of All Time, Ranked
+
+Anime
+
+Tue, 22 Dec 2026 04:45:12 GMT
+
+https://www.cbr.com/greatest-anime-rivalries-all-time-ranked-list/
+
+Anime is filled with amazing rivalries, like Naruto vs. Sasuke, that brings out the best in both characters.
+---------
+
+# Netflix’s R-Rated 4-Part Sci-Fi Show Is Bigger Than Black Mirror in Every Possible Way
+
+TV, Black Mirror, Love, Death & Robots, Netflix
+
+Tue, 22 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/netflix-love-death-robots-black-mirror-biggest-rival/
+
+Netflix's four-season sci-fi anthology series, Love, Death & Robots, does everything bigger and better than the beloved Black Mirror.
+---------
+
+# 8 Times Ace The Bat-Hound Saved The Day In Batman Comics
+
+Comics, Batman
+
+Tue, 22 Dec 2026 04:30:12 GMT
+
+https://www.cbr.com/ace-the-bat-hound-saved-the-day-in-batman-comics/
+
+Batman has the best boy in Ace the Bat-Hound.
+---------
+
+# 10 NES Masterpieces That Make the Case for a Perfect 10/10
+
+Games, Nintendo
+
+Tue, 22 Dec 2026 04:15:12 GMT
+
+https://www.cbr.com/best-nes-game-perfect-masterpieces-list/
+
+Not many games are true 10/10s, but NES games like Metroid and Super Mario Bros. 3 are nothing short of perfect.
+---------
+
+# Cyberpunk Officially Brings Night City Tech to Life With New $599 Release
+
+Anime, Cyberpunk 2077, Cyberpunk: Edgerunners, Cyberpunk, merchandise
+
+Tue, 22 Dec 2026 04:10:12 GMT
+
+https://www.cbr.com/cyberpunk-edgerunners-2-luma-cyber-glasses-release/
+
+Cyberpunk 2077 fans can now get closer to Night City than ever before, and all from the comfort of their own homes thanks to a high-tech release.
+---------
+
+# HBO Max Resurrects Sydney Sweeney's Forgotten Blumhouse Horror Movie
+
+Movies, Nocturne, HBO Max
+
+Tue, 22 Dec 2026 03:59:46 GMT
+
+https://www.cbr.com/sydney-sweeney-nocturne-hbo-max-january-2027/
+
+Sydney Sweeney's supernatural psychological horror flick gets a new streaming home.
+---------
+
+# 7 Most Unwatchable Comedy Anime of All Time, Ranked
+
+Anime, Inferno Cop, Keijo!!!!!!!!, Innovation
+
+Tue, 22 Dec 2026 03:45:12 GMT
+
+https://www.cbr.com/most-unwatchable-comedy-anime-all-time-ranked/
+
+Comedy is a genre that's difficult to get right, but anime like Eiken, Ladyspo, and The Irresponsible Galaxy Tylor are truly disappointing disasters.
+---------
+
+# 10 Beloved '90s Arcade Games That Time Forgot
+
+Games, Arcade Games
+
+Tue, 22 Dec 2026 03:30:12 GMT
+
+https://www.cbr.com/best-forgotten-90s-arcade-games-list/
+
+'90s arcade games like The Outfoxies are sadly forgotten today.
+---------
+
+# 36 Years Ago, Charlie Brown Bought His First Girlfriend a Christmas Present
+
+Comics, Peanuts, CSBG, CSBG Advent Calendar
+
+Tue, 22 Dec 2026 03:15:50 GMT
+
+https://www.cbr.com/charlie-brown-first-girlfriend-christmas-present/
+
+Charlie Brown briefly had a girlfriend, and that caused problems when he had to get her a Christmas present in 1990
+---------
+
+# 5 British Detective Shows To Watch if You Love Sherlock Holmes
+
+TV, Mystery, Ludwig, Poirot, The Chelsea Detective
+
+Tue, 22 Dec 2026 05:19:12 GMT
+
+https://collider.com/british-detective-shows-like-sherlock-holmes/
+
+If you’re an avid fan of Sherlock Holmes, British detective shows like Agatha Christie’s Poirot and Ludwig are definitely worth checking out.
+---------
+
+# So, Did J.R.R. Tolkien Actually Hate 'Dune'?
+
+Books and Comics, Books, J.R.R. Tolkien, Dune, Frank Herbert
+
+Tue, 22 Dec 2026 05:14:12 GMT
+
+https://collider.com/jrr-tolkien-frank-herbert-dune-opinion/
+
+When asked about his opinion on Frank Herbert’s sci-fi epic Dune, J.R.R. Tolkien gave an infamous answer that has led fans to speculate for years.
+---------
+
+# ’Die Hard 2’s Most Forgotten Moment Officially Changed the Action Movie Formula
+
+Movie Features, Die Hard 2, Bruce Willis, Renny Harlin, Disney+
+
+Tue, 22 Dec 2026 05:05:12 GMT
+
+https://collider.com/die-hard-2-digital-effects-technique-creation/
+
+Die Hard 2 is more than a beloved action sequel, it was also the first film to use a pioneering digital technology.
+---------
+
+# 10 Greatest Christmas Episodes of '90s Sitcoms, Ranked
+
+TV, Christmas, Sitcom, South Park, Friends
+
+Tue, 22 Dec 2026 04:55:12 GMT
+
+https://collider.com/best-christmas-episodes-90s-sitcoms-ranked/
+
+From Friends to Everybody Loves Raymond, Christmas episodes from '90s sitcoms have come to define the holiday in pop culture, but which is the best?
+---------
+
+# All 6 Episodes of HBO’s Heartbreaking Miniseries Are Perfect From Start to Finish
+
+TV Features, Angels in America, Al Pacino, Emma Thompson, Meryl Streep
+
+Tue, 22 Dec 2026 04:16:12 GMT
+
+https://collider.com/angels-in-america-hbo-miniseries-perfect-start-to-finish/
+
+HBO’s Angels in America portrays the AIDS crisis through powerful performances and a life-affirming story.
+---------
+
+# Ridley Scott's All-Star Sci-Fi Thriller Remains the Best of the Genre 11 Years Later
+
+Movie Features, The Martian, Ridley Scott, Matt Damon, Sci-Fi
+
+Tue, 22 Dec 2026 04:11:12 GMT
+
+https://collider.com/the-martian-ridley-scott-movie-sci-fi-thriller-best-in-genre-streaming/
+
+Ridley Scott has several masterpieces, with this star-studded sci-fi thriller being among the best of his filmography.
+---------
+
+# Johnny Depp’s New Christmas Movie Officially Hits Final Box Office Milestone
+
+Movie News, Johnny Depp, Ebenezer, Box Office, Ti West
+
+Tue, 22 Dec 2026 04:00:12 GMT
+
+https://collider.com/johnny-depp-ebenezer-box-office-150-million/
+
+Johnny Depp’s Ebenezer surpasses its final box office milestone against its reported $38 million budget ahead of its December 29 digital release.
+---------
+
+# Apple TV’s Overlooked 24-Episode Spy Thriller Is the Perfect Weekend Binge
+
+TV Features, Tehran, Apple TV, Thriller, Hugh Laurie
+
+Tue, 22 Dec 2026 03:51:12 GMT
+
+https://collider.com/apple-tv-best-spy-thriller-tehran-weekend-binge/
+
+Apple TV’s Tehran turns its third season into a tense fight for survival, making the overlooked 8-part spy thriller a gripping weekend binge.
+---------
+
+# Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release
+
+Gaming News, Grand Theft Auto 6, PlayStation 5, Xbox Series X/S, Grand Theft Auto
+
+Tue, 22 Dec 2026 03:30:12 GMT
+
+https://collider.com/grand-theft-auto-6-rockstar-sideshow-collectibles-release/
+
+Rockstar Games has announced a new partnership with Sideshow to bring fans an official collection of sixth-scale Grand Theft Auto VI collectibles.
+---------
+
+# HBO’s ‘Harry Potter’ Just Ran Into the One Problem Fans Saw Coming
+
+TV News, Harry Potter, HBO, HBO Max
+
+Tue, 22 Dec 2026 03:00:22 GMT
+
+https://collider.com/harry-potter-hbo-episode-1-reshoots-dominic-mclaughlin-growth-spurt/
+
+HBO reportedly had to reshoot an entire scene from the first episode of Harry Potter and the Philosopher’s Stone after Dominic McLaughlin hit a spurt.
+---------
+
+# 'The Conjuring' Spin-Off Officially Sets Major New Release Ahead of 2027 Sequel
+
+DVD, Blu-ray Release Dates, Curse of La Llorona
+
+Tue, 22 Dec 2026 04:44:00 GMT
+
+https://movieweb.com/curse-of-la-llorona-bluray-release/
+
+This hidden gem grossed over $123 million worldwide on a budget of just $9 million.
+---------
+
+# 7 ‘Avengers: Doomsday’ Fan Theories That Were Wrong (& 2 That Were Right)
+
+Movie Lists, Avengers: Doomsday, Superhero, Marvel Cinematic Universe
+
+Tue, 22 Dec 2026 04:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-theories-wrong-right/
+
+The MCU movie debunked outlandish theories about Doctor Doom, along with more likely ones.
+---------
+
 # 7 Marvel Heroes Who Became Literal Gods In Their Final Comic Forms
 
 Comics, Marvel
