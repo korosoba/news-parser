@@ -1,3 +1,443 @@
+# 7 Marvel Heroes Who Became Literal Gods In Their Final Comic Forms
+
+Comics, Marvel
+
+Tue, 22 Dec 2026 00:51:54 GMT
+
+https://screenrant.com/marvel-heroes-literal-gods/
+
+From mortal geniuses to Omega-level mutants, these 7 Marvel Comics heroes broke power scaling by reaching literal godhood.
+---------
+
+# Star Wars Is Officially Revisiting The Clone Wars With A New Anakin Skywalker Adventure
+
+Streaming TV, Ahsoka, Star Wars
+
+Tue, 22 Dec 2026 00:30:19 GMT
+
+https://screenrant.com/star-wars-clone-wars-return-anakin-skywalker-ahsoka-season-2/
+
+The Clone Wars is returning to Star Wars nearly seven years after it ended, but it may be the last time Disney and Lucasfilm use it for a while.
+---------
+
+# 5 Best New Paramount+ Series To Binge-Watch This Week (December 21–25, 2026)
+
+Streaming TV, Paramount Plus, What to Watch on Paramount+
+
+Tue, 22 Dec 2026 00:30:19 GMT
+
+https://screenrant.com/best-new-paramount-plus-series-binge-watch-week-december-21-25-2026/
+
+Paramount+'s best new shows to binge this week, December 21–25, 2026: Frisco King, Dexter: Resurrection, Tulsa King, The Righteous Gemstones & Bookie.
+---------
+
+# Why Netflix’s Narnia: The Magician’s Nephew Is Set In The 1950s Clarified By Production Designer
+
+Movies, Narnia: The Magician's Nephew, The Chronicles of Narnia
+
+Tue, 22 Dec 2026 00:04:20 GMT
+
+https://screenrant.com/netflix-narnia-magicians-nephew-1950s-setting-james-chinlund-explained/
+
+One of the biggest changes that Netflix's Narnia: The Magician's Nephew makes to the source material is clarified by the movie's production designer.
+---------
+
+# PlayStation Plus Gamers Can Grab A Free 85-Hour Square Enix Masterpiece Now
+
+Gaming, PlayStation Plus, Triple-A Games, Final Fantasy 7 Remake, PC
+
+Tue, 22 Dec 2026 00:01:19 GMT
+
+https://screenrant.com/playstation-plus-free-85-hour-square-enix-jrpg/
+
+One of the best games of this decade, an 85-hour Square Enix masterpiece, is available for free to members subscribed to PlayStation Plus.
+---------
+
+# 8 Best Fantasy Movie Endings In Cinema History, Ranked
+
+Movies, Harry Potter and the Deathly Hallows - Part 2, Stardust, The Wizard of Oz, Star Wars: Episode V - The Empire Strikes Back, The Lord of the Rings: The Return of the King, Beauty and the Beast, Shrek, The Princess Bride
+
+Tue, 22 Dec 2026 00:01:19 GMT
+
+https://screenrant.com/best-fantasy-movie-endings-ranked/
+
+Fantasy movies can tell whimsical stories in a style that no other genre can, and these films have brilliant endings we still talk about years later.
+---------
+
+# We Know Exactly Who Should Play Strahd In Netflix's Live-Action Dungeons & Dragons Series
+
+Streaming TV, Dungeons & Dragons
+
+Tue, 22 Dec 2026 00:01:19 GMT
+
+https://screenrant.com/ravenloft-netflix-series-dungeons-and-dragons-strahd-lee-pace-perfect-actor/
+
+Netflix's Dungeons & Dragons TV series must get the live-action casting right, and one actor would be the perfect choice for Ravenloft's Strahd.
+---------
+
+# HBO Max Releasing Two Versions Of The Pitt Season 3 Next Month
+
+TV, The Pitt, The Pitt - Season 3
+
+Mon, 21 Dec 2026 23:43:52 GMT
+
+https://screenrant.com/hbo-max-the-pitt-season-3-asl-version-release-confirmed/
+
+HBO Max will be releasing two versions of The Pitt season 3 next month when the Emmy-winning medical drama returns on January 7, 2027.
+---------
+
+# HBO Max's New R-Rated Batman Movie Is So Good, It Already Has A Sequel (& A 3rd Movie Is Coming)
+
+Movies, Batman, Batman: Knightfall Part 1: Knightfall, DC Universe
+
+Mon, 21 Dec 2026 23:37:56 GMT
+
+https://screenrant.com/batman-knightfall-movie-hbo-max-sequel-trilogy/
+
+HBO Max's new R-rated Batman movie starts a franchise, and it is so good that a sequel is already upon us, with another DC film on the way.
+---------
+
+# 8 Harsh Realities Of Rewatching Stranger Things' Final Season, 1 Year Later
+
+Classic TV, Stranger Things
+
+Mon, 21 Dec 2026 23:30:19 GMT
+
+https://screenrant.com/stranger-things-final-season-rewatch-harsh-realities/
+
+Stranger Things ended with a divisive fifth season in December 2025, and revisiting it a year later brings to light some harsh realities
+---------
+
+# Marvel U-Turns on Avengers: Doomsday's Controversial Post-Credits Scene Release Strategy
+
+Movies, Avengers: Doomsday
+
+Tue, 22 Dec 2026 00:45:26 GMT
+
+https://www.cbr.com/avengers-doomsday-post-credits-scene-restored/
+
+Marvel's release strategy for Avengers: Doomsday had angry filmgoers demanding refunds in theaters.
+---------
+
+# 10 Weakest Ninja Villages in Naruto, Ranked
+
+Anime, Naruto
+
+Tue, 22 Dec 2026 00:00:12 GMT
+
+https://www.cbr.com/weakest-ninja-villages-in-naruto-ranked-list/
+
+The most powerful ninja villages in Naruto are a force to be reckoned with, and the weakest villages, like Hidden Rain Village, don't measure up.
+---------
+
+# Prime Video's John Wick Meets Kill Bill Action Thriller Quietly Becomes a Global Hit
+
+Movies, Agent Zero, Prime Video, Action
+
+Tue, 22 Dec 2026 00:00:12 GMT
+
+https://www.cbr.com/prime-video-badh-agent-zero-streaming-success-december-2026/
+
+The action thriller is climbing the global streaming charts.
+---------
+
+# Animal Crossing Reveals New 8-Piece Collection Coming January 25
+
+Games, Animal Crossing: New Horizons
+
+Mon, 21 Dec 2026 23:45:12 GMT
+
+https://www.cbr.com/animal-crossing-reveals-new-8-piece-collection-coming-january-25/
+
+Animal Crossing is back with an adorable collection that fans of the cozy franchise are going to adore, and it's coming out on January 25, 2027.
+---------
+
+# Richard Portnow, The Sopranos Actor, Dies at 79
+
+TV, The Sopranos, obituary
+
+Mon, 21 Dec 2026 23:43:56 GMT
+
+https://www.cbr.com/richard-portnow-dead/
+
+Actor Richard Portnow, known in part for his role on HBO's The Sopranos, has died by suicide.
+---------
+
+# Dragon Ball Z Officially Reveals Akira Toriyama's Unused Designs for Cell's Transformations
+
+Anime, Dragon Ball
+
+Mon, 21 Dec 2026 23:35:12 GMT
+
+https://www.cbr.com/dragon-ball-akira-toriyama-unused-cell-design-reveal/
+
+Dragon Ball fans just got a glimpse at the late, great Akira Toriyama's original designs for one of the franchise's most iconic villains.
+---------
+
+# All 6 Lightsaber Duels Between Luke Skywalker and Darth Vader, Ranked
+
+Movies, Star Wars
+
+Mon, 21 Dec 2026 23:30:12 GMT
+
+https://www.cbr.com/every-luke-skywalker-darth-vader-fight-ranked-list/
+
+Star Wars' most famous hero and villain battled more frequently than fans of the franchise may realize.
+---------
+
+# 10 Anime Series Based on Manga That Are 10/10, No Notes
+
+Anime, JoJo's Bizarre Adventure, Gintama, Innovation
+
+Mon, 21 Dec 2026 23:15:12 GMT
+
+https://www.cbr.com/best-anime-series-based-on-manga/
+
+Anime series like Gintama and Monster elevate their original manga stories to a whole new level.
+---------
+
+# Forget Landman, Billy Bob Thornton's 4-Season Legal Drama Just Quietly Landed on Netflix
+
+TV, Landman, Goliath, Netflix
+
+Mon, 21 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/billy-bob-thornton-goliath-legal-drama-netflix-release-december-2026/
+
+The legal drama was a hit with critics and audiences.
+---------
+
+# Star Trek Has the Solution to Skydance's Movie Budget Problem
+
+Movies, Star Trek
+
+Mon, 21 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/star-trek-fix-skydance-movie-budget-problem/
+
+CEO David Ellison recently spoke about overly expensive movie budgets, and it's a problem Star Trek solved over 40 years ago and continues to fix.
+---------
+
+# Idris Elba’s New Netflix Movie Officially Arrives the Day After Christmas
+
+TV News, Idris Elba, Netflix, King Charles III, documentary
+
+Tue, 22 Dec 2026 00:30:12 GMT
+
+https://collider.com/idris-elba-the-trust-netflix-release-date-december-2026/
+
+Idris Elba is heading back to Netflix the day after Christmas with The Trust, a new documentary celebrating the 50th anniversary of Charles' charity.
+---------
+
+# ‘The Sopranos’ Actor Richard Portnow Dead at 79
+
+TV News, The Sopranos, Kindergarten Cop, HBO, HBO Max
+
+Tue, 22 Dec 2026 00:11:25 GMT
+
+https://collider.com/richard-portnow-the-sopranos-obituary/
+
+The veteran actor also appeared in ‘Sister Act’ and ‘Kindergarten Cop.’
+---------
+
+# Star Wars Officially Celebrates 50th Anniversary With 2 New George Lucas Releases
+
+Movie News, George Lucas, Star Wars, Funko, Toys
+
+Tue, 22 Dec 2026 00:00:12 GMT
+
+https://collider.com/star-wars-george-lucas-50th-anniversary-action-figure-hasbro/
+
+George Lucas is returning to the Star Wars franchise as Hasbro celebrates the 50th anniversary of the original movie with two new action figures.
+---------
+
+# Chris Pine’s First Rom-Com in 15 Years Officially Loses 2027 Release Date
+
+Movie News, Emma Stone, Chris Pine, Romance, Comedy
+
+Tue, 22 Dec 2026 00:00:12 GMT
+
+https://collider.com/chris-pine-rom-com-the-catch-release-date-removed-2027/
+
+Universal has removed Emma Stone and Chris Pine's new romantic comedy The Catch from its 2027 release calendar, with a major sequel taking its place.
+---------
+
+# Forget ‘Mare of Easttown,’ Netflix’s 2-Season Psychological Thriller Is Your Next Binge
+
+TV Features, The Accident, Mare of Easttown, Netflix, Thriller
+
+Mon, 21 Dec 2026 23:52:12 GMT
+
+https://collider.com/netflix-the-accident-psychological-thriller-mare-of-easttown/
+
+Netflix's thriller The Accident tells the story of a birthday party gone very wrong in a small town, making everyone question everything.
+---------
+
+# 3 Best Movies on Prime Video This Week (Dec 21-25)
+
+Movie, Elf, Casino Royale, Prime Video, Carol
+
+Mon, 21 Dec 2026 23:43:12 GMT
+
+https://collider.com/best-movies-prime-video-week-december-21-2026/
+
+Elf, Casino Royale, and Carol make up our list of the best Prime Video movies to watch this week.
+---------
+
+# CBS’ ‘Sheriff Country’ Officially Introduces a Major New Character Ahead of Its Next Spin-Off
+
+TV News, Sheriff Country, Fire Country, CBS
+
+Mon, 21 Dec 2026 23:30:12 GMT
+
+https://collider.com/sheriff-country-season-2-midseason-premiere-edgewater-medical-noah-reid/
+
+Sheriff Country's Season 2 midseason premiere will introduce Noah Reid as Dr. Hud Henshaw ahead of his own Fire Country spin-off, Edgewater Medical.
+---------
+
+# ‘Boston Blue’ Sets ‘CSI’ Icon Return To Conclude 3-Part Event
+
+TV News, Boston Blue, Blue Bloods, CSI, Marg Helgenberger
+
+Mon, 21 Dec 2026 23:00:12 GMT
+
+https://collider.com/boston-blue-season-2-marg-helgenberger-return-january-2027/
+
+CSI star Marg Helgenberger is returning to Boston Blue when the Blue Bloods spin-off concludes its three-episode event in January 2027.
+---------
+
+# We Officially Ranked the 25 Best Video Games of All Time
+
+Gaming, Grand Theft Auto 6, Resident Evil 4, The Last of Us, The Legend of Zelda: Breath of the Wild
+
+Mon, 21 Dec 2026 22:53:12 GMT
+
+https://collider.com/best-video-games-all-time/
+
+The best video games of all time include classics like The Elder Scrolls V: Skyrim, Resident Evil 4, and The Legend of Zelda: Breath of the Wild.
+---------
+
+# Win Tickets to Our Early Screening of Netflix's 'The Take' With Screenwriter Q&A
+
+Exclusives, Screening, The Take, Simon Kinberg, Robert Pattinson
+
+Mon, 21 Dec 2026 22:38:06 GMT
+
+https://collider.com/the-take-netflix-screening-simon-kinberg-q-and-a/
+
+Details on how to enter for your chance to win tickets to our early screening of Netflix's The Take and a Q&amp;A and signing with the screenwriter.
+---------
+
+# Daniel Radcliffe Officially Sets the Record Straight About ‘Harry Potter’ Sequel Return
+
+Movie News, Daniel Radcliffe, Harry Potter, Tom Felton
+
+Tue, 22 Dec 2026 00:44:20 GMT
+
+https://movieweb.com/harry-potter-cursed-child-daniel-radcliffe-response/
+
+The original 'Harry Potter' actor certainly did not stutter.
+---------
+
+# Netflix Officially Brings Tom Cruise's 170-Minute Action Thriller Flop Back to Life on Streaming
+
+Movie News, Netflix, Mission: Impossible - The Final Reckoning, Action, Thriller, Hot on Streaming
+
+Tue, 22 Dec 2026 00:01:17 GMT
+
+https://movieweb.com/mission-impossible-final-reckoning-stream-netflix-december-2026/
+
+Even after grossing nearly 600 million, the film was somehow considered a box office flop.
+---------
+
+# Marvel Changes Course on 'Avengers: Doomsday' Post-Credits Decision
+
+Movie News, Avengers: Doomsday, Action, Adventure, Drama, Fantasy
+
+Mon, 21 Dec 2026 23:59:09 GMT
+
+https://movieweb.com/avengers-doomsday-post-credit-scene-infinity-vision-change/
+
+Marvel Studios' choice to make the post-credits scene from 'Avengers: Doomsday' exclusive to Infinity Vision did not sit well with many viewers.
+---------
+
+# Netflix's Wild New "Don't Breathe Meets 1917" World War II Thriller Gets Tense First Look
+
+Movie News, Netflix, Play Dead, Noah Jupe, War
+
+Mon, 21 Dec 2026 23:17:59 GMT
+
+https://movieweb.com/play-dead-thriller-netflix-first-look/
+
+Finally, a war movie premise that's never been done before.
+---------
+
+# Liam Neeson Officially Addresses Fate of ‘Taken’ Franchise Over 10 Years Later
+
+Movie News
+
+Mon, 21 Dec 2026 23:17:16 GMT
+
+https://movieweb.com/taken-four-liam-neeson/
+
+Could a fourth film be on the horizon?
+---------
+
+# Clive Owen’s 95-Minute WWII Thriller Drops New Look 1 Month Before Release
+
+Movie News, The Night of Broken Glass, Clive Owen, History, Thriller
+
+Mon, 21 Dec 2026 23:12:47 GMT
+
+https://movieweb.com/the-night-of-broken-glass-new-images/
+
+Clive Owen's upcoming historical thriller unveils new images ahead of its January debut.
+---------
+
+# The Real Reason Why ‘Dune 3’ Doesn’t Have a Post-Credit Scene
+
+Features, Dune: Part Three, Sci-Fi
+
+Mon, 21 Dec 2026 23:00:17 GMT
+
+https://movieweb.com/dune-post-credit-scene-no-sequels/
+
+Don't stick around in theaters. It's over when it's over.
+---------
+
+# James McAvoy's 3-Episode Dune Series Beats Denis Villeneuve at His Own Game
+
+Features, Dune: Part Three, Children of Dune, Sci-Fi, James McAvoy
+
+Mon, 21 Dec 2026 23:00:17 GMT
+
+https://movieweb.com/children-of-dune-denis-villeneuve-comparison/
+
+This underrated sci-fi miniseries embraces Frank Herbert's most ambitious concepts.
+---------
+
+# New 90-Minute "Iron Man Meets Yellowstone" Action Thriller Officially Sets New Release
+
+Movie News, Ghost Soldier, Action, Thriller, Blu-ray
+
+Mon, 21 Dec 2026 22:31:18 GMT
+
+https://movieweb.com/ghost-soldier-blu-ray-release/
+
+It has already been hailed as one of the year's best, earning rave reviews from audiences and a standout Rotten Tomatoes score.
+---------
+
+# Ben Affleck Addresses AI Backlash Over Netflix Action Thriller With 29% RT Score
+
+Movie News, Ben Affleck, Animals, Netflix
+
+Mon, 21 Dec 2026 22:12:02 GMT
+
+https://movieweb.com/ben-affleck-ai-backlash-animals/
+
+The director says that his lawyers originally told him to "take all the AI out".
+---------
+
 # Johnny Depp’s Scrooge Movie Removed From 903 Theaters In Week 6
 
 Movies, Box Office, Ebenezer
