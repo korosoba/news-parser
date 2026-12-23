@@ -1,3 +1,443 @@
+# Yellowstone Is Officially Starting A New Dutton Era With Missing Character’s 2027 Return
+
+TV, Marshals, Marshals - Season 2, Yellowstone
+
+Wed, 23 Dec 2026 20:19:23 GMT
+
+https://screenrant.com/yellowstone-marshals-season-2-new-dutton-era-jimmy-return-tate-rodeo/
+
+A fan-favorite Yellowstone character is on the verge of returning in 2027, and new images confirm that they'll be helping start a new Dutton era.
+---------
+
+# Ryan Reynolds’ New Adventure Movie Suffers Major Release Setback
+
+Movies, Animal Friends, Ryan Reynolds
+
+Wed, 23 Dec 2026 20:19:06 GMT
+
+https://screenrant.com/ryan-reynolds-animal-friends-release-pull-by-warner-bros/
+
+Warner Bros.' new adventure comedy film starring Ryan Reynolds has unfortunately faced another major setback after two years in development.
+---------
+
+# Aaron Taylor-Johnson & Robert Eggers’ New Gothic Horror Werwulf Sets All-Time Rotten Tomatoes Record
+
+Movies, Werwulf, Aaron Taylor-Johnson, Robert Eggers
+
+Wed, 23 Dec 2026 20:14:45 GMT
+
+https://screenrant.com/aaron-taylor-johnson-werwulf-movie-rotten-tomatoes-score-robert-eggers-record/
+
+Aaron Taylor-Johnson reunites with Robert Eggers on his new Gothic horror, Werwulf, which has now set an all-time record on Rotten Tomatoes.
+---------
+
+# GTA 6's Ending Officially Explained By Rockstar Games
+
+Gaming, Grand Theft Auto 6, PC
+
+Wed, 23 Dec 2026 20:00:18 GMT
+
+https://screenrant.com/gta-6-ending-explained-rockstar-games/
+
+For anyone who walked away from GTA 6 with lingering questions, the developer's perspective might change how you feel about the final chapter.
+---------
+
+# The Lord of the Rings Trailer Hides a 17-Year Mystery
+
+TV, Originals, The Lord of the Rings: The Hunt for Gollum
+
+Wed, 23 Dec 2026 20:00:18 GMT
+
+https://screenrant.com/video/the-lord-of-the-rings-trailer-hides-a-17-year-mystery/
+
+The first teaser for the new Lord of the Rings movie may finally shed light on one of the most fascinating gaps in Peter Jackson’s original trilogy.What exactly was Gandalf doing during the 17 years Frodo possessed the One Ring, and how does Aragorn’s search for Gollum fit into the larger history of Middle-earth?
+---------
+
+# 10 Scariest Stephen King Books of All Time
+
+Books, Horror, Stephen King, IT, The Shining, Misery, Salem's Lot
+
+Wed, 23 Dec 2026 20:00:18 GMT
+
+https://screenrant.com/scariest-stephen-king-books/
+
+Explore Stephen King’s scariest books, from Carrie and The Shining to Pet Sematary and It.
+---------
+
+# Robert Pattinson’s Bond Girl Rumors Addressed By Fan-Favorite GOT Star
+
+Movies, James Bond, Game Of Thrones, Sophie Turner
+
+Wed, 23 Dec 2026 19:58:50 GMT
+
+https://screenrant.com/robert-pattinson-james-bond-girl-rumors-sophie-turner-response/
+
+Robert Pattinson is officially the new James Bond, but Bond girl casting remains unconfirmed. A fan-favorite GOT star has now addressed the rumors.
+---------
+
+# Every Robert Eggers Movie Ranked Worst To Best (Including Nosferatu)
+
+Movies, Nosferatu, Robert Eggers
+
+Wed, 23 Dec 2026 19:30:46 GMT
+
+https://screenrant.com/robert-eggers-movies-ranked-worst-best/
+
+Every frame of Robert Eggers' fourth feature film, Werwulf, drips with gothic horror dread, but how does it compare to his other period films?
+---------
+
+# Avengers: Secret Wars Replaces Both Doctor Strange & Reed Richards
+
+Movies, Avengers: Secret Wars, The Avengers, Marvel Cinematic Universe
+
+Wed, 23 Dec 2026 19:30:19 GMT
+
+https://screenrant.com/avengers-secret-wars-doctor-strange-reed-richards-replacements-doomsday/
+
+Avengers: Secret Wars is set to feature Doctor Strange and Reed Richards replacements after how Avengers: Doomsday ended, with major MCU characters.
+---------
+
+# Crunchyroll’s Biggest Ninja Anime Of 2027 Is Officially 2 Weeks Away, And Its New Trailer Is Stunning
+
+Anime, Sekiro: No Defeat
+
+Wed, 23 Dec 2026 19:04:44 GMT
+
+https://screenrant.com/sekiro-no-defeat-crunchyroll-biggest-ninja-anime-release-date/
+
+Qzil.la's new anime adapting 2019's Game of the Year winner is only two weeks away.
+---------
+
+# Naruto Officially Brings Back Jiraiya for a Brand-New Adventure in Stunning New Trailer
+
+Anime, Naruto
+
+Wed, 23 Dec 2026 20:20:12 GMT
+
+https://www.cbr.com/naruto-mobile-jiraiya-yokai-tales-release/
+
+Jiraiya takes up the role of an exiled Sea Deity in Naruto franchise’s latest release.
+---------
+
+# Netflix's Hit Crime Drama Loses 4 Stars Following Season 2 Budget Cuts
+
+TV, Nemesis, Netflix, Crime
+
+Wed, 23 Dec 2026 20:05:14 GMT
+
+https://www.cbr.com/netflix-crime-drama-nemesis-loses-4-stars-following-season-2-budget-cuts/
+
+Despite its streaming success, Nemesis' Season 2 budget has been reduced.
+---------
+
+# 40 Years Later, The Legend of Zelda Movie Turns Ganondorf Into a Hero
+
+Movies, The Legend of Zelda
+
+Wed, 23 Dec 2026 20:00:12 GMT
+
+https://www.cbr.com/zelda-movie-ganondorf-hero-villain-change/
+
+40 years after Ganon first appeared as Zelda’s original final villain, the live-action movie is turning him into a heroic ally for Link and Zelda.
+---------
+
+# 6 Best Brawls Across the Yellowstone Universe
+
+TV, Yellowstone, Marshals, Dutton Ranch
+
+Wed, 23 Dec 2026 20:00:12 GMT
+
+https://www.cbr.com/best-fights-yellowstone-universe-list/
+
+The Yellowstone franchise has seen many fistfights, but these brawls stand out as the best.
+---------
+
+# 70 Years Ago, Charlie Brown Deals With Receiving No Christmas Cards At All
+
+Comics, CSBG, CSBG Advent Calendar, Peanuts
+
+Wed, 23 Dec 2026 19:57:33 GMT
+
+https://www.cbr.com/peanuts-charlie-brown-no-christmas-cards/
+
+Charlie Brown keeps trying his best in the world, but it is sad that even at Christmas, he doesn't see the proper response to his trying
+---------
+
+# 5 Isekai Anime of the 2020s That Are Nearly Perfect and Overlooked
+
+Anime, Isekai, Fantasy, Innovation
+
+Wed, 23 Dec 2026 19:45:11 GMT
+
+https://www.cbr.com/2020s-isekai-anime-nearly-perfect-overlooked/
+
+With so many focused on the most popular isekai, it can be easy to lose sight of some true classics.
+---------
+
+# Clint Eastwood's 8-Part Western Throwback Is Still 100% Untouchable 67 Years Later
+
+TV, Rawhide, Clint Eastwood, Western
+
+Wed, 23 Dec 2026 19:31:54 GMT
+
+https://www.cbr.com/rawhide-clint-eastwood-reappraisal/
+
+CBS's Rawhide is a unique, must-watch classic Western series that launched Clint Eastwood's decade-spanning career.
+---------
+
+# Solo Leveling: Ragnarok Season 3 Officially Drops New Movie Crossover
+
+Anime, Solo Leveling
+
+Wed, 23 Dec 2026 19:30:12 GMT
+
+https://www.cbr.com/solo-leveling-ragnarok-episode-78-recap-architect/
+
+Solo Leveling: Ragnarok's latest webtoon episode introduces a surprising crossover villain with the upcoming Solo Leveling: Beyond the System movie.
+---------
+
+# Indiana Jones Return to Comics as Daredevil Turns #700 in Marvel's Official March 2027 Solicitations
+
+Comics, Marvel Comics, solicitations
+
+Wed, 23 Dec 2026 19:03:03 GMT
+
+https://www.cbr.com/marvel-march-2027-solicitations-indiana-jones-hulk-daredevil-700/
+
+Indiana Jones is getting his own series, and Daredevil is hitting #700, as part of Marvel's March 2027 solicitations
+---------
+
+# DC Gives This Beloved Teen Titans Hero a Stunning New Look
+
+Comics, DC Comics
+
+Wed, 23 Dec 2026 19:00:12 GMT
+
+https://www.cbr.com/starfire-1-new-character-design-revealed/
+
+One of the most popular members of the Teen Titans will soon receive a redesigned comic appearance in a 2027 release.
+---------
+
+# Dungeon Crawler Carl’s Matt Dinniman Officially Recommends 5 Books Every Fan Should Read
+
+Books and Comics, Books, Fantasy, Dungeon Crawler Carl, Matt Dinniman
+
+Wed, 23 Dec 2026 20:19:12 GMT
+
+https://collider.com/matt-dinniman-recommended-books-dungeon-crawler-carl-fans-2026-holidays/
+
+Dungeon Crawler Carl's Matt Dinniman is exclusively suggesting the books Collider's fans should read next, like Empire of the Vampire and Orconomics.
+---------
+
+# HBO Max’s 6-Part Political Satire Makes ‘Succession’ Feel Small
+
+TV Features, The Regime, HBO Max, Series, Succession
+
+Wed, 23 Dec 2026 19:20:12 GMT
+
+https://collider.com/the-regime-hbo-kate-winslet-political-satire-succession/
+
+Kate Winslet stars in HBO's six-part political satire The Regime, a darkly comic Succession alternative about power, paranoia, and corruption.
+---------
+
+# 10 Years Later, Tom Hiddleston's 2-Part Spy Thriller Is Still a Masterpiece
+
+TV Features, The Night Manager, Tom Hiddleston, Thriller, Hugh Laurie
+
+Wed, 23 Dec 2026 19:11:12 GMT
+
+https://collider.com/tom-hiddleston-spy-thriller-masterpiece-night-manager-prime-video/
+
+From top-notch performances to excellent twists, Tom Hiddleston's spy thriller series The Night Manager continues to age like fine wine.
+---------
+
+# HBO’s ‘Harry Potter’ Showrunner Addresses J.K. Rowling Controversy With a Very Clear Message
+
+TV News, Harry Potter, Mark Mylod, John Lithgow
+
+Wed, 23 Dec 2026 19:00:12 GMT
+
+https://collider.com/hbo-harry-potter-francesca-gardiner-jk-rowling/
+
+HBO’s Harry Potter creators exclusively discuss J.K. Rowling’s controversy, the importance of belonging, and preserving the heart of her books.
+---------
+
+# 7 Best Books Based on Ancient Greek Mythology for Readers Who Loved 'Circe'
+
+TV, Books, Margaret Atwood, Fantasy, Romance
+
+Wed, 23 Dec 2026 18:47:12 GMT
+
+https://collider.com/best-greek-mythology-books-like-circe/
+
+A popular subgenre of fiction is retelling Greek myths from a different perspective, with novels like Circe and Ariadne leading the trend.
+---------
+
+# Every Harry Potter Movie, Ranked Once and For All
+
+Movie, Harry Potter, Movies, Daniel Radcliffe
+
+Wed, 23 Dec 2026 18:41:12 GMT
+
+https://collider.com/harry-potter-movies-ranked-list/
+
+We've officially ranked all Harry Potter movies, from The Half-Blood Prince to The Prisoner of Azkaban.
+---------
+
+# ‘Avengers: Doomsday’ and ‘Dune: Part 3’ Officially Break a 100-Year-Old Cinema Record
+
+Movie News, Avengers: Doomsday, Dune: Part Three, AMC, IMAX
+
+Wed, 23 Dec 2026 18:30:12 GMT
+
+https://collider.com/avengers-doomsday-dune-part-three-amc-theatres-record/
+
+The arrivals of Marvel's Avengers: Doomsday and Denis Villeneuve's Dune: Part Three have given AMC Theatres the biggest weekend in its 106-year life.
+---------
+
+# Prime Video’s ‘The Passion of the Christ’ Replacement Is a Christmas Streaming Sensation
+
+TV News, The Chosen, The Chosen: The Three Kings, Dallas Jenkins, Prime Video
+
+Wed, 23 Dec 2026 18:15:12 GMT
+
+https://collider.com/the-chosen-season-6-prime-video-streaming-success-december-2026/
+
+Jonathan Roumie's hit biblical drama The Chosen is climbing back up Prime Video's streaming charts just days before Christmas.
+---------
+
+# ‘Heated Rivalry’ Finally Returns in First Official Look at Season 2
+
+TV News, Heated Rivalry, HBO Max, Hudson Williams, Connor Storrie
+
+Wed, 23 Dec 2026 18:10:21 GMT
+
+https://collider.com/heated-rivalry-season-2-first-look/
+
+We finally have our first look at Heated Rivalry Season 2, which reunites Shane and Ilya as their already fiery romance heats up.
+---------
+
+# Aaron Taylor-Johnson Reveals Robert Eggers’ Chilling Warning About ‘Werwulf’
+
+Movie News, Werwulf, Robert Eggers, Josh Safdie, Aaron Taylor-Johnson
+
+Wed, 23 Dec 2026 18:00:12 GMT
+
+https://collider.com/robert-eggers-werwulf-darkest-horror-movie/
+
+In an exclusive conversation preview, Aaron Taylor-Johnson reveals why Robert Eggers described Werwulf as his darkest script yet.
+---------
+
+# Russo Bros Officially Address 'Avengers: Doomsday's Negative Reviews After Record-Breaking Debut
+
+Movie News, Avengers: Doomsday, Superhero, Action, Joe Russo, Anthony Russo
+
+Wed, 23 Dec 2026 19:35:23 GMT
+
+https://movieweb.com/avengers-doomsday-negative-reviews-russo-brothers/
+
+Despite breaking box office records, 'Avengers: Doomsday' has garnered a lot of negative reactions.
+---------
+
+# 8 Masterpiece Clint Eastwood Movies That Have Aged Like Fine Wine
+
+Features, Clint Eastwood, Western
+
+Wed, 23 Dec 2026 19:00:17 GMT
+
+https://movieweb.com/clint-eastwood-best-movies-hold-up/
+
+Clint Eastwood is responsible for all-time classics across several genres, and many of them still hold up as well today as they did upon release.
+---------
+
+# 9 Years Later, HBO's New Star Trek Series Risks Repeating the Franchise's Second-Biggest Modern Era Flop
+
+Features, Star Trek, HBO Max, Star Trek: Discovery, Sci-Fi
+
+Wed, 23 Dec 2026 19:00:17 GMT
+
+https://movieweb.com/star-trek-hbo-series-discovery-repeat/
+
+Gritty Star Trek could be good if past mistakes are learned from.
+---------
+
+# HBO Max’s ‘Heated Rivalry’ Season 2 Gets First Look Ahead of 2027 Return
+
+TV News, Heated Rivalry, Romance
+
+Wed, 23 Dec 2026 18:27:36 GMT
+
+https://movieweb.com/heated-rivalry-season-2-first-look/
+
+Shane and Ilya are growing up in new photos of the show's highly anticipated Season 2.
+---------
+
+# James Gunn's Near-Perfect Adventure Movie Is Officially a #1 Streaming Hit After Being Canceled
+
+Movie News, Coyote Vs. Acme, Hot on Streaming, James Gunn, Adventure, Looney Tunes, Animation
+
+Wed, 23 Dec 2026 18:01:17 GMT
+
+https://movieweb.com/coyote-vs-acme-james-gunn-streaming-hit-december-2026/
+
+Despite a difficult year, James Gunn is ending 2026 on a high note thanks to a film Warner Bros. once deemed a tax write-off.
+---------
+
+# The Simpsons: Best Christmas Episodes, Ranked
+
+TV Lists, The Simpsons
+
+Wed, 23 Dec 2026 18:01:17 GMT
+
+https://movieweb.com/the-simpsons-best-christmas-episodes-ranked/
+
+Springfield's holidays rarely go to plan, and these episodes mix the show's sharp satire with genuine holiday heart across four decades.
+---------
+
+# 'Avengers: Doomsday' Directors Confirm Fate of Patrick Stewart's Professor X After Major Cliffhanger
+
+Movie News, Avengers: Doomsday, Patrick Stewart, Joe Russo, Anthony Russo, Action, Adventure, Drama, Fantasy, Superhero
+
+Wed, 23 Dec 2026 17:04:02 GMT
+
+https://movieweb.com/avengers-doomsday-patrick-stewart-professor-x-fate/
+
+The late Sir Patrick Stewart delivered one last portrayal of Professor X in 'Avengers: Doomsday,' as the film's directors celebrate his finale.
+---------
+
+# 'Avengers: Doomsday' Creates a Franchise-Wide Marvel Problem Worse Than the Blip
+
+Features, Avengers: Doomsday, Avengers: Infinity War, Marvel Cinematic Universe, Superhero
+
+Wed, 23 Dec 2026 17:00:18 GMT
+
+https://movieweb.com/avengers-doomsday-another-blip-problem/
+
+It'll take more than the Infinity Gauntlet to fix this one.
+---------
+
+# Epic 'Avengers: Secret Wars' Runtime Confirmed by Russo Bros After 'Doomsday' Backlash
+
+Movie News, Avengers: Secret Wars, Action, Avengers: Doomsday
+
+Wed, 23 Dec 2026 16:35:44 GMT
+
+https://movieweb.com/avengers-secret-wars-runtime/
+
+As 'Avengers: Doomsday' faces criticism for muddled editing and removed scenes, the Russos confirm that 'Secret Wars' is going have an epic runtime.
+---------
+
+# Robert Eggers' 'Werwulf' Debuts Howling Rotten Tomatoes Score
+
+Movie News, Werwulf, Robert Eggers, Horror, Fantasy, Thriller
+
+Wed, 23 Dec 2026 16:19:18 GMT
+
+https://movieweb.com/werwulf-rotten-tomatoes-score/
+
+Following his efforts on 'Nosferatu' and 'The Northman,' Robert Eggers seems to have delivered another winner with his latest movie.
+---------
+
 # Avengers: Doomsday Extended Cut Plans Addressed By Joe Russo Amid Deleted Scene Confirmations
 
 Movies, Avengers: Doomsday, The Avengers, Marvel Cinematic Universe, Joe Russo
