@@ -1,3 +1,410 @@
+# Prime Video’s Reboot Of Iconic 37-Year-Old Series Is Officially Returning For Season 2
+
+TV, American Gladiators
+
+Wed, 23 Dec 2026 00:26:44 GMT
+
+https://screenrant.com/prime-video-american-gladiators-season-2-renewed/
+
+Earlier this year, Prime Video launched a reboot of a long-running series that premiered in 1989. Now the streamer has announced a second season.
+---------
+
+# All 9 DC Heroes & Villains Confirmed For Man Of Tomorrow, Ranked By Power
+
+Movies, Man of Tomorrow, Superman, DC Universe
+
+Wed, 23 Dec 2026 00:25:19 GMT
+
+https://screenrant.com/superman-man-of-tomorrow-dc-heroes-villains-ranked-power/
+
+James Gunn's Man of Tomorrow will feature powerful heroes and villains, but there are some DC characters that rank higher for the Superman movie.
+---------
+
+# All 8 Episodes Of Harlan Coben’s 10/10 Netflix Thriller Are Perfect From Start To Finish
+
+Streaming TV, Masked Recs
+
+Wed, 23 Dec 2026 00:15:18 GMT
+
+https://screenrant.com/harlan-coben-the-stranger-netflix-thriller-perfect-8-part-series/
+
+All 8 episodes of Harlan Coben’s The Stranger are perfect from start to finish, making the Netflix thriller a 10/10 showcase of suspense and mystery.
+---------
+
+# Marvel Comics Announces Massive Deadpool Retcon For New X-Men Series
+
+Marvel Comics, Deadpool
+
+Wed, 23 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/new-deadpool-retcon-days-future-pest-xmen/
+
+Marvel's next Deadpool story makes a significant change to the Merc With a Mouth and the X-Men's comic book canon with a major timeline retcon.
+---------
+
+# The Legend Of Zelda Movie Confirms A Massive Ganondorf Twist That Completely Changes The Story
+
+Movies, The Legend of Zelda
+
+Wed, 23 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/the-legend-zelda-movie-ganondorf-hero-twist-change-story/
+
+The new trailer for The Legend of Zelda movie reveals a major change to Ganondorf that promises a different kind of story for the iconic villain.
+---------
+
+# GTA 6: Should You Dance With Red At VYB Or Decline?
+
+Gaming, Grand Theft Auto 6, PC
+
+Tue, 22 Dec 2026 23:43:19 GMT
+
+https://screenrant.com/gta-6-dance-sexyy-red-vyb-headliners/
+
+Once Sexyy Red shows up to the party at VYB during the "Headliners" mission, you can choose to have Jason dance with her or decline completely.
+---------
+
+# Brandon Sanderson Teases Upcoming Book Announcement For 2027
+
+Books, Brandon Sanderson
+
+Tue, 22 Dec 2026 23:40:25 GMT
+
+https://screenrant.com/brandon-sanderson-nexus-2027-upcoming-book-announcement/
+
+Brandon Sanderson updates his readers on the traditional, yearly Nexus book and teases an upcoming book announcement.
+---------
+
+# Peaky Blinders Creator’s 12-Part 100% Rotten Tomatoes War Thriller Is Netflix’s Perfect New Binge
+
+Streaming TV, Masked Recs
+
+Tue, 22 Dec 2026 23:30:18 GMT
+
+https://screenrant.com/peaky-blinders-creator-rogue-heroes-netflix-war-thriller-perfect-binge/
+
+Peaky Blinders creator’s 12-part war thriller Rogue Heroes hit Netflix on December 21, 2026, and is a perfect binge with a 100% Rotten Tomatoes score.
+---------
+
+# Screen Awards 2026: Best International Feature Nominees
+
+Awards, Screen Awards, All of a Sudden, Godzilla Minus Zero, Possible Love, La Bola Negra, Fjord
+
+Tue, 22 Dec 2026 23:27:41 GMT
+
+https://screenrant.com/screen-awards-2026-best-international-movie-nominees/
+
+We break down the five Best International Feature nominees at the 2026 Screen Awards, including Godzilla Minus Zero, Fjord, and Possible Love.
+---------
+
+# Netflix’s New 8-Part Sci-Fi Dystopian Thriller Debuts To Outstanding Rotten Tomatoes Score
+
+TV, Quiztopia, Quiztopia - Season 1, Netflix
+
+Tue, 22 Dec 2026 23:02:40 GMT
+
+https://screenrant.com/netflix-quiztopia-show-rotten-tomatoes-score/
+
+Netflix recently dropped a new sci-fi thriller based on a cult classic manga, and the adaptation has debuted with a stellar Rotten Tomatoes score.
+---------
+
+# 44 Years Ago, Charlie Brown Had a Hard Time Selling Christmas Wreaths
+
+Comics, Peanuts, CSBG, CSBG Advent Calendar
+
+Wed, 23 Dec 2026 00:34:43 GMT
+
+https://www.cbr.com/peanuts-charlie-brown-christmas-wreath-sales/
+
+The world of Peanuts tended to be a fairly insular one, except for when Charlie Brown had to go door-to-door selling Christmas wreaths!
+---------
+
+# Bruce Willis' 38-Year-Old Action Masterpiece Surges on Streaming 3 Days Before Christmas
+
+Movies, Die Hard, Action
+
+Wed, 23 Dec 2026 00:30:12 GMT
+
+https://www.cbr.com/die-hard-hulu-disney-plus-streaming-success-december-2026/
+
+This classic Christmas action movie is rising in the streaming charts.
+---------
+
+# Stephen King's 2-Season Sci-Fi Hit Is the Most-Watched Show on Streaming After Finale
+
+TV, The Institute, MGM+
+
+Wed, 23 Dec 2026 00:00:11 GMT
+
+https://www.cbr.com/stephen-king-the-institute-mgm-plus-success-december-2026/
+
+On the heels of the Season 2 finale, Stephen King's sci-fi hit The Institute is officially the most-watched show on streaming in the U.S.
+---------
+
+# Kevin Feige Confirms Avengers: Secret Wars Is the End of an 11-Year Era for the MCU
+
+Movies, Avengers: Secret Wars
+
+Tue, 22 Dec 2026 23:38:46 GMT
+
+https://www.cbr.com/avengers-secret-wars-multiverse-era/
+
+Say goodbye to the MCU's biggest era, for better or for worse.
+---------
+
+# Legendary 2000s Cartoon Network Anime Celebrates 20 Years With New $699 Release
+
+Anime, Gurren Lagann, merchandise
+
+Tue, 22 Dec 2026 23:35:12 GMT
+
+https://www.cbr.com/gurren-lagann-prime-1-studio-statue-reveal/
+
+Fans of one of the most beloved mecha anime of the 2000s can officially add its iconic sniper to their collections, and she has never looked better.
+---------
+
+# Gerard Butler's $45M Post-Apocalyptic Sci-Fi Flop Finds Redemption on Streaming
+
+Movies, Greenland 2: Migration, HBO Max, Sci-Fi
+
+Tue, 22 Dec 2026 23:30:12 GMT
+
+https://www.cbr.com/greenland-2-migration-sci-fi-success-hbo-max-december-2026/
+
+Gerard Butler's post-apocalyptic sci-fi thriller becomes a streaming hit after flopping in theaters.
+---------
+
+# 10 Classic Shojo Beat Manga to Read in 2027
+
+Anime, Shojo, Shojo Beat
+
+Tue, 22 Dec 2026 23:15:12 GMT
+
+https://www.cbr.com/classic-shojo-beat-manga-every-fan-should-read-2027/
+
+With Shojo titles making a big comeback this year, these are the ten best from Shojo Beat that everyone should read in 2027.
+---------
+
+# What's Coming to HBO Max in January 2027? Everything Arriving Next Month
+
+TV, HBO Max
+
+Tue, 22 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/what-coming-hbo-max-january-2027-full-list/
+
+The Pitt Season 3 and Robert Pattinson's Primetime are among HBO Max's titles in January 2027.
+---------
+
+# The Legend of Zelda Movie Will Include the Franchise's Greatest Hero
+
+Movies, The Legend of Zelda, Fantasy, Innovation
+
+Tue, 22 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/legend-of-zelda-movie-trailer-heros-shade-fight-easter-egg/
+
+Benjamin Evan Ainsworth's Link will not be the only legendary swordsman in the live-action The Legend of Zelda film.
+---------
+
+# Archie Horror Officially Brings Back Veronica With A Gothic Twist
+
+Comics, Archie Comics, archie
+
+Tue, 22 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/vamperonica-deluxe-edition-1-release-date-confirmed/
+
+The most twisted version of Veronica is about to make an unexpected comeback, and fans of Archie Comics and horror alike won't want to miss it.
+---------
+
+# 27 Years Ago, This Sci-Fi Series Beat ‘Aliens’ With One Unforgettable Performance
+
+TV Features, Lance Henriksen, Millennium, Aliens, Sci-Fi
+
+Wed, 23 Dec 2026 00:48:02 GMT
+
+https://collider.com/lance-henriksen-millennium-sci-fi-aliens/
+
+Lance Henriksen’s Frank Black defined Millennium, a haunting crime drama that showed off his acting chops far better than Aliens.
+---------
+
+# Daniel Radcliffe Officially Confirms Stance on ‘Harry Potter’ Return
+
+Movie News, Harry Potter, Harry Potter and the Cursed Child, Daniel Radcliffe
+
+Wed, 23 Dec 2026 00:45:12 GMT
+
+https://collider.com/harry-potter-daniel-radcliffe-return-cursed-child-response/
+
+Daniel Radcliffe has revealed whether he would follow Tom Felton and Rupert Grint back to Hogwarts in Broadway's Harry Potter and the Cursed Child.
+---------
+
+# Every The Clash Album, Ranked
+
+Music Features, Punk, Rock, The Clash: Revolution Rock, Music
+
+Wed, 23 Dec 2026 00:43:12 GMT
+
+https://collider.com/the-clash-albums-ranked/
+
+The Clash released six albums over a short but impactful career, including classics like London Calling and Combat Rock, but which is the best?
+---------
+
+# Taylor Sheridan Officially Confirms Very Big Role in New Crime Series
+
+TV News, Tulsa King, Frisco King, Taylor Sheridan, Samuel L. Jackson
+
+Wed, 23 Dec 2026 00:30:12 GMT
+
+https://collider.com/taylor-sheridan-frisco-king-writing-all-episodes-paramount-plus/
+
+Taylor Sheridan has revealed how he ended up taking charge of Samuel L. Jackson's new Tulsa King spin-off, Frisco King, on Paramount+.
+---------
+
+# Netflix Is Losing the Perfect Movie To Watch After ‘The Gilded Age’ Season 4
+
+Movie News, Netflix, Downton Abbey: A New Era, Streaming, Julian Fellowes
+
+Wed, 23 Dec 2026 00:30:12 GMT
+
+https://collider.com/downton-abbey-a-new-era-leaving-netflix-december-24-2026/
+
+Downton Abbey: A New Era, from The Gilded Age creator Julian Fellowes, is leaving Netflix on December 24, just days after the HBO drama’s finale.
+---------
+
+# Apple TV’s Sci-Fi Masterpiece Is the Perfect ‘1984’ Replacement
+
+TV Features, Silo, 1984, George Orwell, Apple TV
+
+Wed, 23 Dec 2026 00:29:12 GMT
+
+https://collider.com/apple-tv-sci-fi-silo-1984-replacement/
+
+George Orwell's 1984 was an influence on Hugh Howey's Silo. The parallels are interesting to explore, and the differences as well.
+---------
+
+# Anya Taylor-Joy's 9-Episode Thriller Is So Good, Its Weakest Episode Beats Most Crime Series
+
+TV Features, Lucky, Apple TV, Anya Taylor-Joy, Thriller
+
+Wed, 23 Dec 2026 00:18:12 GMT
+
+https://collider.com/anya-taylor-joy-apple-tv-crime-thriller-lucky/
+
+Anya Taylor-Joy’s Apple TV crime thriller Lucky is so good, its weakest episode beats many of its contemporaries.
+---------
+
+# 'Will Trent' Season 5 Officially Returns in 2 Weeks
+
+TV News, Will Trent, Ramon Rodriguez, ABC, Procedural
+
+Wed, 23 Dec 2026 00:16:12 GMT
+
+https://collider.com/will-trent-season-5-return-abc-january-2027/
+
+Will Trent Season 5 premieres in two weeks, with a new GBI boss and major changes for Will and Angie.
+---------
+
+# 15 Forgotten '80s Sitcoms Almost Nobody Remembers Today, Ranked
+
+TV, Sitcom, 1980s, Bosom Buddies, Small Wonder
+
+Wed, 23 Dec 2026 00:06:12 GMT
+
+https://collider.com/forgotten-80s-sitcoms-ranked/
+
+We rank the most forgotten sitcoms from the totally tubular '80s, from ABC's Too Close for Comfort to NBC/CBS's The Hogan Family.
+---------
+
+# ‘House’ Star Officially Returns to TV With New Apple TV Crime Thriller in 2 Weeks
+
+TV News, Hugh Laurie, Apple TV, The Wanted Man, Streaming
+
+Wed, 23 Dec 2026 00:00:12 GMT
+
+https://collider.com/hugh-laurie-the-wanted-man-release-date-apple-tv-january-2027/
+
+Hugh Laurie’s new Apple TV series, The Wanted Man, debuts on the platform in two weeks. Read on for more.
+---------
+
+# 10 Movie Trilogies With Rare 10/10 Endings
+
+Movie Lists, Action, Western, Crime, Thriller, Drama, Fantasy
+
+Wed, 23 Dec 2026 00:01:17 GMT
+
+https://movieweb.com/movie-trilogies-perfect-endings/
+
+Not all of these movie trilogies are perfect throughout. Some have weak starts or rough middles, but they all nailed the landing.
+---------
+
+# Elle Fanning's (Very) R-Rated 8-Part Series Is Making a Comeback on Streaming Before Season 2
+
+TV News, Margo's Got Money Troubles, Apple TV, Hot on Streaming, Elle Fanning
+
+Wed, 23 Dec 2026 00:01:17 GMT
+
+https://movieweb.com/margos-got-money-troubles-stream-apple-december-2026/
+
+The 96% RT rated series returns with a new season next year.
+---------
+
+# One of 'Avengers: Doomsday's Best Crossover Battles Gets Epic Fan-Made LEGO Build
+
+Movie News, Avengers: Doomsday, Action, Adventure, Drama, Superhero, Fantasy, Tobey Maguire, Hugh Jackman, Ryan Reynolds, LEGO
+
+Tue, 22 Dec 2026 23:26:11 GMT
+
+https://movieweb.com/avengers-doomsday-spider-man-x-men-battle-fan-made-lego-build/
+
+While 'Avengers: Doomsday' is filled with epic moments and crossovers, one of the biggest scenes is now the focus of a fan-made LEGO set.
+---------
+
+# Amazon Scores Big as Near-Perfect 100-Episode Sci-Fi Thriller Series Sets Prime Video Release
+
+TV News, The 100, Sci-Fi, Thriller, Coming/Leaving Streaming, Prime Video
+
+Tue, 22 Dec 2026 22:30:17 GMT
+
+https://movieweb.com/the-100-stream-prime-video-january-2027/
+
+The series that got horror mastermind Stephen King "hooked" is returning to streaming.
+---------
+
+# 'Reacher' Season 5's Opening Scene Will Rewrite the Rules of Prime's Action Hit
+
+Features, Reacher, Thriller, Action, Prime Video, Alan Ritchson, Neagley
+
+Tue, 22 Dec 2026 22:00:17 GMT
+
+https://movieweb.com/reacher-season-5-book-opening-scene/
+
+The next chapter of Prime Video's action series will alter the formula in a way that could stick.
+---------
+
+# Scarlett Johansson's 'The Batman 2' Officially Compared to the Best Sequel Ever Made
+
+Movie News, The Batman, The Batman Part II, Scarlett Johansson, Action, Thriller
+
+Tue, 22 Dec 2026 21:13:13 GMT
+
+https://movieweb.com/batman-2-godfather-part-ii-scarlett-johansson/
+
+The long-awaited 'The Batman' sequel just got an incredibly exciting comparison from Scarlett Johansson herself.
+---------
+
+# Sydney Sweeney's (Very) R-Rated 90-Minute Thriller Flop Lands New Streaming Home
+
+Movie News, Sydney Sweeney, Nocturne, Thriller, Coming/Leaving Streaming, HBO Max
+
+Tue, 22 Dec 2026 21:00:17 GMT
+
+https://movieweb.com/nocturne-sydney-sweeney-hbo-max-stream-january-2027/
+
+Hitchcock meets 'Suspiria' in this psychological thriller that's ripe for redemption.
+---------
+
 # One Piece Creator Teases Next Major Hiatus After Explosive Arc Ending
 
 Anime, One Piece
