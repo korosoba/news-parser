@@ -1,3 +1,377 @@
+# Dungeon Crawler Carl Meets Hades In Free New 9/10 Steam RPG
+
+Gaming, Dungeon Crawler Carl, Steam, Hades, PC
+
+Wed, 23 Dec 2026 06:30:18 GMT
+
+https://screenrant.com/dungeon-crawler-carl-hades-free-9-10-steam-rpg/
+
+This free Steam RPG that just launched on Steam has a 9/10 rating and is perfect for Dungeon Crawler Carl fans, with Hades or Diablo-style gameplay.
+---------
+
+# PlayStation Gamers Have Until December 31 To Grab A Free Spider-Man Download
+
+Gaming, PlayStation, Spider-Man
+
+Wed, 23 Dec 2026 06:00:18 GMT
+
+https://screenrant.com/playstation-free-spider-man-gift-december-31/
+
+PlayStation players can claim a free Spider-Man: Brand New Day avatar on PS4 and PS5 until December 31, but there’s a regional restriction.
+---------
+
+# All 18 Episodes Of Ridley Scott's 'Blade Runner Meets Dune' Series Are Worth Watching
+
+TV, Masked Recs
+
+Wed, 23 Dec 2026 06:00:18 GMT
+
+https://screenrant.com/raised-by-wolves-ridley-scott-sci-fi-series-worth-watching/
+
+Striking visuals and cosmic ambitions made a big impression across two seasons of Ridley Scott's ambitious sci-fi, but the show is now almost lost.
+---------
+
+# 6 PlayStation Games Will Officially Be Taken Offline Forever On December 31
+
+Gaming, PlayStation
+
+Wed, 23 Dec 2026 05:30:18 GMT
+
+https://screenrant.com/playstation-6-games-delisted-december-31-2026/
+
+4 PlayStation games will be delisted on December 31, while two others will permanently lose access to their online multiplayer modes.
+---------
+
+# Game Of Thrones' Night King Returns In Legends: Child Of The Forest Gaming Event
+
+Gaming, Game of Thrones
+
+Wed, 23 Dec 2026 05:00:18 GMT
+
+https://screenrant.com/game-of-thrones-night-king-return-child-of-forest/
+
+Game of Thrones: Legends lets players summon the Night King in the Child of the Forest event through December 30.
+---------
+
+# DC Comics Throws Shade At Batman Begins' Most Controversial Scene
+
+Comics, Batman, Batman Begins
+
+Wed, 23 Dec 2026 04:45:19 GMT
+
+https://screenrant.com/batman-begins-killed-ninja-criticism/
+
+Heated and occasionally hilarious debates have broken out about this infamous Batman Begins scene, with one recent comic appear to address it head-on.
+---------
+
+# All 9 Episodes Of Netflix's 10/10 Thriller Adaptation Are Perfect From Start To Finish
+
+Streaming TV, Masked Recs
+
+Wed, 23 Dec 2026 04:45:19 GMT
+
+https://screenrant.com/dept-q-netflix-series-perfect-all-episodes/
+
+Netflix is the streaming home of a compelling detective thriller that leaves no dull moments in its 9-episode runtime and perfectly sets up season 2.
+---------
+
+# Everything We Know About George R.R. Martin’s Upcoming Dunk & Egg Novellas
+
+Books, George R.R. Martin, A Knight Of The Seven Kingdoms, A Song of Ice and Fire, Game of Thrones
+
+Wed, 23 Dec 2026 04:00:17 GMT
+
+https://screenrant.com/george-rr-martin-dunk-egg-novellas-everything-we-know/
+
+While Martin has only published three Dunk & Egg novellas so far, the author has been planning additional installments for years.
+---------
+
+# Xbox Gamers Can Check Out 5 New Free Demos Now, No Game Pass Required
+
+Gaming, Xbox
+
+Wed, 23 Dec 2026 04:00:17 GMT
+
+https://screenrant.com/xbox-5-free-downloads-december-2026-no-game-pass/
+
+Five new demos are available to download for free on Xbox Series X/S, including Exodus and Stranger Than Heaven, with no Game Pass required.
+---------
+
+# Acclaimed Webcomic xkcd Just Published “The Bayeux Tapestry Of The Internet Era”
+
+Comics
+
+Wed, 23 Dec 2026 03:30:19 GMT
+
+https://screenrant.com/xkcd-internet-friends-new-webcomic/
+
+xkcd has just delivered its magnum opus with a new webcomic charting the evolution of the internet experience, and it can only be described as epic.
+---------
+
+# PlayStation & PC Will Officially Lose 2 DLC Releases December 31
+
+Games, PlayStation (Original), Dave the Diver
+
+Wed, 23 Dec 2026 06:02:11 GMT
+
+https://www.cbr.com/playstation-pc-will-lose-2-dlc-releases-december-31/
+
+The clock is ticking, but there is still time to secure access to the downloadable content.
+---------
+
+# Taylor Sheridan Refuses to Attend Hollywood Premieres: 'It Rewards the Wrong Thing'
+
+TV, Yellowstone, Hollywood
+
+Wed, 23 Dec 2026 04:57:19 GMT
+
+https://www.cbr.com/taylor-sheridan-avoids-hollywood/
+
+Yellowstone and Landman creator Taylor Sheridan can't stand the "corrupting, superficial" nature of Hollywood.
+---------
+
+# 7 Anime Villains Written So Well They Define the Past 10 Years, Ranked
+
+Anime
+
+Wed, 23 Dec 2026 04:45:12 GMT
+
+https://www.cbr.com/best-written-new-gen-anime-villains-2020s-list/
+
+Anime villains like Charlotte Katakuri from One Piece have already earned their place in anime history.
+---------
+
+# Say Goodbye to Apple TV as We Know It After a Historic 7-Year Run
+
+TV, Apple TV, For All Mankind, The Morning Show
+
+Wed, 23 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/apple-tv-for-all-makind-morning-show-ending-2027/
+
+It truly marks the end of an era for Apple TV, as the streaming service's historic seven-year run of original programming comes to a close.
+---------
+
+# 10 Best X-Men Comics of the 1990s
+
+Comics, X-Men, Marvel Comics, Marvel
+
+Wed, 23 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/best-x-men-comics-of-the-1990s/
+
+The X-Men dominated comics in the 1990s, and these are the best books that came out during this era.
+---------
+
+# 10 Classic 2000s Games That Are Unplayable Today
+
+Games, retro games
+
+Wed, 23 Dec 2026 04:15:12 GMT
+
+https://www.cbr.com/classic-2000s-games-unplayable-today-list/
+
+2000s games like Wolfenstein and GTA IV are hard to play today.
+---------
+
+# Dragon Ball Z Officially Reunites All 5 Members of the Original Ginyu Force
+
+Anime, Dragon Ball, weekly shonen jump
+
+Wed, 23 Dec 2026 04:10:11 GMT
+
+https://www.cbr.com/dbz-ginyu-force-akira-toriyama-shonen-jump-draft/
+
+Some of Dragon Ball's oldest villains are back, courtesy of a recently republished Toriyama draft of the Ginyu Force from nearly 40 years ago.
+---------
+
+# 5 Near-Perfect RPGs to Play in 2027
+
+Games, Role Playing Game
+
+Wed, 23 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/near-perfect-rpgs-to-play-2027-list/
+
+2027 is the perfect time to play 2020s RPGs you missed, like Kingdom Come: Deliverance II.
+---------
+
+# 7 Strongest Autobots Who Never Led the Autobots, Ranked
+
+Anime, Transformers
+
+Wed, 23 Dec 2026 03:30:12 GMT
+
+https://www.cbr.com/transformers-strongest-autobots-not-leaders/
+
+Some of the most powerful Autobots have never led the faction throughout all of Transformers history.
+---------
+
+# Pokémon Gold & Silver Return With Umbreon & Espeon Releases January 9
+
+Games, Pokemon, toys, Pokémon
+
+Wed, 23 Dec 2026 03:10:12 GMT
+
+https://www.cbr.com/pokemon-gold-silver-return-2-new-umbreon-espeon-releases-january-9/
+
+Espeon and Umbreon from Pokémon Gold & Silver have returned as part of two new Japanese releases that will be available to rent, but not buy.
+---------
+
+# 'The Gilded Age' Just Dropped a Major Twist for Agnes in Season 5
+
+TV Features, The Gilded Age, Christine Baranski, HBO Max, Peter Gallagher
+
+Wed, 23 Dec 2026 05:45:12 GMT
+
+https://collider.com/the-gilded-age-season-5-agnes-love-interest-twist-peter-gallagher/
+
+The Gilded Age introduces a brand-new character that could have a major impact on Agnes' storyline in Season 5.
+---------
+
+# Russell Crowe’s Dark 100-Minute Netflix Thriller Is Unlike Anything in ‘Gladiator’ or ‘A Beautiful Mind’
+
+Movie, Russell Crowe, Jacob Tremblay, Unabomber, Netflix
+
+Wed, 23 Dec 2026 05:34:12 GMT
+
+https://collider.com/russell-crowe-netflix-unabomber-unlike-gladiator-a-beautiful-mind/
+
+Russell Crowe plays Henry Murray in Netflix’s Unabomber, a character who is instrumental in Ted Kaczynski’s development.
+---------
+
+# 9 MCU Movies You Didn't Realize Had Future A-List Stars
+
+Movie, MCU, Marvel, Superhero, Blockbuster
+
+Wed, 23 Dec 2026 05:27:12 GMT
+
+https://collider.com/mcu-movies-future-a-list-stars/
+
+From Mckenna Grace in Captain Marvel to Elizabeth Debicki in Guardians of the Galaxy Vol. 2, these MCU movies featured some major stars.
+---------
+
+# The 8 Best A24 Movies of 2026, Ranked (#1 Is a Masterpiece)
+
+Movie, A24, You Can See Everything, Club Kid, The Invite
+
+Wed, 23 Dec 2026 04:48:12 GMT
+
+https://collider.com/best-a24-movies-2026-ranked/
+
+A24 released so many great movies in 2026 in a wide variety of different genres, with some of the best including Backrooms, Primetime, and Club Kid.
+---------
+
+# All 5 Westerns Clint Eastwood Directed, Ranked From Worst to Best
+
+Movie, Clint Eastwood, Unforgiven, The Outlaw Josey Wales, High Plains Drifter
+
+Wed, 23 Dec 2026 04:30:12 GMT
+
+https://collider.com/clint-eastwood-western-movies-directed-ranked/
+
+Clint Eastwood directed a total of five Western movies, including classics like The Outlaw Josey Wales, Unforgiven, and High Plains Drifter.
+---------
+
+# Sydney Sweeney’s 110-Minute Hulu Western Thriller Is a Streaming Must-Watch
+
+Movie Features, Sydney Sweeney, Americana, Euphoria, The Housemaid
+
+Wed, 23 Dec 2026 04:19:12 GMT
+
+https://collider.com/sydney-sweeney-western-thriller-americana-hulu-streaming-december-2026/
+
+The Euphoria and Housemaid actor revealed a different side of her persona in the offbeat 2023 Western Americana, now on Hulu.
+---------
+
+# 5 Perfect Fantasy Books Under 100 Pages
+
+Books and Comics, Fantasy, Books, The Little Prince, Classics
+
+Wed, 23 Dec 2026 04:18:12 GMT
+
+https://collider.com/perfect-fantasy-books-under-100-pages/
+
+From The Little Prince to Alix E. Harrow's The Six Deaths of the Saint, these fantasy stories each tell a complete tale in under 100 pages.
+---------
+
+# Netflix’s 5-Part Mystery Miniseries Is So Good, You’ll Watch It in a Single Weekend
+
+TV Features, Netflix, Meghann Fahy, Julianne Moore, Sirens
+
+Wed, 23 Dec 2026 03:19:12 GMT
+
+https://collider.com/netflix-best-mystery-miniseries-sirens-5-episodes-weekend-binge/
+
+Sirens is a five-episode Netflix mystery about two estranged sisters and the billionaire whose influence threatens to pull them further apart.
+---------
+
+# The 10 Best Punk Songs of All Time, Ranked
+
+Music Features, Punk, David Bowie, Iggy Pop, Blondie
+
+Wed, 23 Dec 2026 03:18:12 GMT
+
+https://collider.com/best-punk-songs-all-time-ranked/
+
+The best punk songs of all time include absolute classics like "London Calling," "Anarchy in the U.K.," and maybe even "Love Will Tear Us Apart."
+---------
+
+# ‘Avengers: Doomsday’ Star’s Sci-Fi Masterpiece Finds New Life 4 Years After Cancellation
+
+TV News, HBO, Westworld, Michael Crichton, James Marsden
+
+Wed, 23 Dec 2026 02:45:12 GMT
+
+https://collider.com/hbo-james-marsden-westworld-streaming-success-apple-tv-december-2026/
+
+HBO’s Westworld remains a sci-fi classic, returning to Apple TV's Top 10 charts years after its HBO cancellation.
+---------
+
+# 34 Years Later, Clint Eastwood’s Best Western Line Is Still the Greatest Quote in Movie History
+
+Features, Clint Eastwood, Unforgiven, Western
+
+Wed, 23 Dec 2026 03:33:58 GMT
+
+https://movieweb.com/clint-eastwood-best-western-quote/
+
+The late Clint Eastwood produced dozens of memorable one-liners, but one cold, menacing line stands above all others from his long and iconic career.
+---------
+
+# Marvel Studios Confirms 'Avengers: Secret Wars' Is Officially the End of an Era for the MCU
+
+Movie News, Avengers: Secret Wars, Action, Drama, Adventure, Superhero, Fantasy, Kevin Feige
+
+Wed, 23 Dec 2026 03:14:40 GMT
+
+https://movieweb.com/avengers-secret-wars-mcu-reset/
+
+'Avengers: Secret Wars' will not only be the final film of the MCU's Multiverse Saga but the biggest turning point for the entire universe.
+---------
+
+# 6 Unwatchable Disney Sequels That Followed Masterpieces
+
+Movie Lists, Disney, The Little Mermaid, Wreck-It Ralph, Mulan, Animation
+
+Wed, 23 Dec 2026 03:00:46 GMT
+
+https://movieweb.com/disney-sequels-unwatchable/
+
+Lackluster storytelling, animation, and music make these Disney sequels pale in comparison to the originals.
+---------
+
+# Clint Eastwood, Hollywood Legend & Oscar-Winning Director, Dies at 96
+
+Movie News, Clint Eastwood
+
+Wed, 23 Dec 2026 01:53:04 GMT
+
+https://movieweb.com/clint-eastwood-dies-aged-96/
+
+Four-time Oscar winner Clint Eastwood leaves behind an unmatched legacy as an actor, director, and producer on the big screen.
+---------
+
 # Prime Video’s Reboot Of Iconic 37-Year-Old Series Is Officially Returning For Season 2
 
 TV, American Gladiators
