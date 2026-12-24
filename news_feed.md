@@ -1,3 +1,443 @@
+# Avengers: Doomsday Director’s Response To Record-Setting Reviews Fuels Backlash
+
+Movies, Avengers: Doomsday, Marvel Cinematic Universe
+
+Thu, 24 Dec 2026 00:31:44 GMT
+
+https://screenrant.com/avengers-doomsday-mixed-reviews-russo-brothers-response-backlash/
+
+Avengers: Doomsday's directors address the mixed reactions from critics and audiences, but their response has fueled plenty more backlash.
+---------
+
+# The Legend Of Zelda's Future Officially Unveiled By Nintendo
+
+Gaming, The Legend of Zelda, Triple-A Games
+
+Thu, 24 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/legend-of-zelda-future-teased-new-movie-trailer/
+
+While we wait to see what the follow-up to The Legend Of Zelda: Tears of the Kingdom will be, we got a first-hand look at the future.
+---------
+
+# Disney+'s Near-Perfect Sci-Fi Series Is So Good, It Has 133 Episodes & 5 Spinoffs
+
+Streaming TV, Masked Recs
+
+Thu, 24 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/star-wars-clone-wars-disney-plus-episodes-spinoffs/
+
+Disney+'s 133-episode sci-fi epic is a franchise masterpiece, with memorable characters and compelling arcs. No wonder it inspired multiple spinoffs.
+---------
+
+# If It's A Wonderful Life Is Your Favorite Christmas Movie, Watch This 1940 Classic On Prime Video
+
+Movies, Masked Recs, It's a Wonderful Life
+
+Wed, 23 Dec 2026 23:30:19 GMT
+
+https://screenrant.com/the-shop-around-the-corner-christmas-movie-similar-its-a-wonderful-life/
+
+For those who love It's a Wonderful Life, there's another James Stewart Christmas movie that's worth checking out too, and it's on Prime Video.
+---------
+
+# M. Night Shyamalan’s New Supernatural Thriller Restores 34-Year Rating Trend
+
+Movies, Remain, M. Night Shyamalan, Horror
+
+Wed, 23 Dec 2026 23:23:39 GMT
+
+https://screenrant.com/m-night-shyamalan-remain-movie-rating-34-year-trend/
+
+M. Night Shyamalan's new supernatural thriller now has a rating, and it is restoring a trend that spans across his 34-year directing career.
+---------
+
+# After 32 Years, DC's Most Tragic Couple Are Finally Reunited
+
+Comics, DC, Green Lantern
+
+Wed, 23 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/green-lantern-kyle-alex-reunited/
+
+More than three decades ago, DC Comics brutally ended one of its romantic relationships, and now the superhero and their former partner are reunited.
+---------
+
+# 10 Best Pink Power Rangers, Ranked
+
+Classic TV, Power Rangers
+
+Wed, 23 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/best-pink-power-rangers-ranked/
+
+There's been almost twenty different Pink Power Rangers in the show's history, and the best exemplify why it's a fan-favorite Ranger color.
+---------
+
+# James Bond's 2027 Book Breaks A 74-Year Franchise Tradition
+
+Books, James Bond
+
+Wed, 23 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/james-bond-2027-book-secret-agent-academy/
+
+James Bond is returning in a completely different role in the franchise's next major book series release in 2027, breaking a 74-year tradition.
+---------
+
+# What's Coming To Disney+ & Hulu In January 2027: Full List Of TV Shows & Movies
+
+Streaming TV, Disney+, Hulu
+
+Wed, 23 Dec 2026 22:30:19 GMT
+
+https://screenrant.com/everything-coming-to-disney-plus-hulu-january-2027/
+
+Disney+ and Hulu are starting 2027 with a variety of TV shows and movies, both licensed and original, ensuring there's something for all tastes.
+---------
+
+# The Magnificent Seven’s New 2027 Remake Subtly Changes Backstory For Denzel Washington's Replacement
+
+TV, The Magnificent Seven
+
+Wed, 23 Dec 2026 22:09:49 GMT
+
+https://screenrant.com/the-magnificent-seven-show-remake-chris-adams-backstory-matt-dillon/
+
+MGM is remaking the Western The Magnificent Seven, and star Matt Dillon reveals how different his character will be compared to the 2016 version.
+---------
+
+# Alexandra Daddario's 2-Season Fantasy Is No. 1 on Streaming Just 1 Week Before Its Return
+
+TV, Mayfair Witches, Fantasy, AMC
+
+Thu, 24 Dec 2026 00:00:11 GMT
+
+https://www.cbr.com/anne-rice-mayfair-witches-horror-fantasy-amc-success-december-2026/
+
+Alexandra Daddario's fantasy book adaptation, Mayfair Witches, is one of the most-watched shows on streaming.
+---------
+
+# Studio Ghibli's Howl's Moving Castle Suffers Major Box Office Defeat After 22 Years
+
+Anime, Howl's Moving Castle
+
+Wed, 23 Dec 2026 23:35:11 GMT
+
+https://www.cbr.com/howls-moving-castle-vs-chiikawa-box-office-defeat/
+
+The Studio Ghibli classic has been overtaken at the box office by one of 2026's biggest anime movies.
+---------
+
+# 5 Greatest Ongoing Mecha Manga Everyone Should Read in 2027
+
+Anime, Manga, Innovation, mecha
+
+Wed, 23 Dec 2026 23:15:12 GMT
+
+https://www.cbr.com/best-ongoing-mecha-manga-to-read-2027/
+
+These ongoing mecha manga that will be an exceptional read for 2027 as the genre continues to adapt to the changing times.
+---------
+
+# Avengers: Doomsday's Iron Man Retcon Is Already the Biggest Miss in MCU History
+
+Movies, Avengers: Doomsday, Iron Man, Marvel Cinematic Universe
+
+Wed, 23 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/avengers-doomsday-iron-man-return-retcons-death/
+
+Marvel pulls its same tricks in Avengers: Doomsday, this time with Iron Man.
+---------
+
+# The Teenage Mutant Ninja Turtles' Most Tragic Character Just Made a Major Comeback
+
+Comics, Teenage Mutant Ninja Turtles
+
+Wed, 23 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/the-teenage-mutant-ninja-turtles-holiday-special-1-slash-return/
+
+The Teenage Mutant Ninja Turtles' long-lost powerhouse is officially back, and he couldn't have made his return at a better time.
+---------
+
+# Superman Star Confirms Star Wars Talks With Lucasfilm, But Has 1 Concern
+
+Movies, Star Wars
+
+Wed, 23 Dec 2026 22:57:11 GMT
+
+https://www.cbr.com/david-corenswet-star-wars-talks/
+
+Corenswet is a major Star Wars fan, but does have one worry about ever joining the universe.
+---------
+
+# Castlevania Officially Loses Long-Awaited Physical Release After 5 Years
+
+Games, Castlevania: Symphony of the Night, Video Games, Castlevania
+
+Wed, 23 Dec 2026 22:50:11 GMT
+
+https://www.cbr.com/castlevania-rondo-of-blood-physical-release-cancelled/
+
+Limited Run Games has officially confirmed that its planned physical version of Castlevania: Rondo of Blood on TurboGrafx-16 has been canceled.
+---------
+
+# David Corenswet Reveals the DC Superhero He Auditioned to Play Before Superman
+
+TV, Titans, Television
+
+Wed, 23 Dec 2026 22:32:39 GMT
+
+https://www.cbr.com/david-corenswet-titan-robin-audition/
+
+Corenswet is known now for being the DCU's Superman, but once tried out to be a different superhero.
+---------
+
+# The 20th Century's Greatest Time-Travel Movie Is a Global Streaming Hit 41 Years Later
+
+Movies, Back to the Future, Sci-Fi
+
+Wed, 23 Dec 2026 22:21:42 GMT
+
+https://www.cbr.com/back-to-the-future-streaming-success-december-2026/
+
+This classic time travel movie is surging on streaming.
+---------
+
+# Disney Lorcana's Illustrious Card Rarity, Explained
+
+Games, Disney Lorcana, TCG, Tabletop
+
+Wed, 23 Dec 2026 22:15:12 GMT
+
+https://www.cbr.com/disney-lorcanas-illustrious-card-rarity-explained/
+
+Disney Lorcana's new expansion arriving in early 2027 brings more rules to the game.
+---------
+
+# ‘The Other Bennet Sister' Recap: What to Remember Before the Christmas Special
+
+TV Features, The Other Bennet Sister, Britbox, Dónal Finn, Romance
+
+Thu, 24 Dec 2026 00:24:12 GMT
+
+https://collider.com/other-bennet-sister-recap-britbox/
+
+With a holiday installment coming, here's a refresher for The Other Bennet Sister after the series wrapped up this spring.
+---------
+
+# 2026 Books That Will Be Classics in 10 Years
+
+Books and Comics, Books, Classics, Fantasy, Thriller
+
+Thu, 24 Dec 2026 00:11:12 GMT
+
+https://collider.com/2026-books-classics-in-10-years/
+
+From M. John Harrison's Booker winner to Marlon James's Kingston epic, these books from 2026 look set to become classics in the next decade.
+---------
+
+# ‘Fight Club’ Creator Officially Returns With New Sci-Fi Release
+
+Books and Comics News, Chuck Palahniuk, Fight Club, Books, Sci-Fi
+
+Thu, 24 Dec 2026 00:00:12 GMT
+
+https://collider.com/fight-club-author-chuck-palahniuk-galleria-sci-fi-novel-release-date/
+
+Fight Club author Chuck Palahniuk’s new sci-fi novel, Galleria, goes on sale in January 2027 via Saga Press.
+---------
+
+# 10 Essential Clint Eastwood Movies That Are True Masterpieces, Ranked
+
+Movie, Clint Eastwood, Unforgiven, Dirty Harry, The Good, the Bad and the Ugly
+
+Wed, 23 Dec 2026 23:54:12 GMT
+
+https://collider.com/clint-eastwood-movies-essential-masterpieces-ranked/
+
+The best and most essential Clint Eastwood movies include Million Dollar Baby, Dirty Harry, and Unforgiven.
+---------
+
+# Taylor Sheridan’s ‘Tulsa King’ Spin-Off Is Officially One of Paramount+’s Biggest Debuts of All Time
+
+TV News, Tulsa King, Frisco King, Paramount Plus, Samuel L. Jackson
+
+Wed, 23 Dec 2026 23:32:15 GMT
+
+https://collider.com/taylor-sheridan-frisco-king-premiere-streaming-success-paramount-plus-december-2026/
+
+Taylor Sheridan’s first-ever Tulsa King spin-off, Frisco King starring Samuel L. Jackson, is one of Paramount+’s biggest premieres of all time.
+---------
+
+# 'The Gilded Age' Season 4 Just Set Up 5 Unexpected Season 5 Mysteries
+
+TV, The Gilded Age, HBO, Drama, Television
+
+Wed, 23 Dec 2026 23:03:12 GMT
+
+https://collider.com/the-gilded-age-season-5-mysteries/
+
+The Gilded Age Season 4 has officially wrapped up, leaving audiences with plenty of burning questions while we wait for Season 5 of the HBO series.
+---------
+
+# We Officially Ranked the 8 Best Sci-Fi Movies of the 1980s
+
+Movie, Science Fiction, The Empire Strikes Back, The Terminator, E.T. the Extra-Terrestrial
+
+Wed, 23 Dec 2026 22:51:12 GMT
+
+https://collider.com/best-sci-fi-movies-1980s/
+
+From The Terminator to The Empire Strikes Back, the 1980s were a definitive era for science fiction.
+---------
+
+# Nathan Fillion’s ‘The Rookie’ Season 9 Officially Finds Its Tim Bradford Replacement
+
+TV News, The Rookie, Psych, ABC, Netflix
+
+Wed, 23 Dec 2026 22:34:44 GMT
+
+https://collider.com/the-rookie-season-9-dule-hill-tim-bradford-replacement/
+
+The Rookie showrunner Alexi Hawley has revealed how a major career change for Eric Winter's Tim Bradford will pave the way for Psych star Dulé Hill.
+---------
+
+# The 6 Simplest Magic Systems in Fantasy Books
+
+Books and Comics, Books, Fantasy, Harry Potter, Children of Blood and Bone
+
+Wed, 23 Dec 2026 22:24:12 GMT
+
+https://collider.com/fantasy-books-simplest-magic-systems/
+
+Books like Eragon and the larger Harry Potter saga feature fun yet undemanding magic systems that eschew complexity in favor of straightforwardness.
+---------
+
+# ‘Avengers: Doomsday’ Just Surpassed 2 ‘Dune’ Blockbusters in a Single Week
+
+Movie News, Dune: Part Three, Avengers: Doomsday, Box Office, IMAX 3D
+
+Wed, 23 Dec 2026 22:21:17 GMT
+
+https://collider.com/avengers-doomsday-global-box-office-dune-part-1-2-combined/
+
+Avengers: Doomsday has officially surpassed the combined worldwide box office totals of Denis Villeneuve’s first two Dune movies after just seven days
+---------
+
+# Goodbye 'Reacher,' Prime Video Scores Big With Alan Ritchson's 98-Minute Action Thriller
+
+Movie News, Alan Ritchson, Runner, Action, Thriller, Hot on Streaming, Prime Video
+
+Thu, 24 Dec 2026 00:30:16 GMT
+
+https://movieweb.com/runner-alan-ritchson-stream-prime-video-december-2026/
+
+After failing at the box office, Ritchson's critically acclaimed action outing has become an unstoppable force on global streaming.
+---------
+
+# The 15 Best Movies of 2026
+
+Movie Lists
+
+Thu, 24 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/best-movies-2026/
+
+Blockbusters, indie darlings, and award magnets make up the best films of the year.
+---------
+
+# Ryan Gosling's 156-Minute Sci-Fi Epic Bows to "Dunesday" After Losing 1,500+ Theaters
+
+Movie News, Project Hail Mary, Ryan Gosling, Box Office Milestones, Sci-Fi, Adventure
+
+Wed, 23 Dec 2026 23:30:16 GMT
+
+https://movieweb.com/project-hail-mary-december-2026-box-office/
+
+Despite losing screens, the acclaimed hit already achieved its goal behind its strategic release.
+---------
+
+# 69 Years Later, One of the "Greatest Movies Ever Made" Is Being Removed From Free Streaming
+
+Movie News, 12 Angry Men, Tubi, Coming/Leaving Streaming
+
+Wed, 23 Dec 2026 23:30:16 GMT
+
+https://movieweb.com/12-angry-men-leaving-streaming-free-tubi-december-2026/
+
+The masterpiece holds a flawless 100% Rotten Tomatoes score.
+---------
+
+# Scarlett Johansson's 107-Minute Cyberpunk Action Remake Is Being Removed From Streaming
+
+Movie News, Ghost in the Shell, Tubi, Coming/Leaving Streaming, Scarlett Johansson, Sci-Fi, Action
+
+Wed, 23 Dec 2026 22:30:17 GMT
+
+https://movieweb.com/ghost-in-the-shell-leaving-streaming-free-tubi-december-2026/
+
+Johansson's remake has a 42% Rotten Tomatoes score, while the original is a 97%-rated sci-fi masterpiece.
+---------
+
+# '12 12 12' Creators Confirm Fate of Star-Studded Crime Thriller After 1 Season
+
+TV News, 12 12 12
+
+Wed, 23 Dec 2026 22:02:25 GMT
+
+https://movieweb.com/12-12-12-season-2-not-happening/
+
+After an intense Season finale, here's what we know about the possibility of a '12 12 12' Season 2.
+---------
+
+# The 12 Best TV Shows of 2026
+
+TV Lists
+
+Wed, 23 Dec 2026 22:00:16 GMT
+
+https://movieweb.com/best-tv-shows-2026/
+
+2026 wasn't the best year for television, but these gems stand out as the must-watch entries.
+---------
+
+# Clint Eastwood's Cause of Death Officially Confirmed
+
+Movie News, Clint Eastwood
+
+Wed, 23 Dec 2026 21:42:54 GMT
+
+https://movieweb.com/clint-eastwood-cause-of-death-confirmed/
+
+Oscar-winning director/actor/producer Clint Eastwood lived an incredible life, spending more than half a century delivering impactful stories in film.
+---------
+
+# Jenna Ortega's "Nasty' New Thriller Officially Confirms Release Date After Major Title Dispute
+
+Movie News, Jenna Ortega, Nasty, Jennifer Aniston, Naughty
+
+Wed, 23 Dec 2026 21:34:46 GMT
+
+https://movieweb.com/nasty-jenna-ortega-release-date/
+
+Following a star-studded dispute between studios, the new Jenna Ortega thriller is officially headed to theaters.
+---------
+
+# Jake Gyllenhaal's 'Road House' Hits Major Legal Roadblock Ahead of Sequel Release
+
+Movie News, Road House 2, Jake Gyllenhaal, Prime Video, Drama, Action
+
+Wed, 23 Dec 2026 21:32:41 GMT
+
+https://movieweb.com/road-house-remake-marc-toberoff/
+
+Jake Gyllenhaal's 'Road House 2' faces legal threat prior to release.
+---------
+
 # Yellowstone Is Officially Starting A New Dutton Era With Missing Character’s 2027 Return
 
 TV, Marshals, Marshals - Season 2, Yellowstone
