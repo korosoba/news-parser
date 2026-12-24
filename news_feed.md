@@ -1,3 +1,443 @@
+# The Event Horizon Franchise Changes Forever With Major Lore Expansion In Its New 5-Part Pandemonium Comic Series
+
+Comics, Event Horizon
+
+Thu, 24 Dec 2026 20:03:18 GMT
+
+https://screenrant.com/event-horizon-pandemonium-heaven/
+
+Event Horizon just got a major mythology expansion, as its new five-part Pandemonium comic series introduces a terrifying new realm.
+---------
+
+# 16 Years Later, Walton Goggins Still Hasn't Topped His 97% RT Crime Drama
+
+Classic TV, Walton Goggins
+
+Thu, 24 Dec 2026 20:00:18 GMT
+
+https://screenrant.com/justified-walton-goggins-best-show/
+
+Walton Goggins has been in many, many hit shows, but his performance in one series in particular still stands out among the rest of his work.
+---------
+
+# Steve Rogers' Mjölnir Worthiness In Avengers: Doomsday Ending Clarified By Joe Russo
+
+Movies, Avengers: Doomsday, Marvel Cinematic Universe
+
+Thu, 24 Dec 2026 19:58:49 GMT
+
+https://screenrant.com/avengers-doomsday-ending-steve-rogers-worthy-mjolnir-russo-brothers/
+
+One of the biggest questions after Avengers: Doomsday revolves around Steve Rogers' worthiness, and the director has finally addressed it.
+---------
+
+# 3 Best Movies To Watch On Disney+ This Christmas Weekend (December 25-27)
+
+Movies, Disney+, Recommendation
+
+Thu, 24 Dec 2026 19:30:19 GMT
+
+https://screenrant.com/best-disney-plus-movies-watch-weekend-december-26/
+
+The best movies to watch on Disney+ this weekend are a massive Christmas classic, Dwayne Johnson's hit adventure, and a Robert Eggers horror.
+---------
+
+# 10 Most Watched TV Streaming Debuts Of All Time
+
+Streaming TV
+
+Thu, 24 Dec 2026 19:30:19 GMT
+
+https://screenrant.com/most-watched-streaming-tv-show-first-season-premieres-ever/
+
+Some TV shows can brag about breaking records on streaming with their first seasons, as they were viewed by millions over a short period of time.
+---------
+
+# Award-Winning Psychological Thriller Series Unveils Final Season After 10-Year Wait
+
+TV, Doctor Foster
+
+Thu, 24 Dec 2026 19:15:27 GMT
+
+https://screenrant.com/doctor-foster-season-3-trailer-bbc-release-date/
+
+Nearly a decade after its second season, the BBC's acclaimed drama Doctor Foster unveils its season 3 trailer and official premiere date.
+---------
+
+# Avengers: Secret Wars Director Clarifies How Doomsday's Post-Credits Scene Sets Up Battleworld
+
+Superheroes, Avengers: Doomsday, Avengers: Secret Wars, Marvel Cinematic Universe
+
+Thu, 24 Dec 2026 19:12:50 GMT
+
+https://screenrant.com/avengers-doomsday-post-credits-scene-red-hulk-secret-wars-russo-brothers/
+
+Avengers: Doomsday directors Joe and Anthony Russo have unpacked how the ending of the latest Marvel Cinematic Universe film teases Secret Wars.
+---------
+
+# DC Confirms Permanent New Status Quo For Wonder Woman As A Mother
+
+Comics, Wonder Woman, DC Comics
+
+Thu, 24 Dec 2026 19:00:18 GMT
+
+https://screenrant.com/wonder-woman-baby-steve-new-status-quo/
+
+Wonder Woman’s decision to move her daughter Trinity off of Earth is smart, but there's a chance that she'll still be in danger.
+---------
+
+# What's Coming To HBO Max In January 2027: Full List Of TV Shows & Movies
+
+Streaming TV, HBO Max
+
+Thu, 24 Dec 2026 19:00:18 GMT
+
+https://screenrant.com/movies-shows-coming-to-hbo-max-january-2027/
+
+HBO Max has a packed January, from the return of shows like The Pitt, to several classic cinematic Westerns, and Robert Pattinson's latest thriller.
+---------
+
+# 10 Most Anticipated Historical Novels Of 2027
+
+Books
+
+Thu, 24 Dec 2026 19:00:18 GMT
+
+https://screenrant.com/most-anticipated-historical-novels-of-2027/
+
+There are many amazing books releasing in 2027, but these ten novels are going to be amazing for fans of history and historical fiction.
+---------
+
+# Tamagotchi Meets Animal Crossing in New Cozy Steam Game Coming This Winter
+
+Anime, Animal Crossing
+
+Thu, 24 Dec 2026 20:20:11 GMT
+
+https://www.cbr.com/pocket-bits-trailer-steam-q1-2027-release/
+
+Next year, Steam introduces a new type of virtual pet simulator with gameplay that invokes the creative spirit of the Animal Crossing series.
+---------
+
+# 10 Perfect Sega Dreamcast RPGs, Ranked
+
+Games, dreamcast, sega, RPG
+
+Thu, 24 Dec 2026 20:15:11 GMT
+
+https://www.cbr.com/perfect-sega-dreamcast-rpgs-ranked-list/
+
+Sega Dreamcast games like Skies of Arcadia are the best RPGs on the console.
+---------
+
+# Nosferatu Director's New Werewolf Movie Sets Unwanted Rotten Tomatoes Record
+
+Movies, Horror, Werwulf, Nosferatu, The Witch, The Lighthouse, The Northman
+
+Thu, 24 Dec 2026 20:08:48 GMT
+
+https://www.cbr.com/nosferatu-director-werwulf-movie-sets-unwanted-rotten-tomatoes-record/
+
+Critics are completely torn over the latest terror from famed Nosferatu director.
+---------
+
+# Adria Arjona's 93-Minute R-Rated Action Thriller Is an HBO Max Hit After Just 1 Day
+
+Movies, Onslaught, Thriller, A24
+
+Thu, 24 Dec 2026 20:00:12 GMT
+
+https://www.cbr.com/adria-arjona-onslaught-action-thriller-success-hbo-december-2026/
+
+Adria Arjona's A24 R-rated action thriller finds redemption on streaming.
+---------
+
+# Avengers: Doomsday Officially Breaks Star Wars' 11-Year Box Office Record
+
+Movies, Marvel, Marvel Comics, Avengers, Avengers: Doomsday, Avengers: Doomsday (2026), MCU
+
+Thu, 24 Dec 2026 19:42:09 GMT
+
+https://www.cbr.com/avengers-doomsday-officially-breaks-star-wars-11-year-box-office-record/
+
+Cross off another unbelievable box office mark for Avengers: Doomsday — this time pushing Star Wars aside.
+---------
+
+# 10 Long-Running Anime Series With Virtually No Filler
+
+Anime, Hunter X Hunter, Jojo's Bizarre Adventure, Innovation
+
+Thu, 24 Dec 2026 19:15:11 GMT
+
+https://www.cbr.com/long-running-anime-no-filler/
+
+Anime series like Gintama and Hunter x Hunter might be long, but they still keep filler to a minimum.
+---------
+
+# PlayStation & Xbox RPG Will Officially Shut Down January 31
+
+Games, PlayStation 5, PlayStation (Original), RPG, Xbox Series X (1)
+
+Thu, 24 Dec 2026 19:00:11 GMT
+
+https://www.cbr.com/playstation-xbox-rpg-officially-shut-down-january-31/
+
+PlayStation and Xbox fans need to say goodbye to a popular RPG before it's officially shut down in January.
+---------
+
+# John Wick Meets Home Alone Action Sequel Is Ditching Netflix for Peacock in January
+
+Movies, Nobody 2, Peacock, Action
+
+Thu, 24 Dec 2026 19:00:11 GMT
+
+https://www.cbr.com/nobody-2-coming-to-peacock-january-2027/
+
+The movie stars an unlikely action hero and is finding a new streaming home soon.
+---------
+
+# Avengers: Doomsday's End Credit Scene Is Explained By One Must-Read Comic
+
+Comics, Avengers: Doomsday
+
+Thu, 24 Dec 2026 19:00:11 GMT
+
+https://www.cbr.com/avengers-doomsdays-end-credit-scene-secret-wars-planet-hulk/
+
+The most bewildering MCU stinger yet does have an explanation.
+---------
+
+# A Christmas Carol’s Best Line Is the Greatest Quote in Book History
+
+Books, books, A Christmas Carol
+
+Thu, 24 Dec 2026 19:00:11 GMT
+
+https://www.cbr.com/christmas-carol-best-quote-book-history/
+
+From one of the most iconic festive stories of all time, the best line in this Charles Dickens classic is severly underated but leaves a merry mark
+---------
+
+# Emily in Paris S6: Getting ABBA Exactly Right Was the Wrong Move | Collider BTS
+
+TV, Emily in Paris
+
+Thu, 24 Dec 2026 20:16:52 GMT
+
+https://collider.com/video/emily-in-paris-s6-getting-abba-exactly-right-was-the-wrong-move-collider-bts/
+
+Emily in Paris costume designer Marylin Fitoussi takes us behind the scenes of the Netflix series, revealing the inspiration, creative decisions, and unexpected challenges behind its signature fashion. From designing a custom wedding dress to transforming Lily Collins' wardrobe, Fitoussi explains how clothing reflects each character's emotional journey.
+---------
+
+# The Hunger Games Star’s Cancelled 3-Part Western Is Finding New Life
+
+TV News, Tom Blyth, Billy the Kid, Western, The Hunger Games
+
+Thu, 24 Dec 2026 20:00:12 GMT
+
+https://collider.com/billy-the-kid-western-series-tom-blyth-digital-success/
+
+The underrated Western series Billy the Kid, starring Tom Blyth, is being rediscovered on streaming. Find out more.
+---------
+
+# Prime Video’s Brutal 8-Part Historical Epic Is the Perfect Weekend Binge
+
+TV Features, Game Of Thrones, Prime Video, James Norton, Nikolaj Coster-Waldau
+
+Thu, 24 Dec 2026 19:58:12 GMT
+
+https://collider.com/game-of-thrones-replacement-series-king-and-conqueror-miniseries/
+
+King & Conqueror is an eight-episode historical epic on Prime Video starring Game of Thrones’ Nikolaj Coster-Waldau as William the Conqueror.
+---------
+
+# Netflix’s Denzel Washington Remake Officially Cancelled
+
+TV News, Man on Fire, Yahya Abdul-Mateen II, Scoot McNairy, Netflix
+
+Thu, 24 Dec 2026 19:36:08 GMT
+
+https://collider.com/netflix-man-on-fire-season-2-cancelled/
+
+Netflix has opted not to renew Wonder Man star Yahya Abdul-Mateen II’s Man on Fire remake for a second season. Read on for more.
+---------
+
+# 7 HBO Shows Where Every Episode Is a 10/10
+
+TV, HBO, The Sopranos, The Wire, Succession
+
+Thu, 24 Dec 2026 19:09:12 GMT
+
+https://collider.com/hbo-shows-every-episode-perfect/
+
+From the crime drama masterpiece The Sopranos to the WWII miniseries Band of Brothers, every episode of these HBO shows is genuinely perfect.
+---------
+
+# Move Over ‘MobLand,’ an 8-Part British Crime Series Is Officially Being Resurrected on Digital
+
+TV News, MobLand, mcmafia, James Norton, Crime
+
+Thu, 24 Dec 2026 19:00:12 GMT
+
+https://collider.com/mcmafia-james-norton-mobland-replacement-streaming-success/
+
+After MobLand, another British gangster drama starring an actor who was once a James Bond favorite is drawing an audience on streaming.
+---------
+
+# Every LCD Soundsystem Album, Ranked
+
+Music Features, Music, Indie, Rock, Punk
+
+Thu, 24 Dec 2026 18:20:12 GMT
+
+https://collider.com/lcd-soundsystem-albums-ranked/
+
+LCD Soundsystem has released five studio albums to date, including Sound of Silver and American Dream, but which one is the best overall?
+---------
+
+# 8 Most Perfect Sitcoms of the 2010s, Ranked
+
+TV, Sitcom, Comedy, Modern Family, Parks and Recreation
+
+Thu, 24 Dec 2026 18:18:12 GMT
+
+https://collider.com/perfect-sitcoms-2010s-ranked/
+
+Brooklyn Nine-Nine, Modern Family, Schitt’s Creek, Veep, and more make up our list of the most perfect sitcoms of the 2010s.
+---------
+
+# 8 Sci-Fi Books Where Every Chapter Is a Masterpiece
+
+Books and Comics, Books, Science Fiction, Dune, Never Let Me Go
+
+Thu, 24 Dec 2026 18:08:12 GMT
+
+https://collider.com/sci-fi-books-every-chapter-masterpiece/
+
+From epics like Hyperion to anti-war tales like Slaughterhouse-Five, these sci-fi books are triumphs where every chapter is a masterpiece on its own.
+---------
+
+# Disney’s Next Big Fantasy Series Could Be the Epic ‘The Lord of the Rings’ Fans Need
+
+TV Features, The Lord of the Rings, Eragon, Disney+, Fantasy
+
+Thu, 24 Dec 2026 18:03:12 GMT
+
+https://collider.com/disney-eragon-next-lord-of-the-rings-series/
+
+Disney's new Eragon adaptation will feel more like Lord of the Rings than many other fantasy series today. Its earnestness and YA label are strengths.
+---------
+
+# Netflix's 95-Minute Action Thriller Crowned One of the Biggest Streaming Hits of the Year
+
+Movie News, Apex, Action, Thriller, Charlize Theron
+
+Thu, 24 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/apex-imdb-most-popular-movies-2026/
+
+The thriller has secured another impressive achievement following its massive Netflix debut.
+---------
+
+# Kiefer Sutherland's Binge-Worthy '24' Replacement Officially Gets Major New Release 7 Years After Cancellation
+
+Movie News, Designated Survivor, Kiefer Sutherland, Thriller, Blu-ray
+
+Thu, 24 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/designated-survivor-kiefer-sutherland-blu-ray-release/
+
+Lionsgate Home Entertainment is releasing 'Designated Survivor' on Blu-ray, bringing all three seasons of the Kiefer Sutherland thriller to disc.
+---------
+
+# 6 Biggest Marvel Character Assassinations in 'Avengers: Doomsday'
+
+Movie Lists, Avengers: Doomsday, Superhero, The Avengers, Marvel Cinematic Universe
+
+Thu, 24 Dec 2026 19:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-characters-ruined/
+
+'Avengers: Doomsday' was always meant to uproot the MCU, but it actively destroys some of the franchise's best moments in the process.
+---------
+
+# Netflix, Apple & Amazon Quietly Cancel 10 Major TV Shows Ahead of 2027
+
+TV News, Apple TV, Netflix, Prime Video, Peacock, Hulu, Sugar, Brothers, Dark Matter, Star City, XO, Kitty, Man on Fire, The Miniature Wife, Citadel, The Beauty, A Thousand Blows
+
+Thu, 24 Dec 2026 18:19:44 GMT
+
+https://movieweb.com/netflix-apple-amazon-shows-canceled-2026/
+
+'Sugar,' "Man on Fire,' and more than half a dozen other shows have officially been canceled as the calendar moves from 2026 to 2027.
+---------
+
+# Clint Eastwood's 132-Minute War Thriller Resurfaces on Free Streaming After Hollywood Icon's Death
+
+Movie News, American Sniper, Hot on Streaming, Clint Eastwood, War, Thriller
+
+Thu, 24 Dec 2026 18:00:17 GMT
+
+https://movieweb.com/american-sniper-clint-eastwood-streaming-free-december-2026/
+
+Clint Eastwood's highest-grossing movie as a director has quickly become a free streaming hit 12 years later.
+---------
+
+# 8 Years Later, Netflix's 2-Part Cyberpunk Sci-Fi Deserves Its Cult Classic Status
+
+Features, Altered Carbon, Sci-Fi, Netflix
+
+Thu, 24 Dec 2026 18:00:17 GMT
+
+https://movieweb.com/altered-carbon-streaming-recommendation/
+
+It could soon be replaced by a rare successor within the same subgenre.
+---------
+
+# Ryan Reynolds' New R-Rated Movie Faces Major Release Setback After 4 Years in Development
+
+Movie News, Animal Friends, Ryan Reynolds, Comedy, Action
+
+Thu, 24 Dec 2026 17:34:20 GMT
+
+https://movieweb.com/animal-friends-removed-release-calendar/
+
+Ryan Reynolds, one of the biggest names in R-rated comedy, cannot seem to get one particular movie into theaters after a new delay.
+---------
+
+# 3 Great Prime Video Series to Binge-Watch This Weekend (Dec 26-27)
+
+Features, Prime Video, Blade Runner 2099, Overcompensating, The Greatest
+
+Thu, 24 Dec 2026 17:00:17 GMT
+
+https://movieweb.com/prime-video-series-binge-december-26-2026/
+
+2026 has been a great year for Prime Video subscribers, but the streamer has a lot more to offer beyond The Boys Season 5 and Neagley Season 1.
+---------
+
+# 'Frisco King' Stars Reveal Which Taylor Sheridan Characters They Want to Crossover With
+
+Exclusives, Frisco King, Paramount Plus, Crime
+
+Thu, 24 Dec 2026 17:00:17 GMT
+
+https://movieweb.com/frisco-king-tulsa-king-crossover/
+
+The supporting cast of 'Frisco King' want more time with their 'Tulsa King' predecessors.
+---------
+
+# Netflix's Hit Crime Thriller Cuts 4 Cast Members After Season 2 Renewal
+
+TV News, Nemesis, Thriller, Netflix
+
+Thu, 24 Dec 2026 16:59:47 GMT
+
+https://movieweb.com/netflix-nemesis-season-2-cast-changes/
+
+Budget cuts are reshaping the series, while co-creator Courtney A. Kemp remains committed to filming in Los Angeles.
+---------
+
 # Sarah Michelle Gellar Proved Buffy & Angel Were Perfect For Each Other 24 Years Ago
 
 Classic TV, Buffy The Vampire Slayer
