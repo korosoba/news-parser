@@ -1,3 +1,355 @@
+# December 31 Is Going To Be A Rough Day For PlayStation Gamers
+
+Gaming, PlayStation
+
+Thu, 24 Dec 2026 06:30:18 GMT
+
+https://screenrant.com/playstation-store-december-31-removals-delistings/
+
+Eight PlayStation games face delistings or online shutdowns on December 31, including free Dave the Diver DLC.
+---------
+
+# Pedro Pascal's 30-Episode Thriller Is One Of Netflix's Best Shows
+
+Classic TV, Masked Recs
+
+Thu, 24 Dec 2026 06:30:18 GMT
+
+https://screenrant.com/narcos-pedro-pascal-netflix-best-thriller-series/
+
+It feels like Pedro Pascal is everywhere these days, and one of his best performances back in the 2010s makes it easy to see why he's now a megastar.
+---------
+
+# Dungeons & Dragons' Best Subclass Of 2026 Just Got Even Better
+
+Tabletop, Dungeons and Dragons, tabletop games
+
+Thu, 24 Dec 2026 06:01:18 GMT
+
+https://screenrant.com/dungeons-dragons-best-subclass-2026-sorrow-knight-buff/
+
+One of the best Dungeons and Dragons subclasses released in 2026 has officially been enhanced with a new buff issued by Wizards of the Coast.
+---------
+
+# All 65 Episodes Of Netflix's 10/10 Action Series Are Perfect From Start To Finish
+
+TV, Masked Recs
+
+Thu, 24 Dec 2026 06:01:18 GMT
+
+https://screenrant.com/cobra-kai-netflix-action-series-perfect-episodes/
+
+Bruising fight sequences share the spotlight with character studies of flawed, believable antiheroes in Netflix's six-season martial arts masterpiece.
+---------
+
+# Steam Adds Another 8 Free Games You Can Download Now (December 24)
+
+Gaming, Steam
+
+Thu, 24 Dec 2026 05:30:17 GMT
+
+https://screenrant.com/steam-8-free-games-december-24-2026/
+
+Discover eight new free Steam games, including shooters, RPGs, horror, fishing, and billiards.
+---------
+
+# Pokémon Gen 4 Starter Redesigns Shown Off In Latest Merch Collection
+
+Gaming, Pokemon Diamond and Pearl, Pokemon
+
+Thu, 24 Dec 2026 05:00:18 GMT
+
+https://screenrant.com/pokemon-gen-4-starters-new-designs-dolly-noire-collection/
+
+Pokémon has officially unveiled new designs for its Gen 4 starters of Piplup, Chimchar, and Turtwig as a part of a brand-new Dolly Noire collection.
+---------
+
+# Apple TV's 19-Episode Sci-Fi Series Has One Of Its Best Casts & It's The Perfect Binge
+
+Streaming TV, Masked Recs
+
+Thu, 24 Dec 2026 04:45:18 GMT
+
+https://screenrant.com/dark-matter-apple-tv-sci-fi-cast-perfect-binge/
+
+Apple TV is the streaming home of a highly acclaimed 19-episode sci-fi book adaptation that boasts an incredible cast and is also perfectly bingeable.
+---------
+
+# Jurek’s Fate & Jonah’s Family Twist In Nocturne Season 1 Cliffhanger Ending Clarified By Showrunners
+
+TV, Nocturne, Nocturne - Season 1
+
+Thu, 24 Dec 2026 04:42:49 GMT
+
+https://screenrant.com/nocturne-season-1-ending-jurek-fate-jonah-family-twist-joffe-hlavin/
+
+The Nocturne season 1 finale leaves Jurek’s fate uncertain while revealing the truth about Jonah’s family, setting up major questions for season 2.
+---------
+
+# Tom Holland & Amanda Seyfried’s 10-Part Psychological Thriller Deserves Its 92% Audience Score
+
+Streaming TV, Masked Recs
+
+Thu, 24 Dec 2026 04:33:18 GMT
+
+https://screenrant.com/the-crowded-room-tom-holland-amanda-seyfried-psychological-thriller-watch/
+
+Tom Holland and Amanda Seyfried lead The Crowded Room, a 10-part Apple TV psychological thriller that deserves its 92% Rotten Tomatoes audience score.
+---------
+
+# J.K. Rowling’s 24-Episode HBO Crime Thriller Has One Of TV’s Most Electrifying Detective Duos
+
+Streaming TV, Masked Recs
+
+Thu, 24 Dec 2026 04:15:18 GMT
+
+https://screenrant.com/jk-rowling-cb-strike-hbo-24-episode-crime-thriller-best-detective-duo/
+
+Based on J.K. Rowling’s novels, HBO’s C.B. Strike follows two private detectives whose partnership elevates its 24 episodes of crime and mystery.
+---------
+
+# Jonathan Majors Finally Learns What Avengers: Doomsday Did to Kang
+
+Movies, Jonathan Majors, Avengers: Doomsday
+
+Thu, 24 Dec 2026 04:57:38 GMT
+
+https://www.cbr.com/jonathan-majors-avengers-doomsday-support/
+
+Jonathan Majors finds out about his MCU character's fate in Avengers: Doomsday.
+---------
+
+# Netflix's Most Complex Sci-Fi Thriller Still Hits Hard (& It's an Easy 3-Season Binge)
+
+TV, Dark, Netflix, Sci-Fi
+
+Thu, 24 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/netflix-dark-most-complex-sci-fi-thriller-still-hits-hard/
+
+There are many shows and movies that explore time travel, but Netflix delivered Dark, which does it perfectly and hits hard.
+---------
+
+# 10 Marvel Villains Powerful Enough to Take Down Santa Claus
+
+Comics, Marvel
+
+Thu, 24 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/villains-who-could-defeat-marvels-santa/
+
+These Marvel antagonists will have no problem with taking down Santa, in the hopes of ruining the festive season.
+---------
+
+# 48 Years Ago, Sally Brown Told the Story of Santa Claus and His 'Rain Gear'
+
+Comics, Peanuts, CSBG, CSBG Advent Calendar
+
+Thu, 24 Dec 2026 04:28:30 GMT
+
+https://www.cbr.com/peanuts-sally-brown-santa-claus-rain-gear/
+
+Sally Brown is a walking ball of chaos, and she likes to just plow right through mistakes, like her story of Santa Claus and his "Rain Gear"
+---------
+
+# 10 Perfect Free Steam Games You Can Play Right Now
+
+Games, Steam
+
+Thu, 24 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/best-free-steam-games-list/
+
+Free Steam games like Team Fortress 2 are the perfect way to have fun when you're completely broke.
+---------
+
+# Gundam Brings Back Its Highest-End Model Kit With the Ultimate RX-78-2 Release
+
+Anime, Mobile Suit Gundam, merchandise, toys, bandai
+
+Thu, 24 Dec 2026 04:10:12 GMT
+
+https://www.cbr.com/gundam-rx-78-2-bandai-pg-unleashed-re-release/
+
+The PG Unleashed RX-78-2 Gundam model kit is back for a 2027 re-release.
+---------
+
+# 15 Years Later, 6-Season CBS Sitcom Becomes Major Streaming Hit After Netflix Debut
+
+TV, 2 Broke Girls
+
+Thu, 24 Dec 2026 04:03:52 GMT
+
+https://www.cbr.com/2-broke-girls-sitcom-netflix-nielsen-december-2026/
+
+Arriving on Netflix for the first time ever has turned the canceled sitcom into a streaming sensation.
+---------
+
+# 10 Complete Anime Series You Can Binge From Start to Finish
+
+Anime
+
+Thu, 24 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/complete-anime-series-easy-to-binge-list/
+
+Anime like Mob Psycho 100 are perfect to binge, and since they're already finished, you won't have to wait for new episodes.
+---------
+
+# 5 Masterpiece Isekai Anime That Make Mushoku Tensei Feel Small
+
+Anime, Mushoku Tensei: Jobless Reincarnation, Isekai
+
+Thu, 24 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/masterpiece-isekai-anime-better-mushoku-tensei/
+
+Mushoku Tensei is an all-round masterpiece of the isekai genre, and only the best of the best can make its flaws noticeable.
+---------
+
+# James Wan's $123M Conjuring Spinoff Sequel Delayed After 8-Year Wait
+
+Movies, The Revenge of La Llorona, The Curse of La Llorona
+
+Thu, 24 Dec 2026 03:32:18 GMT
+
+https://www.cbr.com/james-wan-revenge-of-la-llorona-conjuring-spinoff-delayed-may-2027/
+
+The highly anticipated horror sequel gets an unfortunate update that will make fans wait even longer to finally see it.
+---------
+
+# 14 Years Later, Colin Farrell’s Prime Video Sci-Fi Remake Is Officially a Streaming Hit
+
+Movie Features, Colin Farrell, Total Recall, Sci-Fi, Prime Video
+
+Thu, 24 Dec 2026 05:26:12 GMT
+
+https://collider.com/colin-farrell-total-recall-remake-prime-video-hit-streaming-december-2026/
+
+Colin Farrell's 2012 remake of Total Recall could never match the original, but the film, now in Prime Video's top 10, is an enjoyable sci-fi flick.
+---------
+
+# Netflix Officially Says Goodbye to Kevin Costner’s Near-Perfect Fantasy
+
+Movie Features, Kevin Costner, Field of Dreams, Drama, Netflix
+
+Thu, 24 Dec 2026 05:07:12 GMT
+
+https://collider.com/kevin-costner-field-of-dreams-leaving-netflix-december-2026/
+
+Kevin Costner's 1989 baseball fantasy Field of Dreams, which helped establish him as a superstar, can only be watched on Netflix until December 31.
+---------
+
+# Forget Voldemort, This Is the Best Dark Lord in All Fantasy
+
+Books and Comics, Books, Fantasy, Harry Potter, The Lord of the Rings
+
+Thu, 24 Dec 2026 05:05:12 GMT
+
+https://collider.com/deltora-quest-shadow-lord-best-dark-lord-fantasy/
+
+Fantasy is filled with evil villains bearing the Dark Lord moniker, but the most underrated one, Deltora Quest's Shadow Lord, might just be the best.
+---------
+
+# Steve McQueen’s 172-Minute World War II Movie Is Still a Start to Finish Masterpiece
+
+Movie Reviews, The Great Escape, Steve McQueen, World War II, Charles Bronson
+
+Thu, 24 Dec 2026 04:54:12 GMT
+
+https://collider.com/steve-mcqueen-the-great-escape-ww2-movie-streaming-december-2026/
+
+63 years later, Steve McQueen’s The Great Escape, streaming on MGM+, remains a WWII masterpiece, blending action, suspense, and emotional depth.
+---------
+
+# Benedict Cumberbatch's 5-Part Psychological Drama Masterpiece Isn't an Easy Binge, but It's Worth Every Minute
+
+TV Features, Showtime, Patrick Melrose, Benedict Cumberbatch, Hugo Weaving
+
+Thu, 24 Dec 2026 04:15:12 GMT
+
+https://collider.com/benedict-cumberbatch-drama-masterpiece-patrick-melrose/
+
+Benedict Cumberbatch's performance as Patrick Melrose is like nothing the actor has done before or since.
+---------
+
+# Disney+’s 2-Season Sci-Fi Masterpiece Is Everything ‘Secret Invasion’ Should Have Been
+
+TV Features, Andor, Star Wars, Secret Invasion, Samuel L. Jackson
+
+Thu, 24 Dec 2026 04:12:12 GMT
+
+https://collider.com/marvel-secret-invasion-nick-fury-andor-luthen-rael-comparison/
+
+Marvel’s Secret Invasion could have been the MCU’s answer to Andor had it embraced the darker side of Samuel L. Jackson’s Nick Fury.
+---------
+
+# Clint Eastwood's 128-Minute Action Thriller Officially Returns to Streaming
+
+Movie Features, In the Line of Fire, Clint Eastwood, John Malkovich, Thriller
+
+Thu, 24 Dec 2026 04:03:12 GMT
+
+https://collider.com/clint-eastwood-in-the-line-of-fire-streaming-free-tubi-january-2027/
+
+Clint Eastwood's blockbuster 1993 thriller In the Line of Fire, which costars John Malkovich, finally returns to streaming on Tubi on January 1, 2027.
+---------
+
+# This 'Sullivan’s Crossing' Replacement Series From 18 Years Ago Is Your Perfect Next Binge
+
+TV Features, October Road, Sullivan's Crossing, Laura Prepon, Scott Rosenberg
+
+Thu, 24 Dec 2026 03:59:12 GMT
+
+https://collider.com/october-road-sullivan-crossing-replacement-binge/
+
+If you enjoy the small-town nostalgia of Sullivan's Crossing, then October Road is a perfect replacement series you can binge this winter!
+---------
+
+# Every Comic Book Storyline the MCU Has Wasted
+
+Books and Comics, MCU, Marvel Comics, Avengers: Doomsday, Secret Invasion
+
+Thu, 24 Dec 2026 02:03:12 GMT
+
+https://collider.com/mcu-comic-book-storylines-wasted/
+
+The MCU has done a very poor job adapting some of the most iconic storylines from Marvel Comics, including "Time Runs Out" and "Demon in a Bottle."
+---------
+
+# 5 Prime Video Action Shows That Are 10/10 Masterpieces
+
+TV, Prime Video, Action, Reacher, The Terminal List
+
+Thu, 24 Dec 2026 01:06:12 GMT
+
+https://collider.com/prime-video-action-shows-perfect-masterpieces/
+
+From the crime drama Reacher to the military thriller series The Terminal List, these Prime Video action shows are considered true masterpieces.
+---------
+
+# M. Night Shyamalan's New Blockbuster Officially Confirms Release Date Ahead of 'Remain'
+
+Movie News, M. Night Shyamalan, Remain, Horror
+
+Thu, 24 Dec 2026 06:00:32 GMT
+
+https://movieweb.com/m-night-shyamalan-movie-2028-release-date/
+
+This could be another unlikely turning point in a career full of them.
+---------
+
+# Prime Video Is Rewriting 'Rings of Power's Winning Formula For Season 4
+
+Features, The Lord of the Rings: The Rings of Power, The Lord of the Rings, Fantasy
+
+Thu, 24 Dec 2026 03:00:26 GMT
+
+https://movieweb.com/rings-of-power-sauron-captured/
+
+'The Lord of the Rings: The Rings of Power' has gotten better with each season, but it's careening toward a major narrative shift in season 4.
+---------
+
 # Avengers: Doomsday Director’s Response To Record-Setting Reviews Fuels Backlash
 
 Movies, Avengers: Doomsday, Marvel Cinematic Universe
