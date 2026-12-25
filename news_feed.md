@@ -1,3 +1,443 @@
+# Benedict Cumberbatch’s Fantasy Adaptation Explodes With 2.2 Billion Minutes Streaming Boost
+
+Movies, The Grinch, Benedict Cumberbatch
+
+Fri, 25 Dec 2026 23:45:18 GMT
+
+https://screenrant.com/benedict-cumberbatch-the-grinch-nielsen-streaming-charts-december-2026/
+
+Nearly a decade ago, Benedict Cumberbatch starred in a fantasy adaptation that's become a popular movie to stream during this holiday season.
+---------
+
+# No Fantasy Series Does Mythology & Lore Better Than Prime Video's 3-Part Adaptation
+
+Streaming TV, The Lord of the Rings: The Rings of Power, The Lord of the Rings
+
+Fri, 25 Dec 2026 23:30:18 GMT
+
+https://screenrant.com/the-rings-of-power-fantasy-series-best-lore-mythology/
+
+No fantasy adaptation is perfect, but with a strong enough foundational lore and extensive mythology, an excellent story will always shine through.
+---------
+
+# Jumanji: Open World’s Missing Next Level Character Explained By Director
+
+Movies, Jumanji: Open World
+
+Fri, 25 Dec 2026 23:30:18 GMT
+
+https://screenrant.com/jumanji-open-world-awkwafina-ming-fleetfoot-absence-jake-kasdan-explained/
+
+Exclusive: Jumanji: Open World director addresses the absence of one of Jumanji: The Next Level's main characters in the upcoming final installment.
+---------
+
+# KPop Demon Hunters: All 3 Members Of Huntrix, Ranked By Power
+
+Movies, KPop Demon Hunters
+
+Fri, 25 Dec 2026 23:30:18 GMT
+
+https://screenrant.com/kpop-demon-hunters-huntrix-rumi-mira-zoey-ranked-power/
+
+KPop Demon Hunters focuses on a band called Huntrix, made of Rumi, Mira, and Zoey. Together, they wield their pop music to fight demons.
+---------
+
+# David Corenswet Was Almost Cast As Iconic Batman Character Before James Gunn’s Superman
+
+Movies, Superman, DC Universe
+
+Fri, 25 Dec 2026 23:15:18 GMT
+
+https://screenrant.com/superman-david-corenswet-titans-nightwing-casting/
+
+Before playing the titular hero in James Gunn's Superman, David Corenswet was almost cast as a major BatFamily member years earlier.
+---------
+
+# Where To Stream And Watch Sailor Moon In 2027
+
+Anime, Sailor Moon
+
+Fri, 25 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/where-watch-stream-sailor-moon/
+
+With plenty of options available in 2027, here's how to stream the classic Sailor Moon series and its reboot, along with their respective films.
+---------
+
+# 17-Episode Sci-Fi Series Getting A 2nd Reboot Is A Masterclass In Dystopian Worldbuilding
+
+TV, Masked Recs
+
+Fri, 25 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/the-prisoner-dystopian-worldbuilding-masterclass/
+
+Across 17 episodes, this iconic sci-fi series builds an immersive but uncanny world where nothing is at it seems, but every symbol holds a new clue.
+---------
+
+# Pokémon Meets Bleach In This Supernatural Monster-Collecting RPG
+
+Gaming, Pokemon, Bleach, Steam, PC
+
+Fri, 25 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/pokemon-meets-bleach-cassette-beasts-2002/
+
+Fans of Pokémon and the legendary manga series Bleach should absolutely check out this incredible monster-collecting RPG like no other.
+---------
+
+# J.K. Rowling Seemingly Calls Out Original Harry Potter Movies While Praising HBO’s Reboot
+
+TV, Harry Potter
+
+Fri, 25 Dec 2026 22:49:01 GMT
+
+https://screenrant.com/j-k-rowling-praises-hbo-harry-potter-shades-original-movies/
+
+J.K. Rowling has praised HBO Max's reboot of her beloved Harry Potter novels, however, she seems to have taken a subtle dig and the original films.
+---------
+
+# Supergirl Makes The DCU's Biggest Superman Retcon Even More Confusing
+
+Movies, Supergirl, Superman
+
+Fri, 25 Dec 2026 22:40:18 GMT
+
+https://screenrant.com/supergirl-dcu-movie-superman-krypton-parents-retcon-confusing/
+
+Superman and Supergirl, the first two chapters in James Gunn’s DC Universe, provide two very different interpretations of Krypton and its people.
+---------
+
+# Fullmetal Alchemist Celebrates 25th Anniversary With 110 Classic Scenes in New 2027 Release
+
+Anime, Fullmetal Alchemist, merchandise, Square Enix
+
+Fri, 25 Dec 2026 23:35:11 GMT
+
+https://www.cbr.com/fullmetal-alchemist-110-scenes-new-volume-release/
+
+Fullmetal Alchemist reflects back on 25 years of history with a brand-new volume that lovingly compiles dozens of unforgettable moments.
+---------
+
+# Nicolas Cage's 94-Minute Dystopian Sci-Fi Thriller Is Coming to Paramount+
+
+Movies, The Humanity Bureau, Sci-Fi, Paramount Plus
+
+Fri, 25 Dec 2026 23:30:12 GMT
+
+https://www.cbr.com/the-humanity-bureau-sci-fi-thriller-streaming-paramount-january-2027/
+
+Nicolas Cage's forgotten sci-fi thriller The Humanity Bureau finds a new streaming home in January.
+---------
+
+# 10 RPGs That Push Players to the Limit, Ranked by Difficulty
+
+Games, Role Playing Game, Dark Souls
+
+Fri, 25 Dec 2026 23:15:12 GMT
+
+https://www.cbr.com/hard-rpgs-list-ranked-by-difficulty/
+
+RPGs like Dark Souls are so hard that players will struggle to get through them in one piece.
+---------
+
+# Calvin and Hobbes’ Best Christmas Comic Is Also Its Funniest Ever
+
+Comics, Calvin and Hobbes
+
+Fri, 25 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/calvin-and-hobbes-best-christmas-comic/
+
+Calvin and Hobbes' best Christmas comic strip features a hilarious Santa and elf moment and a touching nod to Calvin and Hobbes' friendship.
+---------
+
+# 10 Cloverfield Lane Finds New Streaming Home
+
+Movies, 10 Cloverfield Lane, Cloverfield, Thriller
+
+Fri, 25 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/10-cloverfield-lane-coming-to-paramount-plus-january-2027/
+
+The sequel to smash hit Cloverfield (2008) will be added to a streaming service in the coming days, according to a recent annoucement.
+---------
+
+# Arthur Christmas is a Forgotten Animated Christmas Fantasy Classic
+
+Movies, Arthur Christmas
+
+Fri, 25 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/arthur-christmas-animated-fantasy-christmas-classic/
+
+Who knew that this often-misplaced gem would perhaps be the best festive film of its decade?
+---------
+
+# Landman Star Billy Bob Thornton's 4-Season Legal Drama Is a Netflix Hit After Just 1 Day
+
+TV, Goliath, Netflix, Landman
+
+Fri, 25 Dec 2026 22:30:11 GMT
+
+https://www.cbr.com/goliath-netflix-streaming-success-december-2026/
+
+Before Landman, Billy Bob Thornton played a washed-up lawyer in an underrated legal drama.
+---------
+
+# 10 Untouchable ‘80s Anime That Nobody Remembers
+
+Anime
+
+Fri, 25 Dec 2026 22:15:11 GMT
+
+https://www.cbr.com/best-forgotten-1980s-anime-list/
+
+'80s anime like Future Policeman Urashiman are mostly forgotten, but they should be considered classics.
+---------
+
+# Fallout Meets Stardew Valley in New Post-Apocalyptic Game You Can Try for Free
+
+Games, Fallout, Stardew Valley, Indie Games
+
+Fri, 25 Dec 2026 22:00:11 GMT
+
+https://www.cbr.com/fallout-meets-stardew-valley-new-post-apocalyptic-game-try-for-free/
+
+A new Steam game that feels like a blend of Stardew Valley and the apocalypse is here, and the demo is free to play before the game finally launches.
+---------
+
+# J.J. Abrams and Steven Spielberg's $260 Million Sci-Fi Blockbuster Is Coming to Paramount+
+
+Movies, Super 8, Paramount Plus, Sci-Fi
+
+Fri, 25 Dec 2026 22:00:11 GMT
+
+https://www.cbr.com/super-8-coming-to-paramount-plus-january-2027/
+
+Abrams' sci-fi blockbuster is a love letter to the 1970s and is coming to Paramount+ soon.
+---------
+
+# The 10 Best Comedy Shows To Watch With Your Family, Ranked
+
+TV, Comedy, Abbott Elementary, Bob's Burgers, Phineas and Ferb
+
+Fri, 25 Dec 2026 23:44:12 GMT
+
+https://collider.com/best-comedy-shows-watch-with-family-ranked/
+
+The best comedy shows to watch with your family bring generations together, as seen in series like Man vs. Bee, Modern Family, and Abbott Elementary.
+---------
+
+# J.K. Rowling Officially Delivers Her Verdict on HBO’s ‘Harry Potter’ Series
+
+TV News, Harry Potter, HBO Max, J.K. Rowling, Mark Mylod
+
+Fri, 25 Dec 2026 23:31:28 GMT
+
+https://collider.com/harry-potter-series-jk-rowling-review/
+
+J.K. Rowling officially delivers her verdict on HBO’s new Harry Potter series.
+---------
+
+# Netflix Removes Tom Hanks’ $768 Million Mystery Thriller Ahead of Reboot
+
+Movie News, The Da Vinci Code, Netflix, Drama, Mystery
+
+Fri, 25 Dec 2026 23:30:12 GMT
+
+https://collider.com/the-da-vinci-code-tom-hanks-leaving-netflix-january-2027/
+
+Netflix is officially removing Tom Hanks and Ron Howard's blockbuster adaptation of Dan Brown's The Da Vinci Code on January 1, 2027.
+---------
+
+# 3 Best Action Thrillers To Watch on Netflix This Weekend (December 26-27)
+
+Movie, Netflix, Thriller, Carry-On, Cliffhanger
+
+Fri, 25 Dec 2026 23:19:12 GMT
+
+https://collider.com/best-netflix-action-thrillers-watch-weekend-december-26-2026/
+
+From seasonal watches like Carry On to '90s classics like Cliffhanger, these are the best action thrillers you can watch on Netflix this weekend.
+---------
+
+# The 6 Greatest YA Books of the 2000s
+
+Books and Comics, YA, Books, The Hunger Games, Stephanie Meyer
+
+Fri, 25 Dec 2026 22:59:12 GMT
+
+https://collider.com/best-ya-books-2000s/
+
+From The Hunger Games to Twilight and The Book Thief, these six YA novels shaped what a generation of teens read in the 2000s.
+---------
+
+# 3 Best Movies on Prime Video To Watch This Weekend (Dec 26-27)
+
+Movie, Elf, Oh. What. Fun., Prime Video, Rocky
+
+Fri, 25 Dec 2026 22:48:12 GMT
+
+https://collider.com/best-prime-video-movies-watch-weekend-december-26-2026/
+
+Rocky, Elf, and Oh. What. Fun. make up our list of the best movies to watch this weekend.
+---------
+
+# The 20 Best Classic Rock Songs, Ranked Once and for All
+
+Music Features, Music, Rock, Queen, Elton John
+
+Fri, 25 Dec 2026 22:31:12 GMT
+
+https://collider.com/best-classic-rock-songs/
+
+"We Will Rock You" by Queen and "Layla" by Derek and the Dominos are among the best classic rock songs ever.
+---------
+
+# 5 Best Fantasy Shows Adapted From Classic Books, Ranked
+
+TV, Fantasy, Books, The Lord of the Rings: The Rings of Power, The Mists of Avalon
+
+Fri, 25 Dec 2026 22:30:12 GMT
+
+https://collider.com/best-fantasy-shows-based-on-classic-books-ranked/
+
+These fantasy shows capture the magic of classic literature while reimagining familiar stories, from Dracula to The Mists of Avalon.
+---------
+
+# 10 Classic Books Perfect To Read More Than Once
+
+Books and Comics, Books, Little Women, The Lord of the Rings, Pride and Prejudice
+
+Fri, 25 Dec 2026 22:05:12 GMT
+
+https://collider.com/classic-books-perfect-read-more-than-once/
+
+From Regency-era classics like Pride and Prejudice to dystopian gems like Atlas Shrugged, these revered books are even better on subsequent reads.
+---------
+
+# The 10 Best Neo-Westerns of All Time, Ranked
+
+Movie, No Country for Old Men, Hell or High Water, The Treasure of the Sierra Madre, Logan
+
+Fri, 25 Dec 2026 21:50:12 GMT
+
+https://collider.com/best-neo-westerns-all-time-ranked/
+
+The best neo-Westerns of all time include classics like Lonely Are the Brave alongside more recent movies like Logan and Hell or High Water.
+---------
+
+# Netflix's "Harry Potter Meets Jason Statham" Fantasy Action Series Officially Returns Next Month
+
+Movie News, Mashle: Magic and Muscles, Netflix, Coming/Leaving Streaming, Harry Potter, Jason Statham, Action, Fantasy
+
+Fri, 25 Dec 2026 23:30:16 GMT
+
+https://movieweb.com/mashle-magic-and-muscles-stream-netflix-january-2026/
+
+The 89% RT-rated series will face off against HBO's 'Harry Potter' reboot next year.
+---------
+
+# This Original 109-Minute Thriller Is Officially the Most Popular Movie of the Year
+
+Movie News, Obsession, Horror, Curry Barker
+
+Fri, 25 Dec 2026 23:00:16 GMT
+
+https://movieweb.com/obsession-most-popular-movie-2026-imdb/
+
+The R-rated hit beat 'Project Hail Mary,' 'The Odyssey,' and 'Spider-Man: Brand New Day' to top IMDb's 2026 popularity chart.
+---------
+
+# 11 Most Morally Grey 'Game of Thrones' Characters of All Time
+
+TV Lists, Game Of Thrones, House of the Dragon, A Knight Of The Seven Kingdoms, Fantasy, Game of Thrones
+
+Fri, 25 Dec 2026 23:00:16 GMT
+
+https://movieweb.com/game-of-thrones-characters-morally-gray/
+
+The hard-to-read ones are always more interesting.
+---------
+
+# Netflix's 'Bridgerton' Officially Returns With First Trailer & Release Date for Season 5
+
+TV News, Bridgerton, Romance, Netflix
+
+Fri, 25 Dec 2026 22:11:23 GMT
+
+https://movieweb.com/bridgerton-season-5-teaser-trailer/
+
+The show's first queer season is finally upon us.
+---------
+
+# Disney's New 103-Minute Fantasy Adventure Movie Officially Exits 900 Theaters
+
+Movie News, Hexed, Fantasy, Adventure, Box Office Milestones
+
+Fri, 25 Dec 2026 22:00:16 GMT
+
+https://movieweb.com/disney-hexed-900-theater-drop/
+
+Disney's latest magical adventure is entering a new chapter at the box office.
+---------
+
+# Ryan Reynolds' 111-Minute 'Top Gun'-Esque Action Movie Is One of the Year's Biggest Streaming Hits
+
+Movie News, Ryan Reynolds, Action, Adventure, Hot on Streaming, Mayday, Apple TV
+
+Fri, 25 Dec 2026 22:00:16 GMT
+
+https://movieweb.com/mayday-ryan-reynolds-action-streaming-hit-2026/
+
+The 2026 action-adventure has been a true surprise success.
+---------
+
+# Netflix’s Best 'Lioness' Replacement Needs To Be Watched Before 2026 Is Over
+
+Features, Black Doves, Netflix, Thriller, Lioness, Taylor Sheridan
+
+Fri, 25 Dec 2026 22:00:16 GMT
+
+https://movieweb.com/black-doves-recommendation/
+
+Politics and espionage converge in this gritty spy thriller already renewed for Season 3.
+---------
+
+# One of Streaming’s Biggest Shows Hits 188+ Million Views on Netflix in 1 Month
+
+TV News, From, Thriller, Netflix
+
+Fri, 25 Dec 2026 21:00:16 GMT
+
+https://movieweb.com/from-netflix-streaming-success/
+
+The series has overtaken some of television's biggest hits following an impressive month on Netflix.
+---------
+
+# 8 Brutal Action Thrillers That Beat 'Extraction' at Its Own Game
+
+Movie Lists, Action, Extraction, Thriller
+
+Fri, 25 Dec 2026 21:00:16 GMT
+
+https://movieweb.com/action-movies-better-extraction/
+
+With strong scripts and unique action sequences, these movies represent the action thriller genre at its very best.
+---------
+
+# 10 Biggest Questions After 'Werwulf's Shocking Ending, Explained
+
+Features, Werwulf, Robert Eggers, Horror
+
+Fri, 25 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/werwulf-biggest-questions-explained/
+
+Robert Eggers' abysmally bleak exploration of the werewolf myth is covered in blood, grime, and despair right up until its brutal ending.
+---------
+
 # Sydney Sweeney’s Overlooked Horror-Thriller Is Officially Getting A Streaming First In 1 Week
 
 Movies, Nocturne, Sydney Sweeney, Horror
