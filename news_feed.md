@@ -1,3 +1,421 @@
+# Why J.K. Rowling Rebooted Harry Potter Just 15 Years After Deathly Hallows
+
+Streaming TV, Harry Potter
+
+Fri, 25 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/harry-potter-hbo-show-reboot-explained/
+
+Harry Potter is back on our screens just a few hours from now, but the question remains as to why author J.K. Rowling is rebooting the franchise.
+---------
+
+# 3 Best Movies To Watch On HBO Max This Christmas Weekend (December 25-27)
+
+Movies, HBO Max, Recommendation
+
+Thu, 24 Dec 2026 23:30:18 GMT
+
+https://screenrant.com/best-hbo-max-movies-watch-weekend-december-26/
+
+The best movies to watch on HBO Max this weekend are a new John Carpenter meets The Terminator thriller, a fantasy franchise starter, and a comedy.
+---------
+
+# Harry Potter Takes Over HBO Max With A Major App Update
+
+TV, Harry Potter
+
+Thu, 24 Dec 2026 23:10:48 GMT
+
+https://screenrant.com/harry-potter-hbo-max-app-new-features/
+
+HBO Max offers its subscribers a magical surprise as its upcoming Harry Potter TV adaptation prepares for its debut in under 24 hours.
+---------
+
+# The Complete Harry Potter Timeline, Explained
+
+Books, Harry Potter
+
+Thu, 24 Dec 2026 23:01:18 GMT
+
+https://screenrant.com/harry-potter-fantastic-beasts-timeline/
+
+Here's the full Harry Potter timeline; from the founding of Hogwarts to Voldemort's origin, from the First Wizarding War to the Battle of Hogwarts!
+---------
+
+# Groundbreaking 3-Part Netflix Series Has One Of TV's Best Protagonists
+
+Streaming TV, Masked Recs
+
+Thu, 24 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/squid-game-netflix-best-tv-protagonist/
+
+Netflix has no shortage of entertaining central characters that make its best shows iconic, but none give viewers a hero as watchable as this one.
+---------
+
+# X-Men's New Fighter Is Captain America's Equal, Marvel Confirms
+
+Comics, X-Men, Captain America, Marvel
+
+Thu, 24 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/marvel-best-fighter-jitter-captain-america/
+
+One of the X-Men’s newest characters proved that they’re just as good a fighter as Captain America, showing that their potential is limitless.
+---------
+
+# 25 Years Later, Only One Cartoon Network Action Anime Is Aging Better Than Dragon Ball Z
+
+Anime, Outlaw Star
+
+Thu, 24 Dec 2026 22:30:18 GMT
+
+https://screenrant.com/cartoon-network-outlaw-star-aged-better-than-dragon-ball-z/
+
+A gorgeous gem brought to Cartoon Network's premier anime programming block, this series is still a solid watch after all this time.
+---------
+
+# Why It's A Wonderful Life's Alternate Reality Is Scarier Than Horror Movies
+
+Movies, It's a Wonderful Life
+
+Thu, 24 Dec 2026 22:20:18 GMT
+
+https://screenrant.com/its-a-wonderful-life-alternate-reality-scarier-than-horror-movies/
+
+Holiday classic It's a Wonderful Life features a dark, disturbing tone you won't find in even the most terrifying horror movies like The Others.
+---------
+
+# 7 Essential Movies To Watch Before 2027's Biggest Sequels
+
+Movies
+
+Thu, 24 Dec 2026 22:00:17 GMT
+
+https://screenrant.com/movies-to-watch-before-2027-biggest-sequels/
+
+A range of the biggest movie series of today have sequels set to hit our screens in 2027, making it well worth catching up with them before then.
+---------
+
+# 5 Cartoon Network Anime Series That Are 10/10 Masterpieces
+
+Anime, Cartoon Network
+
+Fri, 25 Dec 2026 00:15:11 GMT
+
+https://www.cbr.com/cartoon-network-anime-series-flawless-masterpieces-list/
+
+Cartoon Network anime like Yu Yu Hakusho are flawless masterpieces no anime fan should miss.
+---------
+
+# Yellowstone Fans Must Finally Discover This Gritty Western Franchise With 2 Movies & 2 TV Shows
+
+TV, Yellowstone, Mystery Road, Western
+
+Fri, 25 Dec 2026 00:00:11 GMT
+
+https://www.cbr.com/mystery-road-perfect-western-for-yellowstone-fans/
+
+Yellowstone has defined modern neo-Western television, but Australia's Mystery Road may be even better and is sure to appeal to the same fans.
+---------
+
+# Time Is Running Out to Binge The CW's 4-Season Masterpiece Before It Leaves Streaming
+
+TV, Veronica Mars, Netflix, Crime
+
+Fri, 25 Dec 2026 00:00:11 GMT
+
+https://www.cbr.com/veronica-mars-leaving-netflix-january-2027/
+
+Just a year after being added to Netflix, The CW's 4-season masterpiece drama Veronica Mars is leaving the streamer in the new year.
+---------
+
+# 5 2026 Sci-Fi Movies That Are Already 10/10 Masterpieces
+
+Movies, Sci-Fi, Project Hail Mary, Good Luck, Have Fun, Don't Die
+
+Fri, 25 Dec 2026 00:00:11 GMT
+
+https://www.cbr.com/perfect-2026-sci-fi-movies-list/
+
+From Backrooms to Project Hail Mary, 2026 has given fans some of the best masterpiece sci-fi movies in years.
+---------
+
+# 27-Year-Old LEGO Video Game Gets New Free Release With 4 Additional Tracks
+
+Games, LEGO
+
+Thu, 24 Dec 2026 23:38:12 GMT
+
+https://www.cbr.com/27-year-old-lego-video-game-gets-new-free-release-with-4-additional-tracks/
+
+The new release pairs classic '90s charm with updated features.
+---------
+
+# Solo Leveling Issues Official Apology to Fans & Promises Major Changes for 2027
+
+Anime, Solo Leveling:ARISE
+
+Thu, 24 Dec 2026 23:35:11 GMT
+
+https://www.cbr.com/solo-leveling-arise-update-developer-apology/
+
+Solo Leveling: Arise's dev team has issued a formal apology to its players after the backlash they received over the game's December 17 update.
+---------
+
+# Classic Anime Movies That Aren't as Good as You Remember
+
+Anime, Ninja Scroll, Dragon Ball Z: Broly - The Legendary Super Saiyan, Innovation
+
+Thu, 24 Dec 2026 23:15:11 GMT
+
+https://www.cbr.com/classic-anime-movies-not-good-nostalgia/
+
+Outdated storytelling, uneven pacing, and weak character development make these classic anime movies less enjoyable today.
+---------
+
+# Avengers: Doomsday Helps Hollywood Break $10B Box Office Barrier for First Time Since 2019
+
+Movies, Avengers: Doomsday, box office
+
+Thu, 24 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/avengers-doomsday-domestic-box-office-milestone-hollywood/
+
+Avengers: Doomsday has crossed $1 billion, pushing this year's total box office past an important milestone for the first time in years.
+---------
+
+# Jake Gyllenhaal’s 2005 War Movie Is Leaving Netflix in Just a Week
+
+Movies, Netflix, War, Jarhead
+
+Thu, 24 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/jarhead-leaving-netflix-december-2026/
+
+The war film is one of the most realistic depictions of military life, and will soon be leaving its streaming home.
+---------
+
+# DC Comics Just Called Out Batman Begins' Most Divisive Scene
+
+Comics, Batman Begins, Batman
+
+Thu, 24 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/batman-superman-worlds-finest-58-divisive-batman-begins-scene/
+
+Is this comic a dig at Christopher Nolan's Dark Knight?
+---------
+
+# Every Fight Scene in ‘Avengers Doomsday,’ Ranked
+
+Movie, Avengers: Doomsday, Superhero, MCU, Marvel
+
+Fri, 25 Dec 2026 00:22:12 GMT
+
+https://collider.com/avengers-doomsday-fight-scenes-ranked/
+
+Avengers: Doomsday features several standout fight scenes, including a major battle against the Sentinels and a three-way match against Doctor Doom.
+---------
+
+# Forget ‘Black Mirror,’ Paramount+’s Unsettling 10-Episode Psychological Thriller Miniseries Is Even Better
+
+TV Features, The Curse, Emma Stone, Nathan Fielder, Thriller
+
+Fri, 25 Dec 2026 00:04:12 GMT
+
+https://collider.com/the-curse-paramount-plus-thriller-series-better-than-black-mirror/
+
+The Curse might be the most unsettling psychological thriller miniseries in recent memory, outdoing even the most intense Black Mirror episodes.
+---------
+
+# CBS’ ‘Yellowstone’ Spin-Off and ‘Tracker’ Officially Return on the Same Day
+
+TV News, Marshals, Tracker, CBS, Taylor Sheridan
+
+Fri, 25 Dec 2026 00:00:12 GMT
+
+https://collider.com/tracker-marshals-return-january-2027-release-dates/
+
+The crown jewels of CBS's line-up, Tracker and Marshals, are set to return after a mid-season hiatus this January. Find out more.
+---------
+
+# Netflix's Twisty 6-Part Supernatural Thriller Beats Harlan Coben at His Own Game
+
+TV Features, Playing Gracie Darling, Netflix, Thriller, Horror
+
+Thu, 24 Dec 2026 23:58:12 GMT
+
+https://collider.com/playing-gracie-darling-netflix-supernatural-thriller-beats-harlan-coben/
+
+Netflix's supernatural thriller series Playing Gracie Darling boasts a spine-chilling twist even more sinister than Harlan Coben's shows.
+---------
+
+# Colin Farrell’s Sci-Fi Detective Series Officially Cancelled by Apple TV
+
+TV News, Apple TV, Colin Farrell, Sugar, Mireille Enos
+
+Thu, 24 Dec 2026 23:17:42 GMT
+
+https://collider.com/colin-farrell-sugar-season-3-cancelled-apple-tv/
+
+Colin Farrell’s fan-favorite detective series, Sugar, has sadly been cancelled after 2 seasons. Read on for more details.
+---------
+
+# Apple TV’s ‘For All Mankind’ Spin-Off Cancelled After 1 Season
+
+TV News, Sci-Fi, For All Mankind, Star City, Apple TV
+
+Thu, 24 Dec 2026 23:17:07 GMT
+
+https://collider.com/for-all-mankind-spin-off-star-city-season-2-cancelled/
+
+Apple TV’s For All Mankind spin-off, Star City, has been cancelled after a single season, alongside Sugar and Dark Matter.
+---------
+
+# Apple TV’s Cult Classic Sci-Fi Masterpiece Officially Cancelled After 2 Seasons
+
+TV News, Dark Matter, Apple TV, Joel Edgerton, Jennifer Connelly
+
+Thu, 24 Dec 2026 23:14:38 GMT
+
+https://collider.com/apple-tv-dark-matter-season-3-cancelled/
+
+After a long wait for Season 2, Joel Edgerton and Jennifer Connelly’s Dark Matter will not be returning for Season 3 at Apple TV.
+---------
+
+# The Russo Brothers’ Prime Video Spy Thriller Franchise Is Officially Doomed
+
+TV News, Citadel, Prime Video, Joe Russo, Anthony Russo
+
+Thu, 24 Dec 2026 23:13:11 GMT
+
+https://collider.com/russo-brothers-citadel-season-3-cancelled-prime-video/
+
+Not even the success of Avengers: Doomsday can save the Russo Brothers’ spy series Citadel, which has now been cancelled by Prime Video.
+---------
+
+# Netflix Officially Removes Matt Damon’s Very Fun 5-Part Action Franchise Soon
+
+Movie News, Netflix, Matt Damon, Jason Bourne, Paul Greengrass
+
+Thu, 24 Dec 2026 23:00:12 GMT
+
+https://collider.com/netflix-removing-matt-damon-jason-bourne-movies-december-2026/
+
+Get ready to say goodbye to Matt Damon's five-part action saga as it's being removed from Netflix at the end of the month.
+---------
+
+# 10 Greatest Agatha Christie Books of the 1930s, Ranked
+
+Books and Comics, Agatha Christie, Mystery, Murder on the Orient Express, And Then There Were None
+
+Thu, 24 Dec 2026 22:52:12 GMT
+
+https://collider.com/best-agatha-christie-books-1930s-ranked/
+
+Many of Agatha Christie’s most famous books, like Death on the Nile, were published during the 1930s, but which novel from that decade is her best?
+---------
+
+# The 10 Most Powerful Marvel Villains Who Could Replace Doctor Doom After ‘Secret Wars’
+
+Movie Lists, Avengers: Secret Wars, Marvel Cinematic Universe, Superhero, Avengers: Doomsday
+
+Fri, 25 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/marvel-villains-replace-doctor-doom/
+
+Marvel Comics has a wide array of villains to choose from, including some the MCU has already set up.
+---------
+
+# Joe Russo Faces Backlash After "Marvel Movies Are for Kids" Response to Rotten Reviews
+
+Movie News, Avengers: Doomsday, Joe Russo, Action, Adventure, Sci-Fi, Fantasy, Drama, Superhero
+
+Thu, 24 Dec 2026 23:49:44 GMT
+
+https://movieweb.com/avengers-doomsday-joe-russo-backlash/
+
+'Avengers: Doomsday' continues to garner wildly mixed reviews from critics and fans, and comments from one of its directors do not help the matter.
+---------
+
+# Goodbye 'Band of Brothers,' Netflix Finds New Streaming Hit in 2-Part War Masterpiece
+
+TV News, SAS: Rogue Heroes, Netflix, Hot on Streaming, War, Band of Brothers
+
+Thu, 24 Dec 2026 23:30:16 GMT
+
+https://movieweb.com/sas-rogue-heroes-netflix-stream-december-2026/
+
+From the creator of 'Peaky Blinders,' this 2-part sensation has a perfect 100% Rotten Tomatoes score. Season 3 drops in 2027.
+---------
+
+# One of Disney's Biggest Shows Dominates Streaming With 264+ Million Views
+
+TV News, Bluey, Disney, Family, Comedy, Adventure, Disney+
+
+Thu, 24 Dec 2026 23:00:16 GMT
+
+https://movieweb.com/bluey-disney-streaming-yougov-december-2026/
+
+Along with hit shows like 'From' and 'The Simpsons,' one of Disney's longest-running hits has topped the viewing charts for the last month.
+---------
+
+# Prime Video's (Very) R-Rated Sensation Scores 220 Days as a Global Streaming Hit
+
+TV News, Off Campus, Hot on Streaming, Romance, Prime Video
+
+Thu, 24 Dec 2026 22:00:15 GMT
+
+https://movieweb.com/off-campus-streaming-hit-220-days-prime-video-december-2026/
+
+Prime Video's biggest hit of the year continues to dominate streaming after reaching yet another major milestone.
+---------
+
+# Doctor Doom’s Origin Story Isn’t Finished Yet, 'Avengers: Secret Wars' Directors Confirm
+
+Movie News, Avengers: Doomsday, Superhero
+
+Thu, 24 Dec 2026 22:00:15 GMT
+
+https://movieweb.com/doctor-doom-origin-secret-wars/
+
+Marvel's latest villain may have more secrets than anyone realizes.
+---------
+
+# New Sylvester Stallone Movie With Rare Perfect Audience Score Officially Exits Over 1,700 Theaters
+
+Movie News, I Play Rocky, Sylvester Stallone, Biography
+
+Thu, 24 Dec 2026 21:00:16 GMT
+
+https://movieweb.com/i-play-rocky-theater-drop-december-2026/
+
+The acclaimed movie is entering a new chapter in its theatrical run.
+---------
+
+# The 10 Best Sci-Fi Books of 2026, Ranked
+
+TV Lists, Sci-Fi
+
+Thu, 24 Dec 2026 21:00:16 GMT
+
+https://movieweb.com/sci-fi-books-2026-ranked/
+
+Meet the authors who took science fiction in unexpected directions, with stories about technology, space, and much more.
+---------
+
+# 8 Best TV Show Revivals of the 21st Century, Officially Ranked
+
+TV Lists, Malcolm in the Middle: Life's Still Unfair, 24: Live Another Day, 24, Malcolm in the Middle, Dexter: Resurrection, Dexter, Scrubs, X-Men: The Animated Series, X-Men '97, X-Men, Doctor Who, Daredevil, Daredevil: Born Again, Twin Peaks
+
+Thu, 24 Dec 2026 21:00:16 GMT
+
+https://movieweb.com/best-21st-century-tv-revivals/
+
+Almost 25 years into the 21st century, the world of TV has been treated to all manner of incredible TV show revivals, but some are better than others.
+---------
+
 # The Event Horizon Franchise Changes Forever With Major Lore Expansion In Its New 5-Part Pandemonium Comic Series
 
 Comics, Event Horizon
