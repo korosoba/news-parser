@@ -1,3 +1,344 @@
+# Neil Patrick Harris' 25-Episode Fantasy Series Lives Up To Its 96% Rotten Tomatoes Score
+
+Classic TV, Masked Recs
+
+Fri, 25 Dec 2026 06:30:18 GMT
+
+https://screenrant.com/a-series-of-unfortunate-events-netflix-fantasy-neil-patrick-harris-watch/
+
+The Doogie Howser and How I Met Your Mother star leads an incredible Netflix series that still holds up almost a decade after it debuted.
+---------
+
+# Netflix's 8-Part Fantasy Series Is One Of Its Best 2026 Shows & A Visual Masterpiece
+
+Streaming TV, Masked Recs
+
+Fri, 25 Dec 2026 06:00:18 GMT
+
+https://screenrant.com/the-east-palace-netflix-fantasy-series-2026-visual-masterpiece/
+
+Fantasy TV show fans have eaten well this year, but among the genre's blockbuster franchises is a standalone Netflix series that deserves attention.
+---------
+
+# The Fourth Wing Returns in 2027 With New Card Game
+
+Gaming, PC, Fourth Wing (2023)
+
+Fri, 25 Dec 2026 06:00:18 GMT
+
+https://screenrant.com/fourth-wing-formations-2027-release-window/
+
+Fans of Fourth Wing should get excited, as the legendary fantasy series returns in 2027 with a new WizKids card game.
+---------
+
+# Stargate SG-1 Gets New Collector's Item In February 2027
+
+Gaming, Stargate
+
+Fri, 25 Dec 2026 05:30:18 GMT
+
+https://screenrant.com/stargate-sg1-december-2026-return-confirmed/
+
+Stargate SG-1 is one of the most iconic sci-fi shows of all time, and there are plenty of cool collectibles attached to it.
+---------
+
+# Steam Makes 8 Games Free To Download And Play (December 25)
+
+Gaming, Steam
+
+Fri, 25 Dec 2026 05:15:17 GMT
+
+https://screenrant.com/steam-8-free-games-download-play-december-25-2026/
+
+Discover eight free Steam games, from racing and farming to RPGs and horror, available to download and play.
+---------
+
+# Red Rising Is Finally Returning In 2027 With New Digital Card Game Adaptation
+
+Gaming, Steam
+
+Fri, 25 Dec 2026 05:00:18 GMT
+
+https://screenrant.com/red-rising-2027-new-official-release/
+
+Discover the upcoming Red Rising video game adaptation for 2027, featuring immersive gameplay and stunning visuals.
+---------
+
+# 10 Best Apple TV Shows Of 2026
+
+Streaming TV, Apple TV
+
+Fri, 25 Dec 2026 04:50:21 GMT
+
+https://screenrant.com/best-apple-tv-shows-2026-ranked/
+
+Apple TV served as the streaming home of some incredible returning and new TV shows in the year 2026, but only ten among them were complete standouts.
+---------
+
+# Avatar Legends: The Fighting Game DLC Available For Free Until December 27
+
+Gaming, Avatar: The Last Airbender
+
+Fri, 25 Dec 2026 04:24:18 GMT
+
+https://screenrant.com/avatar-legends-free-dlc-tagah-character-pack/
+
+It's been a busy year for Avatar: The Last Airbender fans and there's still something worth checking out before the Christmas break is over.
+---------
+
+# Flash's New Villain Makes Superman's Entire Rogues Gallery Look D-List
+
+Comics, DC Comics
+
+Fri, 25 Dec 2026 04:15:17 GMT
+
+https://screenrant.com/flash-new-villain-ala-kazam-powerful/
+
+The Justice League will have their hands full with this latest Flash villain.
+---------
+
+# Apple TV Cancels Its 81% RT Sci-Fi Series After 2 Seasons
+
+TV, Dark Matter, Apple TV
+
+Fri, 25 Dec 2026 04:58:25 GMT
+
+https://www.cbr.com/apple-tv-cancels-dark-matter/
+
+Apple TV is losing more of its sci-fi shows.
+---------
+
+# 10 Best Anime Christmas Episodes of All Time
+
+Anime
+
+Fri, 25 Dec 2026 04:45:12 GMT
+
+https://www.cbr.com/best-anime-christmas-episodes-all-time-list/
+
+Anime like Gintama have Christmas episodes that are perfect to watch during the holiday season.
+---------
+
+# Molly Ringwald Weighs In on the Yellowjackets Supernatural vs. Psychological Debate
+
+CBR Exclusives, Yellowjackets, Showtime
+
+Fri, 25 Dec 2026 04:39:09 GMT
+
+https://www.cbr.com/yellowjackets-season-4-molly-ringwald-wilderness-theory/
+
+Did the wilderness follow the survivors home? Yellowjackets Season 4 star Molly Ringwald shares her theory with CBR.
+---------
+
+# 10 Years Later, Dominic Cooper Reflects On How Preacher Inspired The Boys
+
+CBR Exclusives, Preacher, The Boys
+
+Fri, 25 Dec 2026 04:30:31 GMT
+
+https://www.cbr.com/preacher-the-boys-dominic-cooper-prequel-interview/
+
+Dominic Cooper shares his idea for a Preacher prequel set in Annville, Texas, and looks back on playing Jesse Custer for four seasons on AMC.
+---------
+
+# Apple TV's 'Unfilmable' Space Opera Officially Rewrote the Rules of Sci-Fi TV for the 21st Century
+
+TV, Foundation, Sci-Fi, Apple TV
+
+Fri, 25 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/apple-tv-foundation-breaks-sci-fi-rules/
+
+Apple TV's expansive sci-fi series Foundation breaks the usual rules in the best way possible, creating a new era for the genre on television.
+---------
+
+# 8 Years Ago, This Dan Didio Quote Missed The Point About Nigthwing's Role In DC Comics
+
+Comics, DC Comics, Nightwing, dick grayson
+
+Fri, 25 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/dan-didio-quote-missed-the-point-about-nigthwing-in-dc-comics/
+
+The then-DC Comics publisher didn't get the point of what makes Nightwing work as a character.
+---------
+
+# 64 Years Ago, Peanuts Confirmed That Happiness is the Gift of Giving
+
+Comics, Peanuts, CSBG Advent Calendar, CSBG
+
+Fri, 25 Dec 2026 04:17:15 GMT
+
+https://www.cbr.com/peanuts-happiness-christmas-history/
+
+In the history of Peanuts, "Happiness" has an unusual history, and we saw it in play in 1962 and 1964 in a big way.
+---------
+
+# 10 Best '90s Games, Ranked Once and for All
+
+Games, Video Games, Arcade Games
+
+Fri, 25 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/best-90s-games-of-all-time-list/
+
+Games like Doom and Fallout defined gaming in the '90s.
+---------
+
+# 6 Months Later, Mushoku Tensei Fans Finally Get the Perfect Streaming Update
+
+Anime, Mushoku Tensei: Jobless Reincarnation, Hulu
+
+Fri, 25 Dec 2026 04:10:12 GMT
+
+https://www.cbr.com/mushoku-tensei-season-3a-dub-hulu-release-date/
+
+There's good news for Mushoku Tensei fans coming in early 2027.
+---------
+
+# 10 Most Powerful Monsters in Harry Potter, Ranked
+
+Books, Harry Potter
+
+Fri, 25 Dec 2026 03:30:12 GMT
+
+https://www.cbr.com/harry-potter-most-powerful-monsters-list/
+
+This ranking prowls the Wizarding World’s most fearsome creatures from soul-stealing Dementors to plague-spreading Nundus.
+---------
+
+# 4 Best Western Movies To Watch on Prime Video Right Now
+
+Movie, Western, Prime Video, Hell or High Water, Once Upon a Time in the West
+
+Fri, 25 Dec 2026 05:51:12 GMT
+
+https://collider.com/best-western-movies-prime-video-december-2026/
+
+From Hell or High Water to Unforgiven, Prime Video has your Western needs covered.
+---------
+
+# Netflix Officially Says Goodbye to Quentin Tarantino’s Very R-Rated Crime Masterpiece 'One Upon a Time in Hollywood'
+
+Movie Features, Once Upon a Time in Hollywood, Quentin Tarantino, The Further Mis-Adventures of Cliff Booth, David Fincher
+
+Fri, 25 Dec 2026 05:28:12 GMT
+
+https://collider.com/quentin-tarantino-once-upon-a-time-in-hollywood-leaving-netflix-january-2027/
+
+Quentin Tarantino's ninth film, 2019's Once Upon a Time in Hollywood, is leaving Netflix, with December 31 your last day to watch.
+---------
+
+# 5 Greatest Stephen King Books Released Since 2010, Ranked
+
+Books and Comics, Stephen King, Doctor Sleep, The Outsider, 11.22.63
+
+Fri, 25 Dec 2026 05:07:12 GMT
+
+https://collider.com/best-stephen-king-books-since-2010-ranked/
+
+Doctor Sleep, The Outsider, and 11/22/63 are among the greatest books Stephen King has released since 2010, but which novel is the absolute best?
+---------
+
+# 2 Years Later, Clint Eastwood’s Final Movie 'Juror #2' Is Still a Masterpiece
+
+Movie Features, Clint Eastwood, Juror #2, Nicholas Hoult, Toni Collette
+
+Fri, 25 Dec 2026 04:48:12 GMT
+
+https://collider.com/clint-eastwood-juror-number-2-hbo-max-streaming-december-2026/
+
+Though films like Unforgiven get more press, Clint Eastwood’s final directorial effort, Juror #2, now on HBO Max, ended his career on a high note.
+---------
+
+# Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game
+
+TV Features, The Beast in Me, Netflix, Harlan Coben, Claire Danes
+
+Fri, 25 Dec 2026 04:05:12 GMT
+
+https://collider.com/the-beast-in-me-netflix-psychological-thriller-beats-harlan-coben/
+
+Netflix's The Beast in Me is an eight-episode thriller made for binging. Full of twists, the series is a perfect match for Harlan Coben fans.
+---------
+
+# 50 Years Later, John Wayne’s Gritty Final Western 'The Shootist' Is Still a Masterpiece
+
+Movie Features, The Shootist, John Wayne, Western, James Stewart
+
+Fri, 25 Dec 2026 04:03:12 GMT
+
+https://collider.com/john-wayne-final-movie-western-the-shootist-streaming-free-pluto-tv-december-2026/
+
+The Duke's last film, 1976's The Shootist, was an emotionally heavy movie filled with legendary stars and a real-life parallel.
+---------
+
+# CBS’ Beloved Murder Mystery Returns in 3 Weeks With a ‘Big Bang Theory’ Star
+
+TV News, Elsbeth, CBS, Carrie Preston, Simon Helberg
+
+Fri, 25 Dec 2026 04:00:12 GMT
+
+https://collider.com/elsbeth-season-4-return-january-14-2027-cbs/
+
+Elsbeth Season 4 is only three weeks away from returning to CBS following its midseason finale this month. Here's when it gets back on air.
+---------
+
+# 8 Forgotten Movies Based on Books That Are Perfect From Start to Finish
+
+Movie, Books, Never Let Me Go, Brooklyn, Stardust
+
+Fri, 25 Dec 2026 03:44:12 GMT
+
+https://collider.com/forgotten-movies-based-on-books-perfect/
+
+Not every adaptation becomes an instant classic, but these forgotten movies based on books are unmissable.
+---------
+
+# ‘Fire Country’ Spin-Off Officially Returns in January With a Surprise for Fans
+
+TV News, Fire Country, Sheriff Country, CBS
+
+Fri, 25 Dec 2026 03:30:12 GMT
+
+https://collider.com/sheriff-country-season-2-return-date-january-2027-cbs/
+
+Morena Baccarin's Sheriff Country officially returns to CBS on January 8, with the Fire Country spin-off introducing the star of Edgewater Medical.
+---------
+
+# Steven Spielberg’s WWII Masterpiece Officially Arrives on Netflix Next Week
+
+Movie News, Netflix, Steven Spielberg, Schindler's List, Streaming
+
+Fri, 25 Dec 2026 03:00:22 GMT
+
+https://collider.com/schindlers-list-streaming-netflix-january-2027/
+
+Steven Spielberg's historical masterpiece, Schindler's List, is joining Netflix on New Year's Day. Read on for more.
+---------
+
+# Clint Eastwood's "Greatest Western of All Time" Is Now One of the Biggest Movies on Streaming
+
+Movie News, The Good, the Bad and the Ugly, Apple TV, Hot on Streaming, Clint Eastwood, Western
+
+Fri, 25 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/the-good-the-bad-and-the-ugly-clint-eastwood-stream-apple-december-2026/
+
+The iconic actor died on Dec. 22, 2026, aged 96.
+---------
+
+# Natalie Portman's (Very) R-Rated Drama Saved Her Career After Star Wars
+
+Features, Star Wars, Natalie Portman, Closer, Sci-Fi, Drama, Career Arc Reframe
+
+Fri, 25 Dec 2026 01:00:16 GMT
+
+https://movieweb.com/natalie-portman-indie-films-career/
+
+Portman's lauded performance earned awards recognition and marked her first push toward more serious roles.
+---------
+
 # Why J.K. Rowling Rebooted Harry Potter Just 15 Years After Deathly Hallows
 
 Streaming TV, Harry Potter
