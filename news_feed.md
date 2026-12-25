@@ -1,3 +1,443 @@
+# Sydney Sweeney’s Overlooked Horror-Thriller Is Officially Getting A Streaming First In 1 Week
+
+Movies, Nocturne, Sydney Sweeney, Horror
+
+Fri, 25 Dec 2026 19:56:00 GMT
+
+https://screenrant.com/sydney-sweeney-nocture-movie-streaming-first-hbo-max-release-date/
+
+One of Sydney Sweeney's early horror-thrillers that remains an overlooked gem is about to get a major streaming first with a change in homes.
+---------
+
+# Yellowjackets Confirms What The Wilderness Symbol Means
+
+Streaming TV, Yellowjackets, Yellowjackets - Season 4
+
+Fri, 25 Dec 2026 19:31:18 GMT
+
+https://screenrant.com/yellowjackets-wilderness-symbol-map-explained/
+
+One of the biggest mysteries since Yellowjackets season 1 has been the meaning of the wilderness symbol, and now the final season has an answer.
+---------
+
+# 10 Movies Where Christmas Day Goes Horribly Wrong
+
+Movies
+
+Fri, 25 Dec 2026 19:31:18 GMT
+
+https://screenrant.com/movies-where-christmas-day-goes-horribly-wrong/
+
+Christmas Day is supposed to bring joy, but these movies prove that family gatherings, festive traditions, and holiday surprises can turn disastrous.
+---------
+
+# 8 Most Heartbreaking Anime Deaths That Happened Off Screen
+
+Anime
+
+Fri, 25 Dec 2026 19:31:18 GMT
+
+https://screenrant.com/most-heart-breaking-anime-deaths-happen-off-screen/
+
+Explore 8 emotional anime deaths that leave lasting impacts, showcasing their haunting off-screen moments.
+---------
+
+# Dominic McLaughlin’s Harry Potter Is Already Different From Daniel Radcliffe’s
+
+Streaming TV, Harry Potter, Harry Potter - Season 1
+
+Fri, 25 Dec 2026 19:30:35 GMT
+
+https://screenrant.com/harry-potter-dominic-mclaughlin-daniel-radcliffe-differences/
+
+HBO’s Harry Potter TV show has a different take on the character as played by Dominic  McLaughlin compared to Daniel Radcliffe in the movies.
+---------
+
+# Aaron Taylor-Johnson & Robert Eggers' New Horror Movie Werwulf Sets Rotten Tomatoes Audience Record
+
+Movies, Werwulf, Aaron Taylor-Johnson, Robert Eggers
+
+Fri, 25 Dec 2026 19:23:18 GMT
+
+https://screenrant.com/aaron-taylor-johnson-werwulf-movie-rotten-tomatoes-audience-score-robert-eggers-record/
+
+Aaron Taylor-Johnson and Robert Eggers reunite for a new horror movie, Werwulf, which has set an all-time audience score record on Rotten Tomatoes.
+---------
+
+# Guillermo Del Toro’s New Netflix Supernatural Horror Movie Continues 11-Year Rating Trend Restoration
+
+Movies, Guillermo del Toro, Horror
+
+Fri, 25 Dec 2026 19:15:18 GMT
+
+https://screenrant.com/netflix-boy-in-the-iron-box-movie-guillermo-del-toro-rating-streak/
+
+Expected to release in 2027, Guillermo del Toro's upcoming Netflix horror film will follow in a common (and beloved) trend in his career.
+---------
+
+# 5 Amazing Gifts Star Trek Gave Fans In 2026
+
+TV, Star Trek, Star Trek: Starfleet Academy, Star Trek: Strange New Worlds
+
+Fri, 25 Dec 2026 19:01:21 GMT
+
+https://screenrant.com/star-trek-gifts-for-fans-2026/
+
+Star Trek's 60th anniversary year felt like it had far more downs than ups, but Starfleet Academy and Strange New Worlds gave fans gifts as well.
+---------
+
+# 32 Years Later, DC Finally Unveils Aquaman’s Next Major Redesign For New Horrific Era
+
+Comics, Aquaman, DC Comics
+
+Fri, 25 Dec 2026 19:01:21 GMT
+
+https://screenrant.com/absolute-aquaman-new-design-horror-next-era/
+
+Just when DC Comics fans think the Absolute Universe couldn’t get scarier, Absolute Aquaman makes his debut, and he’s terrifying.
+---------
+
+# Resident Evil's Leon Kennedy Returns In January 2027 Physical Remakes
+
+Gaming, Resident Evil, Nintendo Switch, Nintendo Switch 2, PC
+
+Fri, 25 Dec 2026 19:01:21 GMT
+
+https://screenrant.com/resident-evil-leon-remake-collection-january-2027/
+
+Leon Kennedy returns at the start of 2027 as Resident Evil 2, 3, and 4 remakes get physical Switch 2 editions fans will want to check out.
+---------
+
+# LEGO Officially Brings Back Retired 2,585-Piece Set in New $13 Puzzle Release
+
+Games, LEGO
+
+Fri, 25 Dec 2026 19:15:11 GMT
+
+https://www.cbr.com/lego-officially-brings-back-retired-2585-piece-set-new-release/
+
+A classic LEGO set has officially returned in a brand-new way, with a new release available now.
+---------
+
+# Underrated Crunchyroll Anime From Before 2010 That Are Masterpieces
+
+Anime, Mononoke, Welcome to the N.H.K., Innovation
+
+Fri, 25 Dec 2026 19:15:11 GMT
+
+https://www.cbr.com/underrated-crunchyroll-anime-before-2010-masterpieces/
+
+Crunchyroll is home to several overlooked anime classics from before 2010 that remain just as impressive today.
+---------
+
+# HBO's Harry Potter Gets Official Verdict From Critics as it Surpasses the 2001 Film's Rating
+
+TV, Harry Potter, Rotten Tomatoes
+
+Fri, 25 Dec 2026 19:00:43 GMT
+
+https://www.cbr.com/hbo-harry-potter-season-1-rotten-tomatoes-score/
+
+The new series is here to stay.
+---------
+
+# It's Officially The End of An Era For Critical Role's Vox Machina
+
+Comics
+
+Fri, 25 Dec 2026 19:00:11 GMT
+
+https://www.cbr.com/critical-role-vox-machina-origins-v-release-date-confirmed/
+
+This upcoming comic has the most critical role in the series.
+---------
+
+# 5 Dark Fantasy Books Worth Reading This Winter
+
+Books, Fantasy
+
+Fri, 25 Dec 2026 19:00:11 GMT
+
+https://www.cbr.com/best-dark-fantasy-books-for-winter-list/
+
+With the dark winter days coming up this season, here are the best dark fantasy books like A Game of Thrones to curl up with.
+---------
+
+# 5 Greatest Clint Eastwood Action Thrillers, Ranked
+
+Movies, Thriller, Clint Eastwood, Dirty Harry
+
+Fri, 25 Dec 2026 18:30:11 GMT
+
+https://www.cbr.com/best-clint-eastwood-action-thrillers-list/
+
+After his Wild West movies, Clint Eastwood went on to star in and direct some of the greatest action-thriller masterpiece ever made.
+---------
+
+# Evangelion Brings Back Misato in New Official Trailer Ahead of January 13 Release
+
+Anime, Neon Genesis Evangelion, Sonic the Hedgehog, sega
+
+Fri, 25 Dec 2026 18:20:11 GMT
+
+https://www.cbr.com/evangelion-sonic-racing-crossworlds-sega-update/
+
+Neon Genesis Evangelion, a foundational anime series, is coming out with a new collaboration on January 13, blending two worlds fans never expected.
+---------
+
+# Pixar Celebrates the Holidays With New Look at Upcoming Original Movie
+
+Movies, Pixar, Gatto
+
+Fri, 25 Dec 2026 18:18:12 GMT
+
+https://www.cbr.com/pixar-gatto-special-look/
+
+The new release will be Pixar's eighth original animated film of the 2020s.
+---------
+
+# 28 Years Later, Julia's Best Cowboy Bebop Line Is Still the Most Haunting Quote in Anime History
+
+Anime, Cowboy Bebop, Innovation
+
+Fri, 25 Dec 2026 18:15:12 GMT
+
+https://www.cbr.com/julia-cowboy-bebop-most-haunting-quote/
+
+For Cowboy Bebop fans, Julia was like a ghost throughout most of Spike's adventures, which makes her final words to him that much more haunting.
+---------
+
+# Francis Ford Coppola's Oscar-Winning Masterpiece Is Coming to Paramount+ Ahead of Its 35th Anniversary
+
+Movies, Bram Stoker's Dracula, Paramount Plus
+
+Fri, 25 Dec 2026 18:00:11 GMT
+
+https://www.cbr.com/francis-ford-coppola-horror-dracula-streaming-paramount-plus-january-2027/
+
+Coppola's cinematic masterpiece heads to a new streaming home just in time for its landmark anniversary.
+---------
+
+# Netflix’s Sci-Fi Epic Defines Appointment TV After 5.5 Billion Hours Watched
+
+TV Features, Stranger Things, Netflix, Thriller, Sci-Fi
+
+Fri, 25 Dec 2026 19:52:12 GMT
+
+https://collider.com/netflix-best-sci-fi-epic-stranger-things-5-billion-hours-watched/
+
+Netflix’s Stranger Things logged over 5.5 billion hours watched across five seasons. Here’s how its final season brought back appointment TV.
+---------
+
+# Forget 'Tracker,' Netflix's 6-Part Wilderness Crime Thriller Is Your Next Weekend Binge
+
+TV Features, Untamed, Netflix, Eric Bana, Thriller
+
+Fri, 25 Dec 2026 19:39:12 GMT
+
+https://collider.com/untamed-netflix-crime-thriller-weekend-binge/
+
+Tracker fans looking for shows in a similar vein should check out Netflix's Untamed starring Eric Bana, which already has a Season 2 in the works.
+---------
+
+# Paramount+'s Very Clever Cop Series Is Officially Heading to Netflix in 2027
+
+TV News, Elsbeth, Carrie Preston, CBS, Netflix
+
+Fri, 25 Dec 2026 19:00:12 GMT
+
+https://collider.com/elsbeth-season-1-2-netflix-streaming-2027/
+
+The first two seasons of Paramount+'s Elsbeth is officially coming to Netflix in January 2027.
+---------
+
+# Apple TV’s Next Big Sci-Fi Series Could Finally Break Its Most Familiar Formula
+
+TV Features, Neuromancer, Apple TV, Science Fiction, Silo
+
+Fri, 25 Dec 2026 18:29:12 GMT
+
+https://collider.com/apple-tv-sci-fi-neuromancer-break-formula-human-triumph/
+
+Neuromancer has a less hopeful message than many of Apple's other sci-fi hits, so the adaptation could break from the formulaic style.
+---------
+
+# Denis Villeneuve’s ‘Blade Runner 2049’ Is Coming to Netflix on January 1
+
+Movie News, Denis Villeneuve, Blade Runner, Blade Runner 2049, Ryan Gosling
+
+Fri, 25 Dec 2026 18:16:12 GMT
+
+https://collider.com/blade-runner-2049-netflix-january-2027/
+
+Denis Villeneuve’s Blade Runner 2049, starring Ryan Gosling and Harrison Ford, comes to Netflix in the U.S. on January 1, 2027.
+---------
+
+# ‘Reacher’ Season 5 Officially Skips 6 Lee Child Novels for Its Next Story
+
+TV News, Reacher, Jack Reacher, Prime Video, Alan Ritchson
+
+Fri, 25 Dec 2026 18:00:12 GMT
+
+https://collider.com/reacher-season-5-make-me-plot/
+
+Reacher Season 5 will skip six Lee Child novels as it sets Make Me for the next Jack Reacher adaptation.
+---------
+
+# ‘Dungeon Crawler Carl’ Author Wins Major Award Ahead of Franchise Expansion
+
+Books and Comics News, Dungeon Crawler Carl, Sci-Fi, Fantasy, Apple TV
+
+Fri, 25 Dec 2026 17:45:12 GMT
+
+https://collider.com/dungeon-crawler-carl-matt-dinniman-goodreads-choice-awards-2026/
+
+Dungeon Crawler Carl author Matt Dinniman has won his first Goodreads Choice Award for A Parade of Horribles ahead of the live-action series and film.
+---------
+
+# Forget ‘Sex/Life,’ Netflix’s Spicy 3-Season Thriller Officially Pulls 86M Viewing Hours
+
+TV Features, Fatal Seduction, Sex/Life, Thriller, Netflix
+
+Fri, 25 Dec 2026 17:37:12 GMT
+
+https://collider.com/fatal-attraction-netflix-sex-life-series-streaming-hours/
+
+Fatal Seduction is a spicy thriller packed with drama, intrigue, and shocking twists on Netflix, a perfect match for fans of Sex/Life.
+---------
+
+# 3 Best Oscar Contenders To Watch on Netflix This Weekend (December 26-27)
+
+Movie, Netflix, Academy Awards, La Bola Negra, Obsession
+
+Fri, 25 Dec 2026 17:06:13 GMT
+
+https://collider.com/best-netflix-movies-oscar-contenders-watch-weekend-december-26-2026/
+
+If you have yet to see major Oscar contenders like La Bola Negra and Obsession, then make sure to catch up with them on Netflix this holiday weekend.
+---------
+
+# Netflix’s Sci-Fi Masterpiece Officially Returns in 1 Month After a Nearly 3-Year Wait
+
+TV News, 3 Body Problem, Sci-Fi, Netflix, Books
+
+Fri, 25 Dec 2026 16:45:12 GMT
+
+https://collider.com/3-body-problem-season-2-netflix-release-date-january-2027/
+
+Netflix's acclaimed sci-fi series 3 Body Problem, from Game of Thrones creators David Benioff and D.B. Weiss, officially returns for Season 2 soon.
+---------
+
+# 'Avengers: Doomsday' Prehistoric Post-Credits Scene Officially Explained by the Russo Brothers
+
+Movie News, Avengers: Doomsday, Disney, Marvel Cinematic Universe, Superhero
+
+Fri, 25 Dec 2026 19:01:19 GMT
+
+https://movieweb.com/avengers-doomsday-post-credits-russo-answer/
+
+Marvel fan theories emerged in the wake of the post-credits scene, and the most popular one is more or less the truth.
+---------
+
+# 66 Years Later, Lucy’s Greatest ‘Peanuts’ Line Is Still a Top 5 Quote in Comic History
+
+Features, comics, Peanuts
+
+Fri, 25 Dec 2026 19:01:19 GMT
+
+https://movieweb.com/peanuts-best-lucy-quote-happiness/
+
+Lucy van Pelt rarely showed her softer side, but one iconic moment with Snoopy produced one of the most beloved quotes in comic history.
+---------
+
+# James Gunn's Take on Brainiac Is the "Stuff of Nightmares" in 'Man of Tomorrow'
+
+Movie News, Man of Tomorrow, Superhero, Action, Sci-Fi, Adventure, David Corenswet
+
+Fri, 25 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/david-corenswet-man-of-tomorrow-brainiac/
+
+The DCU continues in 2027 with 'Man of Tomorrow,' delivering what could be one of the biggest DC villains ever in Brainiac against David Corenswet.
+---------
+
+# Netflix’s Greatest Time Travel Series Delivers a Masterclass in World-Building
+
+Features, Bodies, Netflix, Thriller, Sci-Fi
+
+Fri, 25 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/bodies-world-building/
+
+Netflix's sci-fi thriller tells a story of four different time periods, and it's a must-watch series.
+---------
+
+# Jonathan Majors Addresses 'Avengers: Doomsday' Release After Kang Firing
+
+Movie News, Jonathan Majors, Avengers: Doomsday, Marvel Cinematic Universe
+
+Fri, 25 Dec 2026 17:32:30 GMT
+
+https://movieweb.com/avengers-doomsday-jonathan-majors/
+
+Majors holds no ill will towards Marvel after his firing.
+---------
+
+# 'Avengers: Doomsday' Star Opens Up About Emotional Experience Working Alongside X-Men Legends [Exclusive]
+
+Exclusives, Avengers: Doomsday, Danny Ramirez, Action, Adventure, Drama, Fantasy, Superhero
+
+Fri, 25 Dec 2026 17:00:16 GMT
+
+https://movieweb.com/xmen-cast-danny-ramirez/
+
+The MCU's veteran stars had quite the experience sharing the screen with X-Men legends in Marvel Studios' newest multiverse-crossing Avengers film.
+---------
+
+# 18 Years Ago, Gerard Butler Took Over When Guy Ritchie & Jason Statham's 4th Collaboration Fell Through
+
+Features, RocknRolla, Guy Ritchie, Jason Statham, Thriller, Crime, Gerard Butler
+
+Fri, 25 Dec 2026 17:00:16 GMT
+
+https://movieweb.com/rocknrolla-jason-statham-casting/
+
+After the casting change, Guy Ritchie and Jason Statham wouldn't make another movie together for 13 years, reuniting on 'Wrath of Man'.
+---------
+
+# 3 Great Netflix Series to Binge-Watch This Weekend (Dec 26-27)
+
+Features, Netflix, 3 Body Problem, Emily in Paris
+
+Fri, 25 Dec 2026 16:30:17 GMT
+
+https://movieweb.com/netflix-series-binge-december-26-2026/
+
+Two of these shows on Netflix are returning soon, and one is now complete. All offer strong incentives to catch up.
+---------
+
+# The Russo Bros Explain Why 2 MCU Icons Had to Die in 'Avengers: Doomsday'
+
+Movie News, Avengers: Doomsday, Marvel Cinematic Universe, Superhero
+
+Fri, 25 Dec 2026 16:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-character-deaths-explained/
+
+Themes of loss and higher individual stakes played a big part in why these heroes went down swinging.
+---------
+
+# Taylor Sheridan's 9-Part Western Is Named One of 2026's Biggest Streaming Hits Ahead of New Season
+
+TV News, Dutton Ranch, Hot on Streaming, Taylor Sheridan, Western
+
+Fri, 25 Dec 2026 16:00:16 GMT
+
+https://movieweb.com/dutton-ranch-taylor-sheridan-streaming-december-2026/
+
+Newly released data has officially named Taylor Sheridan's 'Yellowstone' sequel one of 2026's biggest streaming shows.
+---------
+
 # Jumanji: Open World's Ending Closes Out The Trilogy (And Lays The Groundwork For The Next Reboot)
 
 Movies, Jumanji, Jumanji: Open World
