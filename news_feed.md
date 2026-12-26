@@ -1,3 +1,388 @@
+# HBO’s 14-Episode Thriller Series With Stellar RT Score Is The White Lotus Meets Sharp Objects
+
+Streaming TV, Masked Recs
+
+Sat, 26 Dec 2026 04:00:17 GMT
+
+https://screenrant.com/big-little-lies-hbo-the-white-lotus-meets-sharp-objects/
+
+HBO's psychological thriller series with a star-studded cast and stellar Rotten Tomatoes score mixes elements of The White Lotus with Sharp Objects.
+---------
+
+# New Fallout Tabletop Set Releasing June 2027
+
+Gaming, Fallout, RPG, PC
+
+Sat, 26 Dec 2026 04:00:17 GMT
+
+https://screenrant.com/fallout-rpg-june-2027-warbands-release-date-confirmed/
+
+Fallout fans are in luck, as a new Fallout: Wasteland Warfare tabletop starter set is on its way, set to be released in June 2027.
+---------
+
+# 5 Underrated Horror Comics Every Genre Fan Should Read
+
+Comics, Horror, Masked Recs
+
+Sat, 26 Dec 2026 03:00:28 GMT
+
+https://screenrant.com/best-underrated-horror-comics/
+
+Explore five underrated horror comics, from Arctic body horror to supernatural mysteries and historical dread.
+---------
+
+# Agatha Christie Meets Doctor Who In The '90s Most Overlooked Detective Show
+
+Classic TV, Masked Recs
+
+Sat, 26 Dec 2026 03:00:28 GMT
+
+https://screenrant.com/jonathan-creek-overlooked-detective-series/
+
+The BBC's underrated '90s detective drama is a comforting, fun mix of Agatha Christie-type storytelling and Doctor Who's supernatural whimsy.
+---------
+
+# Brian Jacques' Redwall Gets Massive 2027 Release
+
+Books, Redwall, Fantasy
+
+Sat, 26 Dec 2026 03:00:28 GMT
+
+https://screenrant.com/redwall-new-release-2027/
+
+Brian Jacques' Redwall series is officially returning in 2027 with an absolutely massive new release, arriving in September.
+---------
+
+# Dungeon Crawler Carl Meets Metroid In This Free Steam RPG
+
+Gaming, Dungeon Crawler Carl, Metroid
+
+Sat, 26 Dec 2026 03:00:28 GMT
+
+https://screenrant.com/dungeon-crawler-carl-dungeon-slasher-free-steam-rpg/
+
+Play Dungeon Slasher, a free roguelite blending Dungeon Crawler and Metroid elements now on Steam.
+---------
+
+# Taylor Sheridan’s Tulsa King Could Be The Next Yellowstone As Franchise Stars Pitch Spinoff
+
+TV, Frisco King, Tulsa King, Taylor Sheridan
+
+Sat, 26 Dec 2026 02:36:42 GMT
+
+https://screenrant.com/tulsa-king-spinoff-pitched-frisco-king-savanna-gann-lilah-pate-taylor-sheridan/
+
+Two actors from one of Taylor Sheridan's hit spinoff series revealed where the creator's next show should take place and who should star in it.
+---------
+
+# Avengers: Doomsday Director Clarifies Why Doctor Doom Blames Steve Rogers Despite Other Multiversal Offenses
+
+Movies, Avengers: Doomsday, The Avengers, Marvel Cinematic Universe
+
+Sat, 26 Dec 2026 02:00:17 GMT
+
+https://screenrant.com/avengers-doomsday-doctor-doom-steve-rogers-blame-multiverse-offenses-clarified/
+
+Avengers: Doomsday is an exploration of the reckoning of the multiverse, but Doctor Doom blames Steve Rogers more than anyone for a key reason.
+---------
+
+# Pokémon RoseGold Is A Perfect FireRed Fan Sequel
+
+Gaming, Pokemon, PC, Nintendo, Pokemon FireRed and LeafGreen
+
+Sat, 26 Dec 2026 02:00:17 GMT
+
+https://screenrant.com/pokemon-rose-gold-fire-red-fan-sequel/
+
+Those hoping for a true Pokémon FireRed sequel should check out the incredible Pokémon RoseGold for an all-new adventure.
+---------
+
+# Every Season Of The Simpsons Golden Age, Ranked
+
+Classic TV, The Simpsons
+
+Sat, 26 Dec 2026 02:00:17 GMT
+
+https://screenrant.com/the-simpsons-golden-age-seasons-ranking/
+
+When The Simpsons Golden Age began and ended is debatable, but less debatable is the fact some Golden Age seasons are better than others.
+---------
+
+# Arnold Schwarzenegger's Iconic Sci-Fi Franchise Is Coming to Peacock (With a Twist)
+
+Movies, Sci-Fi, Terminator, Terminator 2: Judgment Day, Terminator 3: Rise of the Machines, Terminator Genisys
+
+Sat, 26 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/arnold-schwarzenegger-terminator-sci-fi-franchise-peacock-streaming/
+
+It's the franchise that warned us all, but we didn't listen; and now it's found a new streaming home.
+---------
+
+# Studio Ghibli Meets Pokémon in New Creature-Collecting RPG With Free Demo
+
+Games, Pokemon, Studio Ghibli
+
+Sat, 26 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/studio-ghibli-meets-pokmon-in-new-creature-collecting-rpg-with-free-demo/
+
+Pokémon is one of the most iconic franchises of all time, and a new RPG blends the series' strengths with Studio Ghibli-esque art in a new title.
+---------
+
+# The 10 Greatest Literary Classics Of All Time, Ranked
+
+Books, The Odyssey
+
+Sat, 26 Dec 2026 03:30:11 GMT
+
+https://www.cbr.com/best-literary-classics-list/
+
+There are an exceptional number of incredible books in the world, but these ten rank among the greatest literary classics of all time.
+---------
+
+# 10 Unplayable GameCube Games That Were Once Considered Masterpieces
+
+Games, Nintendo, The Legend of Zelda, SpongeBob SquarePants, Pokemon
+
+Sat, 26 Dec 2026 03:15:11 GMT
+
+https://www.cbr.com/unplayable-gamecube-games-once-considered-masterpieces/
+
+Some of the best Nintendo GameCube games haven't aged well and are unplayable today.
+---------
+
+# Dragon Ball Super: Beerus Significantly Weakens Goku and Vegeta
+
+Anime, Dragon Ball, Dragon Ball Super, Dragon Ball Super: Beerus
+
+Sat, 26 Dec 2026 03:00:22 GMT
+
+https://www.cbr.com/dragon-ball-super-beerus-goku-vegeta-powerscaling-changes/
+
+In terms of power scaling, Dragon Ball Super's new anime remake turns Goku and Vegeta into mere shells of their former selves.
+---------
+
+# Peacock Lands Ridley Scott's $403M Sci-Fi Horror Ahead of New Sequel
+
+Movies, Alien: Covenant, Alien, Peacock
+
+Sat, 26 Dec 2026 03:00:22 GMT
+
+https://www.cbr.com/alien-covenant-coming-to-peacock-january-2027/
+
+The Ridley Scott sci-fi has a new streaming home.
+---------
+
+# 10 Best Post-Apocalyptic Anime Ever Made, Ranked
+
+Anime, Neon Genesis Evangelion, Akira
+
+Sat, 26 Dec 2026 02:45:11 GMT
+
+https://www.cbr.com/best-post-apocalyptic-anime-ranked/
+
+Anime like Ergo Proxy and Vampire Hunter D explore survival in a world that has already faced complete destruction.
+---------
+
+# New Harry Potter Director's 10/10 Horror Masterpiece Is Leaving Netflix at the Wrong Time
+
+Movies, The Menu, Netflix, Harry Potter
+
+Sat, 26 Dec 2026 02:30:11 GMT
+
+https://www.cbr.com/mark-mylod-the-menu-leaving-netflix-january-2027/
+
+The dark comedy horror is a must-watch.
+---------
+
+# 5 Most Unwatchable Family Movies of the Last 10 Years, Ranked
+
+Movies, Family, Artemis Fowl, Snow White
+
+Sat, 26 Dec 2026 02:30:11 GMT
+
+https://www.cbr.com/unwatchable-family-movies-last-10-years-list/
+
+Despite representing Hollywood's most wholesome efforts, the last decade has produced some unwatchable and charmless family movies.
+---------
+
+# Martin Scorsese and Leonardo DiCaprio's $294 Million Psychological Thriller Is Coming to Paramount+
+
+Movies, Thriller, Shutter Island
+
+Sat, 26 Dec 2026 02:15:11 GMT
+
+https://www.cbr.com/martin-scorsese-leonardo-dicaprio-shutter-island-paramount/
+
+One of Leonardo DiCaprio's most divisive films is heading to a new streaming home in 2027.
+---------
+
+# Netflix’s New 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot
+
+TV News, The Twin, Jamie Dornan, Mackenzie Davis, Netflix
+
+Sat, 26 Dec 2026 03:50:12 GMT
+
+https://collider.com/jamie-dornan-the-twin-netflix-release-date/
+
+Jamie Dornan plays estranged identical brothers opposite Mackenzie Davis in The Twin, a six-episode Netflix thriller premiering January 1, 2027.
+---------
+
+# 'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks
+
+TV News, Baywatch, Hassie Harrison, Stephen Amell, Fox
+
+Sat, 26 Dec 2026 03:40:12 GMT
+
+https://collider.com/fox-baywatch-reboot-release-date-january-2027/
+
+The long-running Baywatch franchise is set to be rebooted again with a new series right around the corner. Find out when you can watch it.
+---------
+
+# Netflix Officially Removes ‘Love Actually’ a Week After Christmas
+
+Movie News, Love Actually, Netflix, Streaming, Hugh Grant
+
+Sat, 26 Dec 2026 03:30:12 GMT
+
+https://collider.com/love-actually-leaving-netflix-january-2027/
+
+Hugh Grant's Christmas favorite, Love Actually, is being removed from Netflix this coming January. Read on for more.
+---------
+
+# BioWare’s Legendary Sci-Fi RPG Trilogy Is Now Available on PlayStation Plus
+
+Gaming News, Mass Effect, Mass Effect 2, Mass Effect 3, PlayStation Plus
+
+Sat, 26 Dec 2026 03:20:12 GMT
+
+https://collider.com/mass-effect-legendary-edition-playstation-plus-christmas-2026/
+
+Mass Effect Legendary Edition is now in the PlayStation Plus Extra and Premium Game Catalog, with all three remastered RPGs.
+---------
+
+# PlayStation Plus Members Have 10 Days Left To Claim 2 Iconic Gaming Classics
+
+Gaming News, Tony Hawk, Tony Hawk's Pro Skater, Tony Hawk's Pro Skater 1 + 2 (2020), PlayStation (Original)
+
+Sat, 26 Dec 2026 03:09:33 GMT
+
+https://collider.com/tony-hawks-pro-skater-3-4-playstation-plus-january-4-deadline/
+
+PlayStation Plus members can claim Tony Hawk’s Pro Skater 3+4 for PS4 and PS5 through January 4, 2027.
+---------
+
+# Anne Hathaway’s Psychological Thriller Officially Returns as a Streaming Hit
+
+Movie Features, Verity, Michael Showalter, Anne Hathaway, Dakota Johnson
+
+Sat, 26 Dec 2026 03:09:12 GMT
+
+https://collider.com/anne-hathaway-verity-streaming-hit-december-2026/
+
+Psychological thriller Verity, which featured Anne Hathaway's fifth starring role of 2026, is among Amazon's top 5 movie rentals.
+---------
+
+# Marvel’s Iconic ’90s X-Men Are Facing Their Younger Selves in a New Comic
+
+Books and Comics News, X-Men, X-Men '97, X-Men: Evolution, Marvel Comics
+
+Sat, 26 Dec 2026 03:06:32 GMT
+
+https://collider.com/x-men-92-incursions-x-men-evolution-crossover/
+
+Marvel’s X-Men ’92: Incursions #1 pits the classic animated team against X-Men: Evolution in a new comic-book crossover.
+---------
+
+# Netflix's 2-Part 'John Wick' Replacement Is the Perfect Action Thriller for Fans
+
+TV Features, Bloodhounds, John Wick, Netflix, Action
+
+Sat, 26 Dec 2026 02:55:12 GMT
+
+https://collider.com/netflix-bloodhounds-action-thriller-john-wick-replacement/
+
+Bloodhounds combines brutal boxing action with a nuanced friendship story, making the action-thriller series perfect for fans of John Wick.
+---------
+
+# Forget ‘Breaking Bad,’ Jon Hamm’s Apple TV Crime Drama Is Your Next Antihero Binge
+
+TV Features, Your Friends and Neighbors, Jon Hamm, Apple TV, Series
+
+Sat, 26 Dec 2026 02:53:12 GMT
+
+https://collider.com/jon-hamm-your-friends-and-neighbors-apple-tv-crime-breaking-bad/
+
+Jon Hamm stars in Apple TV's Your Friends & Neighbors, a dark comedy crime drama about wealth, theft, and suburban secrets.
+---------
+
+# ‘Goodfellas’ Meets Guy Ritchie in HBO Max’s 2-Part Crime Thriller
+
+TV Features, City of God: The Fight Rages On, City of God, HBO Max, Crime
+
+Sat, 26 Dec 2026 02:14:12 GMT
+
+https://collider.com/city-of-god-the-fight-rages-on-hbo-max-crime-thriller-goodfellas-meets-guy-ritchie/
+
+HBO Max’s City of God sequel blends Goodfellas-style storytelling with Guy Ritchie-inspired crime intrigue.
+---------
+
+# 10 Great Sci-Fi Thriller Series That Deserve Your Full Attention
+
+TV Lists, Sci-Fi
+
+Sat, 26 Dec 2026 03:00:26 GMT
+
+https://movieweb.com/sci-fi-tv-thrillers-full-attention/
+
+If you think you can solve a sci-fi mystery before the characters do, these 10 shows will put that theory to the test.
+---------
+
+# 'Harry Potter' Reboot Rotten Tomatoes Score Officially Breaks a Franchise Record 25 Years Later
+
+TV News, Harry Potter, Fantasy, HBO Max
+
+Sat, 26 Dec 2026 02:31:32 GMT
+
+https://movieweb.com/harry-potter-hbo-critics-reviews/
+
+The critics' verdict is in for HBO's fresh take on the famous franchise.
+---------
+
+# Forget 'John Wick,' The Best Assassin Action Thriller Is Being Cut From Free Streaming
+
+Movie News, Léon: The Professional, Tubi, Coming/Leaving Streaming, John Wick, Action, Thriller
+
+Sat, 26 Dec 2026 01:30:16 GMT
+
+https://movieweb.com/leon-the-professional-leaving-streaming-free-tubi-january-2026/
+
+The '90s masterpiece gained a new life on free streaming. But not even the coolest action heroes can live forever.
+---------
+
+# Taylor Sheridan's Hit Crime Thriller Officially Returns for Final Season Next Month
+
+TV News, Mayor of Kingstown, Taylor Sheridan, Crime, Thriller, Coming/Leaving Streaming
+
+Sat, 26 Dec 2026 00:30:16 GMT
+
+https://movieweb.com/mayor-of-kingstown-taylor-sheridan-stream-paramount-plus-january-2027/
+
+One of television's most gripping titles has set a date for its long-anticipated final season.
+---------
+
+# Marvel Studios Officially Explains Return of MCU Icon in 'Avengers: Secret Wars' After Cliffhanger
+
+Movie News, Avengers: Doomsday, Superhero, Marvel Cinematic Universe
+
+Sat, 26 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/avengers-secret-wars-stark-return-explained/
+
+The last-minute arrival of this very [SPOILER] character truly changes everything.
+---------
+
 # Benedict Cumberbatch’s Fantasy Adaptation Explodes With 2.2 Billion Minutes Streaming Boost
 
 Movies, The Grinch, Benedict Cumberbatch
