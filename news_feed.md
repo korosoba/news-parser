@@ -1,3 +1,432 @@
+# All 27 Episodes Of Bruce Campbell’s Fallout Predecessor Deserve To Be Revisited
+
+Classic TV, Masked Recs
+
+Sat, 26 Dec 2026 20:30:18 GMT
+
+https://screenrant.com/the-adventures-of-brisco-county-jr-weird-western-before-fallout/
+
+Prime Video's hit video game adaptation definitely took some inspiration from this 1993 cult classic TV show, which never got the fame it deserved.
+---------
+
+# The Further Mis-Adventures Of Cliff Booth's 10 Best Quotes, Ranked
+
+Movies, The Further Mis-Adventures of Cliff Booth
+
+Sat, 26 Dec 2026 20:20:18 GMT
+
+https://screenrant.com/the-further-mis-adventures-of-cliff-booth-best-quotes-ranked/
+
+Quentin Tarantino is famous for writing iconic quotes in his movies, and his talent only gets amplified by David Fincher in the Cliff Booth sequel.
+---------
+
+# 6 Harry Potter Scenes That The HBO Series Did Better Than The Movies
+
+Streaming TV, Harry Potter
+
+Sat, 26 Dec 2026 20:16:18 GMT
+
+https://screenrant.com/harry-potter-scenes-hbo-series-better-than-movies/
+
+HBO's Harry Potter has officially begun to justify its own existence by improving on several key scenes from the movie - and there's more to come.
+---------
+
+# Black Clover Season 2 Ending Explained: Who Is Lucius Zogratis?
+
+Anime, Black Clover - Season 2, Black Clover
+
+Sat, 26 Dec 2026 20:07:57 GMT
+
+https://screenrant.com/black-clover-season-2-ending-explained-who-is-lucius-zogratis/
+
+: Black Clover season 2's ending sets up the final season with Lucius Zogratis; here's who he is, his powers, and Asta's next move.
+---------
+
+# Guillermo Del Toro Confirms His New Netflix Supernatural Horror Movie’s Release Window
+
+Movies, Guillermo del Toro
+
+Sat, 26 Dec 2026 20:07:13 GMT
+
+https://screenrant.com/guillermo-del-toro-the-boy-in-the-iron-box-movie-netflix-release-window/
+
+Following the news that the movie will be rated R, Guillermo del Toro has confirmed the release window for his supernatural horror adaptation.
+---------
+
+# Pedro Pascal's New R-Rated Drama Removed From 250 More Theaters
+
+Movies, Box Office, Behemoth!
+
+Sat, 26 Dec 2026 20:00:18 GMT
+
+https://screenrant.com/pedro-pascal-behemoth-box-office-theater-removal-week-4/
+
+One weekend after having one of the biggest domestic theater drops of the year, the new R-rated Pedro Pascal drama is removed from 250 more screens.
+---------
+
+# Narnia: Does Meryl Streep’s Aslan Betray C.S. Lewis?
+
+Movies, Originals, The Chronicles of Narnia
+
+Sat, 26 Dec 2026 20:00:18 GMT
+
+https://screenrant.com/video/narnia-does-meryl-streep-s-aslan-betray-c-s-lewis/
+
+Greta Gerwig's first trailer for The Chronicles of Narnia: The Magician's Nephew has sparked a heated debate over its reimagining of one of fantasy's most iconic characters.From its colorful character designs and rock-and-roll influences to Meryl Streep's unexpected casting as Aslan, Netflix's Narnia adaptation is taking some major creative liberties. But could these changes actually preserve the deeper meaning behind C.S. Lewis's beloved fantasy series?
+---------
+
+# All 8 Martin Scorsese TV Shows, Ranked
+
+Classic TV, Martin Scorsese
+
+Sat, 26 Dec 2026 20:00:18 GMT
+
+https://screenrant.com/every-martin-scorsese-tv-show-best-worst/
+
+Martin Scorsese's character studies make his movies and TV shows stand out for their messy antiheroes, with some being timeless masterpieces.
+---------
+
+# Harry Potter: Every Hogwarts Teacher, Ranked By Threat Level
+
+Books, Harry Potter
+
+Sat, 26 Dec 2026 19:58:18 GMT
+
+https://screenrant.com/harry-potter-hogwarts-teachers-ranked-threat-level/
+
+Hogwarts' teachers are some of the most powerful witches and wizards around, but which one would be the greatest threat in a battle?
+---------
+
+# Batman: Knightfall Part 2 Review: DC Wastes Bane but Nails Its Biggest Twist
+
+Movies, Batman Knightfall Part 2: Knightquest
+
+Sat, 26 Dec 2026 20:33:38 GMT
+
+https://www.cbr.com/batman-knightfall-part-2-knightquest-review/
+
+Azrael brings a brutal edge to Batman: Knightfall Part 2: Knightquest, but the DC animated sequel rushes his descent into violence.
+---------
+
+# Netflix's New 6-Part True Crime Series Dominates the Nielsen Charts With Almost 1B Minutes Viewed
+
+TV, The Murder of JonBenét Ramsey
+
+Sat, 26 Dec 2026 20:30:11 GMT
+
+https://www.cbr.com/the-murder-of-jonbenet-ramsey-netflix-nielsen-december-debut-2026/
+
+Netflix's new true crime show that revisits an infamous American cold case.
+---------
+
+# 5 Strongest Kingdoms Before The Lord of the Rings, Ranked
+
+Movies, The Lord of the Rings, Fantasy
+
+Sat, 26 Dec 2026 20:30:11 GMT
+
+https://www.cbr.com/strongest-kingdoms-before-lord-of-the-rings-list/
+
+Centuries prior to the events of Peter Jackson's film trilogy, these ill-fated kingdoms dominated Middle-earth.
+---------
+
+# 10 Most Powerful Anime Swords of All Time
+
+Anime, Naruto, Dragon Ball, Sword Art Online
+
+Sat, 26 Dec 2026 20:15:11 GMT
+
+https://www.cbr.com/most-powerful-anime-swords-of-all-time/
+
+The most powerful anime swords ever possess remarkable abilities, and the strongest of them all is especially impressive.
+---------
+
+# DreamWorks' New Near-Perfect Fantasy Film Sets Streaming Release Date
+
+Movies, Forgotten Island
+
+Sat, 26 Dec 2026 20:00:12 GMT
+
+https://www.cbr.com/forgotten-island-peacock-release-date/
+
+DreamWorks ' new fantasy film Forgotten Island fell under the radar.
+---------
+
+# 6 Netflix Book Adaptations That Nail the Ending
+
+TV, Netflix, A Series of Unfortunate Events, East of Eden
+
+Sat, 26 Dec 2026 20:00:12 GMT
+
+https://www.cbr.com/netflix-book-adaptations-that-nail-the-ending/
+
+Book-to-screen adaptations can be tricky to do well, but these Netflix shows absolutely knocked it out of the park, especially the endings.
+---------
+
+# Cowboy Bebop Brings Back Spike Spiegel With New $164 Release for April 2027
+
+Anime, Cowboy Bebop, merchandise, action figures, toys
+
+Sat, 26 Dec 2026 20:00:12 GMT
+
+https://www.cbr.com/cowboy-bebop-spike-spiegel-threezero-action-figure/
+
+Cowboy Bebop's Spike Spiegel is making a major comeback in 2027, and it is going to be a must-have for collectors and die-hard fans alike.
+---------
+
+# Yellowjackets' Tawny Cypress Gets Blunt About Tai's True Nature: 'She's a Narcissist First & Foremost'
+
+CBR Exclusives, Yellowjackets, Showtime, Paramount Plus
+
+Sat, 26 Dec 2026 19:47:00 GMT
+
+https://www.cbr.com/yellowjackets-season-4-episode-6-tai-tyler-secret/
+
+Tawny Cypress weighs in on teen Taissa Turner’s fateful decision about Tyler in Yellowjackets Season 4, Episode 6.
+---------
+
+# 7 Classic Fox Kids Anime That Are Nearly Impossible to Watch Today
+
+Anime, fox, The Vision of Escaflowne, Transformers: Robots in Disguise
+
+Sat, 26 Dec 2026 19:15:11 GMT
+
+https://www.cbr.com/classic-fox-kids-anime-impossible-to-watch-today/
+
+Many of the anime series that once dominated FOX Kids have completely disappeared, and not even streaming platforms have them.
+---------
+
+# Dungeons & Dragons' Bold Comics Quote Delivers A Hard Truth About Morality
+
+Comics, Dungeons and Dragons
+
+Sat, 26 Dec 2026 19:00:12 GMT
+
+https://www.cbr.com/dungeons-and-dragons-total-party-killers-villain-hero-quote/
+
+What does it take to be a hero?
+---------
+
+# ‘Interstellar’ Meets ‘Annihilation’ in HBO Max’s 12-Episode Sci-Fi Masterpiece
+
+TV Features, Scavengers Reign, HBO Max, Interstellar, Annihilation
+
+Sat, 26 Dec 2026 20:33:12 GMT
+
+https://collider.com/interstellar-annihilation-replacement-scavengers-reign-hbo-max-masterpiece/
+
+Scavengers Reign is a 12-episode animated sci-fi series on HBO Max about a stranded crew trying to survive on an alien planet.
+---------
+
+# Margot Robbie’s (Very) R-Rated Remake of a Romantic Classic Is One of 2026's Most Popular Movies
+
+Movie News, Emerald Fennell, Wuthering Heights, Margot Robbie, Jacob Elordi
+
+Sat, 26 Dec 2026 20:25:06 GMT
+
+https://collider.com/margot-robbie-wuthering-heights-most-popular-movies-2026/
+
+Despite backlash from critics and audiences, Margot Robbie’s Wuthering Heights is one of the most popular movies of 2026.
+---------
+
+# Scarlett Johansson’s (Very) R-Rated Sci-Fi Thriller Officially Hits Free Streaming
+
+Movie News, Under the Skin, Scarlett Johansson, Jonathan Glazer, Science Fiction
+
+Sat, 26 Dec 2026 20:23:06 GMT
+
+https://collider.com/scarlett-johansson-under-the-skin-streaming-tubi-december-2026/
+
+Scarlett Johansson’s very R-rated sci-fi thriller Under the Skin has hit free streaming before the end of the year. Read on for more.
+---------
+
+# Alan Ritchson’s Very Action-Packed ‘Reacher’ Replacement Officially Sets Prime Video Record
+
+Movie News, The Man with the Bag, Arnold Schwarzenegger, Alan Ritchson, Prime Video
+
+Sat, 26 Dec 2026 20:20:44 GMT
+
+https://collider.com/alan-ritchson-man-with-the-bag-nielsen-ratings-record-prime-video/
+
+Alan Ritchson’s new action movie with Arnold Schwarzenegger has officially set a new Prime Video record.
+---------
+
+# HBO’s ‘Harry Potter’ Series Just Had a Very Big 24 Hours
+
+TV News, HBO Max, HBO, Harry Potter, J.K. Rowling
+
+Sat, 26 Dec 2026 20:18:49 GMT
+
+https://collider.com/hbo-harry-potter-series-streaming-success-uk-december-2026/
+
+HBO’s Harry Potter series is already setting streaming records, amassing a whopping 2.7 million views in the United Kingdom alone in its first day.
+---------
+
+# 5 Best Fantasy Movies With Perfect Endings
+
+Movie, The Princess Bride, It's a Wonderful Life, Pan's Labyrinth, Fantasy
+
+Sat, 26 Dec 2026 20:17:12 GMT
+
+https://collider.com/best-fantasy-movies-perfect-endings/
+
+Whether they're enchanting, like The Princess Bride, or bittersweet, like Pan's Labyrinth, these awesome fantasy movies have the most perfect endings.
+---------
+
+# Apple TV’s ‘The Lincoln Lawyer’ Replacement Officially Returns in Early 2027
+
+TV News, Presumed Innocent, Rachel Brosnahan, Matthew Rhys, David E. Kelley
+
+Sat, 26 Dec 2026 20:00:12 GMT
+
+https://collider.com/presumed-innocent-season-2-premiere-date/
+
+Court is back in session for Presumed Innocent in 2027. Read on for more.
+---------
+
+# 'The Simpsons' Beat Agatha Christie at Her Own Game 31 Years Ago
+
+TV Features, The Simpsons, Agatha Christie, Sitcom, Harry Shearer
+
+Sat, 26 Dec 2026 19:38:12 GMT
+
+https://collider.com/the-simpsons-agatha-christie-who-shot-mr-burns-mystery/
+
+The Simpsons’ “Who Shot Mr. Burns?” episode is a thrilling mystery and a perfect homage to Agatha Christie's iconic stories.
+---------
+
+# J.K. Rowling Defends Alan Rickman’s ‘Harry Potter’ Replacement: “We Don’t Need an Alan Tribute Act”
+
+TV News, Harry Potter, J.K. Rowling, Paapa Essiedu
+
+Sat, 26 Dec 2026 19:32:35 GMT
+
+https://collider.com/harry-potter-series-paapa-essiedu-snape-casting-jk-rowling-defence/
+
+Harry Potter author J.K. Rowling comes out in defence of Paapa Essiedu’s Snape casting.
+---------
+
+# It’s Officially the End of an Era for Prime Video’s ‘Our Fault’ Franchise
+
+Movie News, Our Fault: London, Your Fault: London, My Fault, Prime Video
+
+Sat, 26 Dec 2026 19:30:12 GMT
+
+https://collider.com/prime-video-our-fault-trilogy-ending-january-2027/
+
+Prime Video's beloved YA romance trilogy officially comes to an end in January with the highly anticipated Our Fault: London.
+---------
+
+# Dwayne Johnson's Adventure Sequel Officially Breaks New Record Despite Franchise-Low RT Score
+
+Movie News, Jumanji: Open World, Dwayne Johnson, Action, Adventure, Comedy, Fantasy, Box Office
+
+Sat, 26 Dec 2026 20:21:15 GMT
+
+https://movieweb.com/jumanji-open-world-christmas-box-office-record/
+
+Released just after 'Dune 3' and 'Avengers: Doomsday,' Dwayne Johnson's new movie still performed admirably from a financial standpoint.
+---------
+
+# 'Jumanji: Open World's Emotional Robin Williams Tribute Explained By Dwayne Johnson
+
+Exclusives, Jumanji: Open World, Dwayne Johnson, Robin Williams, Action, Adventure, Comedy, Fantasy
+
+Sat, 26 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/jumanji-open-world-robin-williams-dwayne-johnson/
+
+31 years after Robin Williams introduced the world to 'Jumanji,' the franchise's newest movie honors his memory with a special wardrobe choice.
+---------
+
+# Netflix’s 10-Part Mystery Thriller With 85% on Rotten Tomatoes Is Perfect From Start to Finish
+
+Features, The Midnight Club, Mike Flanagan, Thriller, Netflix
+
+Sat, 26 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/midnight-club-streaming-recommendation/
+
+Netflix's 10-episode mystery thriller TV show is a gripping ghost story that explores love, life, and death.
+---------
+
+# Goodbye 'John Wick,' Netflix's 2-Part Assassin Action Thriller Officially Returns in One Month
+
+TV News, Sakamoto Days, Netflix, Coming/Leaving Streaming, Action, John Wick, Thriller
+
+Sat, 26 Dec 2026 20:00:16 GMT
+
+https://movieweb.com/sakamoto-days-john-wick-stream-netflix-january-2027/
+
+This assassin also defeated someone with a pencil ... and he didn't even need to kill him.
+---------
+
+# Goodbye 'Lioness,' Netflix’s New Military Action Thriller Shoots to 466 Million Minutes in 1 Week
+
+TV News, Trinity, Netflix, Action
+
+Sat, 26 Dec 2026 19:54:34 GMT
+
+https://movieweb.com/trinity-netflix-nielsen-ratings-december-2026/
+
+Netflix's explosive new military conspiracy thriller is drawing huge audiences.
+---------
+
+# Netflix’s New 6-Episode Thriller Series Hits Nearly a Billion Minutes Viewed in Less Than 1 Week
+
+TV News, The Murder of JonBenét Ramsey, Crime, Netflix
+
+Sat, 26 Dec 2026 19:13:32 GMT
+
+https://movieweb.com/the-murder-of-jonbenet-ramsey-netflix-nielsen-ratings-december-2026/
+
+Sitting ahead of 'The Hunting Wives' and 'Percy Jackson and the Olympians,' this true crime drama is taking over streaming charts.
+---------
+
+# 10 Apple TV Miniseries With Less Than 8 Episodes You Can Binge In a Weekend
+
+TV Lists, Apple TV
+
+Sat, 26 Dec 2026 19:00:16 GMT
+
+https://movieweb.com/miniseries-under-8-episodes/
+
+Chris Evans, Taron Egerton, Natalie Portman, and Cate Blanchett headline some of Apple TV's most rewarding stories.
+---------
+
+# Jason Statham's "John Wick Meets Man on Fire" Action Thriller Scores 604M Minutes on Prime Video
+
+Movie News, Shelter, Jason Statham, Action
+
+Sat, 26 Dec 2026 18:47:02 GMT
+
+https://movieweb.com/shelter-prime-video-nielsen-ratings-december-2026/
+
+The action-packed thriller is finding a huge new audience after a modest theatrical run.
+---------
+
+# Chris Evans & Mckenna Grace’s Forgotten Film Hits 425 Million Minutes Viewed on Netflix
+
+Movie News, Chris Evans, Mckenna Grace, Netflix, Gifted, Drama
+
+Sat, 26 Dec 2026 18:37:09 GMT
+
+https://movieweb.com/netflix-gifted-december-2026-nielsen-ranking/
+
+The 2017 drama is finding a new audience thanks to both stars' recent box-office successes.
+---------
+
+# ’Calvin and Hobbes’s Unforgettable Quote on War Is Still Unbeaten After 40 Years
+
+Features, Calvin and Hobbes, comics
+
+Sat, 26 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/calvin-hobbes-quote-war/
+
+What begins as an innocent game between Calvin and Hobbes reveals an uncomfortable truth about how kids learn to view peace.
+---------
+
 # Every Sydney Sweeney Movie Coming Out In 2027, Including Gundam & The Housemaid 2
 
 Movies, Sydney Sweeney
