@@ -1,3 +1,443 @@
+# Every Sydney Sweeney Movie Coming Out In 2027, Including Gundam & The Housemaid 2
+
+Movies, Sydney Sweeney
+
+Sat, 26 Dec 2026 16:51:18 GMT
+
+https://screenrant.com/sydney-sweeney-movies-releasing-2027/
+
+Sydney Sweeney has a lot on her plate after her busy 2026, with a broad spectrum of genres, and these upcoming projects are all set for 2027.
+---------
+
+# David Corenswet’s New Sports Drama Earns His Lowest Box Office Debut In 4 Years
+
+Movies, Box Office, Mr. Irrelevant
+
+Sat, 26 Dec 2026 16:38:18 GMT
+
+https://screenrant.com/david-corenswet-mr-irrelevant-box-office-opening-weekend-domestic-result/
+
+The new movie featuring Superman star David Corenswet is set to earn his lowest-grossing 3-day debut at the domestic box office since 2022.
+---------
+
+# Werwulf Box Office Debut Continues Robert Eggers Hot Streak Into Its 5th Year
+
+Movies, Horror, Werwulf
+
+Sat, 26 Dec 2026 16:35:07 GMT
+
+https://screenrant.com/werwulf-box-office-opening-weekend-domestic-result/
+
+The new Robert Eggers horror movie Werwulf debuts at the domestic box office with a 3-day gross that continues a hot streak for the director.
+---------
+
+# Dune 3 Box Office Bests Avengers: Doomsday In Week 2 With Much Slimmer Drop
+
+Movies, Box Office, Dune, Dune: Part Three
+
+Sat, 26 Dec 2026 16:31:38 GMT
+
+https://screenrant.com/dune-part-three-box-office-week-2-domestic-drop/
+
+During its second weekend at the domestic box office, Dune: Part Three thwarts its fellow December 18 debut, Avengers: Doomsday, with a smaller drop.
+---------
+
+# When Lord Voldemort Actually Takes Control Of Professor Quirrell In Harry Potter
+
+Streaming TV, Harry Potter
+
+Sat, 26 Dec 2026 16:30:19 GMT
+
+https://screenrant.com/harry-potter-when-voldemort-take-control-professor-quirrell/
+
+Professor Quirrell is missing his turban during his first appearance in HBO's Harry Potter, and the reason why comes straight from the books.
+---------
+
+# The Best DC Comics of 2026
+
+Comics, DC Comics
+
+Sat, 26 Dec 2026 16:30:19 GMT
+
+https://screenrant.com/best-dc-comics-2026/
+
+DC Comics published a lot of must-read titles in 2026, but these ten are the ones that every comic book fan should read.
+---------
+
+# 10 Best Xbox Series X/S Games Of 2026
+
+Gaming, Xbox Series X/S, Triple-A Games
+
+Sat, 26 Dec 2026 16:30:19 GMT
+
+https://screenrant.com/10-best-xbox-series-xs-games-2026/
+
+Microsoft has had a few heavy-hitting exclusives in 2026, but there are also a few games that came out of nowhere to ensnare us all.
+---------
+
+# Scarlett Johansson & Chris Hemsworth's Space Opera On Netflix Is A Near-Perfect Sci-Fi Reboot That Deserved Better
+
+Movies, Transformers, Transformers One, Masked Recs
+
+Sat, 26 Dec 2026 16:30:19 GMT
+
+https://screenrant.com/scarlett-johansson-chris-hemsworth-transformers-one-reboot/
+
+In 2024, two MCU heavyweights combined for a 97%-rated sci-fi origin story that deserved way better than its fatal box office failure.
+---------
+
+# Avengers: Doomsday Box Office Slumps With One Of MCU’s Biggest Week 2 Drops Yet
+
+Movies, Box Office, Marvel Cinematic Universe, Avengers: Doomsday
+
+Sat, 26 Dec 2026 16:27:50 GMT
+
+https://screenrant.com/avengers-doomsday-box-office-week-2-domestic-drop/
+
+The new Marvel movie Avengers: Doomsday is projected to have one of the franchise's biggest sophomore drops after its record-breaking debut.
+---------
+
+# Dwayne Johnson’s New Adventure Movie Breaks All-Time Box Office Record
+
+Movies, Box Office, Jumanji, Jumanji: Open World
+
+Sat, 26 Dec 2026 16:22:29 GMT
+
+https://screenrant.com/dwayne-johnson-jumanji-open-world-box-office-opening-weekend-domestic-result/
+
+The new adventure movie starring Dwayne Johnson breaks a historic box office record during its opening weekend at the domestic box office.
+---------
+
+# J.K. Rowling Hypes Up HBO's Harry Potter & Shades Original Movies: 'This Time, We Did it Right'
+
+Movies, Harry Potter, J.K. Rowling
+
+Sat, 26 Dec 2026 16:37:22 GMT
+
+https://www.cbr.com/jk-rowling-hbo-harry-potter-review-original-movies-shade/
+
+The author is thrilled with the new adaptation.
+---------
+
+# 5 Strongest Gundam Mobile Suits From the 1990s, Ranked
+
+Anime, mecha, Gundam
+
+Sat, 26 Dec 2026 16:15:12 GMT
+
+https://www.cbr.com/strongest-gundam-mobile-suits-1990s-ranked/
+
+The 1990s featured some of the most powerful Gundam suits ever built.
+---------
+
+# Yellowjackets Star Tawny Cypress Explains Why the Show Deserves a Rewatch After the Series Ends
+
+TV, Yellowjackets, Showtime
+
+Sat, 26 Dec 2026 16:10:56 GMT
+
+https://www.cbr.com/yellowjackets-season-4-tawny-cypress-rewatch-clues/
+
+Yellowjackets Season 4, Episode 6, “Other Ty,” gives new life to a fan theory about who burned down the cabin in Season 2.
+---------
+
+# Alicia Vikander's 108-Minute M3GAN Replacement Is Heading to HBO Max
+
+Movies, Ex Machina
+
+Sat, 26 Dec 2026 16:00:12 GMT
+
+https://www.cbr.com/alicia-vikander-sci-fi-ex-machina-hbo-max-streaming-january-2027/
+
+Alicia Vikander stars as a dangerous robot in this sci-fi classic directed by 28 Days Later's Alex Garland.
+---------
+
+# 5 Anime Series Under 25 Episodes That Are 10/10, No Notes
+
+Anime
+
+Sat, 26 Dec 2026 16:00:12 GMT
+
+https://www.cbr.com/anime-series-under-25-episodes-perfect-no-notes/
+
+With under 25 episodes, these anime hit the sweet spot with compact stories, worldbuilding and character arcs.
+---------
+
+# It Took Reacher Less Than 1 Minute to Set a New Gold Standard for TV Fight Scenes
+
+TV, Reacher, Action, Prime Video
+
+Sat, 26 Dec 2026 16:00:12 GMT
+
+https://www.cbr.com/reacher-tv-fight-scenes-gold-standard/
+
+Reacher has quickly become a beloved action series for Prime Video, and it has nearly instantly set a new standard for TV fight choreography.
+---------
+
+# Black Clover Officially Confirms Its Final Season With New First Look
+
+Anime, Black Clover, Shonen Jump, Crunchyroll
+
+Sat, 26 Dec 2026 15:23:09 GMT
+
+https://www.cbr.com/black-clover-final-season-announcement/
+
+Black Clover officially reveals the first look at its final anime season following the Season 2 finale.
+---------
+
+# 10 Greatest Anime Series Released Between 2000 and 2010, Ranked
+
+Anime, Innovation, Gurren Lagann
+
+Sat, 26 Dec 2026 15:15:11 GMT
+
+https://www.cbr.com/greatest-anime-released-between-2000-2010-ranked/
+
+Between the years 2000 and 2010, anime producers began to explore and utilize a range of innovative technologies.
+---------
+
+# Transformers Brings Back Megatron's Powerful Burning Form in New 2027 Release
+
+Anime, Transformers, merchandise, toys, action figures, hasbro
+
+Sat, 26 Dec 2026 15:00:12 GMT
+
+https://www.cbr.com/transformers-armada-burning-megatron-release/
+
+One of Megatron's most stunning forms is officially returning in 2027, and fans won't want to miss out on the next hottest Armada upgrade.
+---------
+
+# Netflix's Brand-New Epic War Masterpiece Is Already the Streaming Event of the Year
+
+Movies, La Bola Negra, Netflix
+
+Sat, 26 Dec 2026 15:00:12 GMT
+
+https://www.cbr.com/netflixs-la-bola-negra-streaming-event-of-the-year/
+
+Now streaming on Netflix, La Bola Negra is a Spanish war drama that finds an epic story in three generations of queer love, silence and survival.
+---------
+
+# Dwayne Johnson Breaks Guy Ritchie’s 17-Year-Old Box-Office Record With ‘Jumanji: Open World’
+
+Movie News, Dwayne Johnson, Jumanji: Open World, Box Office, Guy Ritchie
+
+Sat, 26 Dec 2026 16:48:24 GMT
+
+https://collider.com/dwayne-johnson-jumanji-open-world-box-office-25-million/
+
+Jumanji: Open World, the final movie in Dwayne Johnson’s hit franchise, has defeated Guy Ritchie’s Christmas box office record.
+---------
+
+# Removed From 2,000+ Theaters, Ben Stiller’s Comedy Return Officially Sets Digital Release Date
+
+Movie News, Ben Stiller, Ariana Grande, Robert De Niro, Focker-In-Law
+
+Sat, 26 Dec 2026 16:30:12 GMT
+
+https://collider.com/ben-stiller-focker-in-law-removed-from-2000-theaters-digital-release-date/
+
+Ben Stiller’s Meet the Parents sequel, Focker-In-Law, has officially set its digital release date after leaving 2,000 theaters.
+---------
+
+# Marvel Officially Announces New ‘Avengers: Doomsday’ Companion Release
+
+Books and Comics News, Marvel Comics, Avengers: Secret Wars, Marvel, MCU
+
+Sat, 26 Dec 2026 16:30:12 GMT
+
+https://collider.com/avengers-incursions-marvel-secret-wars-comic-release-date/
+
+Marvel revisits the road to Secret Wars in Avengers: Incursions #1, a new one-shot featuring Thanos and the founding Avengers.
+---------
+
+# HBO's Fantasy Epic Still Has the Perfect First Episode, and Nothing Else Comes Close
+
+TV Features, Game Of Thrones, Fantasy, HBO, A Song of Ice and Fire
+
+Sat, 26 Dec 2026 16:23:12 GMT
+
+https://collider.com/game-of-thrones-hbo-perfect-first-episode/
+
+Despite the growing number of fantasy series, Game of Thrones' first episode stands unrivaled in its masterful introduction to a complex world.
+---------
+
+# Netflix’s Greatest 7-Part Miniseries Is Still Unmatched 6 Years Later
+
+TV Features, The Queen's Gambit, Netflix, TV Miniseries, Anya Taylor-Joy
+
+Sat, 26 Dec 2026 16:11:12 GMT
+
+https://collider.com/netflix-greatest-miniseries-queens-gambit-anya-taylor-joy/
+
+Anya Taylor-Joy stars in Netflix’s The Queen’s Gambit, a seven-episode drama about a chess prodigy navigating fame, rivalry, and addiction.
+---------
+
+# Marvel Officially Reveals Spider-Man Spin-Off Ahead of ‘Beyond the Spider-Verse’
+
+Books and Comics News, Spider-Man: Across the Spider-Verse, Spider-Verse, Spider-Man, Marvel Comics
+
+Sat, 26 Dec 2026 16:00:12 GMT
+
+https://collider.com/spider-punk-new-marvel-comic-series-hobie-brown/
+
+Marvel’s new Spider-Punk comic brings Hobie Brown back in an ongoing series from Cody Ziglar and Justin Mason, starting January 20, 2027.
+---------
+
+# Idris Elba’s New Sci-Fi Thriller Officially Sets Digital Release Date After Leaving 800 Theaters
+
+Movie News, Idris Elba, Above the Below, Action, Sci-Fi
+
+Sat, 26 Dec 2026 15:45:12 GMT
+
+https://collider.com/idris-elba-above-the-below-removed-from-800-thaters-digital-release-date/
+
+Idris Elba’s new sci-fi thriller, Above the Below, has officially been removed from over 800 theaters ahead of its digital debut.
+---------
+
+# ‘A Quiet Place: Part 3’ Star’s New Netflix Movie Officially Sets Streaming Release
+
+Movie News, Ink, Danny Boyle, Netflix, Drama
+
+Sat, 26 Dec 2026 15:30:12 GMT
+
+https://collider.com/danny-boyle-ink-netflix-release-date-january-2027/
+
+After a short theatrical run, Netflix has set the streaming date for Danny Boyle's Rupert Murdoch drama. Get more details here.
+---------
+
+# We Officially Ranked the 8 Best Thriller Movies of the 1990s
+
+Movie, Thriller, The Silence of the Lambs, Goodfellas, Fargo
+
+Sat, 26 Dec 2026 15:28:12 GMT
+
+https://collider.com/best-thriller-movies-1990s/
+
+From The Silence of the Lambs to Se7en, these thrillers made the '90s absolutely thrilling.
+---------
+
+# ‘Godzilla’ Meets ‘Lost’ in Apple TV’s 2-Season Sci-Fi Series Made for Your Next Binge
+
+TV Features, Monarch: Legacy of Monsters, Godzilla x Kong: Supernova, Godzilla vs. Kong, Apple TV
+
+Sat, 26 Dec 2026 15:14:12 GMT
+
+https://collider.com/apple-tv-best-sci-fi-series-godzilla-monarch-legacy-of-monsters/
+
+The Monsterverse delivered what might be its best installment with Monarch: Legacy of Monsters, chronicling the history of Godzilla and other Titans.
+---------
+
+# Anya Taylor-Joy & Chris Pratt's Fantasy Action Epic Is One of the Most Popular Movies of the Year
+
+Movie News, The Super Mario Galaxy Movie, Animation, Adventure, Comedy, Anya Taylor-Joy, Chris Pratt
+
+Sat, 26 Dec 2026 16:00:16 GMT
+
+https://movieweb.com/super-mario-galaxy-movie-2026-most-popular-movies/
+
+Backed by a massive global box office run, this star-studded adventure became one of the most searched and talked-about titles of 2026.
+---------
+
+# ‘Landman’: Billy Bob Thornton’s 10 Best Quotes That Live Rent-Free In Our Heads
+
+TV Lists, Landman, Billy Bob Thornton
+
+Sat, 26 Dec 2026 16:00:16 GMT
+
+https://movieweb.com/landman-billy-bob-thornton-best-quotes/
+
+Billy Bob Thornton's oil industry expert, Tommy Norris, delivers some funny and powerful quotes on Taylor Sheridan's 'Landman.'
+---------
+
+# Prime Video's 140-Minute Action Flop Is Officially Named One of 2026's Biggest Streaming Movies
+
+Movie News, Masters of the Universe, Hot on Streaming, Action, Prime Video
+
+Sat, 26 Dec 2026 15:00:16 GMT
+
+https://movieweb.com/masters-of-the-universe-biggest-movies-streaming-december-2026/
+
+Against all odds, Amazon's epic action reboot become a streaming smash this year despite flopping at the box office.
+---------
+
+# All 5 Michael Keaton Comic Book Movies, Ranked, From 'Batman' to 'The Flash'
+
+Movie Lists, Michael Keaton, Superhero, Batman, Batman Returns, The Flash, Morbius, Spider-Man
+
+Sat, 26 Dec 2026 15:00:16 GMT
+
+https://movieweb.com/michael-keaton-comic-book-movies-ranked/
+
+Keaton is an important star in the superhero genre, but not all his roles are created equal.
+---------
+
+# 3 Great Netflix Movies to Watch This Weekend (Dec 26-27)
+
+Features, Netflix, The Further Mis-Adventures of Cliff Booth, Gifted
+
+Sat, 26 Dec 2026 14:45:18 GMT
+
+https://movieweb.com/netflix-movies-binge-december-26-2026/
+
+From one of the biggest Netflix Originals of the year to a Chris Evans classic, Netflix has great post-holiday options.
+---------
+
+# 45 Years Later, the 13-Episode Anti-'Star Trek' Sci-Fi Series Sets New Release With Updated Effects
+
+TV News, Blake's 7, Blu-ray, Science Fiction, Adventure, Star Trek
+
+Sat, 26 Dec 2026 14:00:16 GMT
+
+https://movieweb.com/blakes-7-season-3-blu-ray-release/
+
+This gritty '80s space opera swapped noble heroes for convicted outlaws driven by self-interest.
+---------
+
+# Apple TV's New Sci-Fi Spin-off Is So Good, It Works Even Without the Original Series
+
+Features, Star City, Apple TV, Sci-Fi
+
+Sat, 26 Dec 2026 14:00:16 GMT
+
+https://movieweb.com/star-city-streaming-recommendation/
+
+If anything, it's even better to go in blind.
+---------
+
+# Margot Robbie's (Very) R-Rated Adaptation of 179-Year-Old Classic Is Named One of 2026's Biggest Films
+
+Movie News, Wuthering Heights, Margot Robbie, Romance, Drama
+
+Sat, 26 Dec 2026 14:00:16 GMT
+
+https://movieweb.com/wuthering-heights-margot-robbie-2026-most-popular-movies/
+
+The divisive drama triumphed at the box office, establishing itself as one of the year's pop culture juggernauts.
+---------
+
+# Prime Video’s (Very) R-Rated Mystery Thriller Is Perfect From Start to Finish
+
+Features, The Girlfriend, Thriller
+
+Sat, 26 Dec 2026 13:00:17 GMT
+
+https://movieweb.com/the-girlfriend-streaming-recommendation/
+
+Prime Video's six-episode thriller miniseries tells a satisfying story from beginning to end and received two Golden Globe nominations.
+---------
+
+# Amanda Seyfried's (Very) R-Rated 103-Minute Thriller Is Being Cut From Free Streaming Ahead of Sequel
+
+Movie News, Jennifer's Body, Coming/Leaving Streaming, Amanda Seyfried, Megan Fox, Thriller
+
+Sat, 26 Dec 2026 13:00:17 GMT
+
+https://movieweb.com/jennifers-body-amanda-seyfried-streaming-free-december-2026/
+
+Amanda Seyfried's iconic thriller is finally getting a long-awaited sequel despite its disappointing box office performance nearly two decades ago.
+---------
+
 # Fallout 3 Fans Are Desperate For The Remaster To Land In 2027
 
 Gaming, Fallout
