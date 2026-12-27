@@ -1,3 +1,443 @@
+# Fantastic Four’s Galactus Actor Addresses Possible MCU Return Ahead Of Avengers: Secret Wars
+
+Movies, Marvel Cinematic Universe
+
+Sun, 27 Dec 2026 18:38:53 GMT
+
+https://screenrant.com/galactus-mcu-return-avengers-secret-wars-ralph-ineson-response/
+
+Ahead of Avengers: Secret Wars, The Fantastic Four: First Steps' Galactus star Ralph Ineson addresses a possible return to the MCU.
+---------
+
+# Tombstone Meets The Wire In HBO's 3-Season Western Masterpiece
+
+Classic TV, Masked Recs
+
+Sun, 27 Dec 2026 18:30:18 GMT
+
+https://screenrant.com/deadwood-hbo-tombstone-meets-the-wire-western/
+
+Deadwood, one of HBO's most underrated shows, combines the old-school western thrills of Tombstone with the bleak political commentary of The Wire.
+---------
+
+# Tom Hanks’ Controversial $801 Million Mystery Thriller Is Being Cut From Netflix
+
+Movies, Masked Recs, Tom Hanks, The Da Vinci Code
+
+Sun, 27 Dec 2026 18:20:18 GMT
+
+https://screenrant.com/tom-hanks-the-da-vinci-code-leave-netflix-january-2027/
+
+Tom Hanks' controversial $801 million mystery thriller is leaving Netflix, giving subscribers just days to revisit this divisive blockbuster.
+---------
+
+# 60 Years Ago, Peanuts’ Wildest Strips Got Charlie Brown Hit By A Car
+
+Comics, Peanuts
+
+Sun, 27 Dec 2026 18:15:54 GMT
+
+https://screenrant.com/peanuts-wildest-strip-charlie-brown-hit-by-car/
+
+Peanuts was far darker than its cozy holiday specials, yet Charlie Brown getting hit by a car 60 years ago still feels unreal.
+---------
+
+# OG Harry Potter Star Reacts To HBO Adaptation Return
+
+TV, Harry Potter
+
+Sun, 27 Dec 2026 18:00:18 GMT
+
+https://screenrant.com/hbo-harry-potter-series-warwick-davis-return-reaction/
+
+After first joining the Wizarding World franchise 25 years ago, an original star reacts to his surprise return in HBO’s new Harry Potter adaptation.
+---------
+
+# 7 Weaknesses That Prove Wolverine's Healing Can't Always Save Him
+
+Comics, Wolverine, Marvel
+
+Sun, 27 Dec 2026 18:00:18 GMT
+
+https://screenrant.com/wolverine-weaknesses-vulnerabilities-healing-factor/
+
+Wolverine may have extraordinary healing powers in the Marvel Comics, but these seven weaknesses prove that his healing can't always save him.
+---------
+
+# Avatar: Journey Of Aang Board Game Due 2027
+
+Gaming, Avatar: The Last Airbender, PC
+
+Sun, 27 Dec 2026 18:00:18 GMT
+
+https://screenrant.com/avatar-journey-of-aang-2027-release-date-psa/
+
+A brand-new Avatar: The Last Airbender release is finally on its way, and fans are really going to want to check this one out.
+---------
+
+# 10 Best R-Rated Superhero Shows, Ranked
+
+Classic TV, Superhero
+
+Sun, 27 Dec 2026 18:00:18 GMT
+
+https://screenrant.com/best-r-rated-superhero-tv-shows/
+
+From the blood-soaked brutality of The Boys to the buddy-cop beauty of Lanterns, these are the greatest R-rated superhero TV shows ever made.
+---------
+
+# 17 Best Combos In Mortal Kombat 11
+
+Gaming, Mortal Kombat 11, Mortal Kombat, PC
+
+Sun, 27 Dec 2026 17:50:47 GMT
+
+https://screenrant.com/mortal-kombat-best-combos/
+
+Mortal Kombat 11 includes multiple combos, simple and complicated, with meter use or without, all effectively able to deal high amounts of damage.
+---------
+
+# Infinity War Broke The MCU's Avengers Movies, And Phase 7 Might Not Be Able To Fix Them
+
+Movies, Avengers: Infinity War, Marvel Cinematic Universe
+
+Sun, 27 Dec 2026 17:45:18 GMT
+
+https://screenrant.com/avengers-infinity-war-changed-broke-mcu-doomsday-phase-7/
+
+Avengers: Infinity War irrevocably changed the MCU, and Avengers: Doomsday's problems are in part because of that, but can Marvel fix it in Phase 7?
+---------
+
+# LEGO The Incredibles Video Game Disappears from PlayStation, Nintendo, Steam & Xbox Storefronts Without Warning
+
+Games, LEGO
+
+Sun, 27 Dec 2026 18:32:12 GMT
+
+https://www.cbr.com/lego-the-incredibles-video-game-delisted-2026-playstation-nintendo-switch-xbox-steam/
+
+The game had been available since 2018.
+---------
+
+# Perry Mason Meets Lanterns in Apple TV’s Genre-Bending Mystery Series
+
+TV, Sugar, Lanterns, Perry Mason
+
+Sun, 27 Dec 2026 18:30:11 GMT
+
+https://www.cbr.com/apple-tv-sugar-genre-bending-mystery/
+
+Apple TV's Sugar features a mystery that brilliantly combines the science fiction elements of HBO's Lanterns with the noir tropes of Perry Mason.
+---------
+
+# 10 Greatest Multiplayer RPGs of All Time, Ranked
+
+Games, Multiplayer Games, Video Games, RPG
+
+Sun, 27 Dec 2026 18:15:11 GMT
+
+https://www.cbr.com/all-time-greatest-multiplayer-rpgs-ranked/
+
+From Castle Crashers to Divinity: Original Sin 2, these ten RPGs prove that the best adventures become even better when friends join the party.
+---------
+
+# Jason Statham's "Lean and Mean" 2026 Action Thriller Finds Redemption as 1 of the Most-Watched Films
+
+Movies, Shelter, Jason Statham
+
+Sun, 27 Dec 2026 18:00:12 GMT
+
+https://www.cbr.com/jason-statham-action-shelter-nielsen-streaming-success-december-2026/
+
+Statham's latest action thriller might have flopped at the box office, but it's making a major comeback now that it's on streaming.
+---------
+
+# 10 Marvel Characters Who Deserve The Spotlight In 2027
+
+Comics, Marvel
+
+Sun, 27 Dec 2026 18:00:12 GMT
+
+https://www.cbr.com/marvel-characters-who-deserve-the-spotlight-in-2027/
+
+These Marvel characters have taken a step back in recent years and should be moved to the forefront of the comic publisher's 2027 plans.
+---------
+
+# 10 Case-of-the-Week Procedurals That Perfected the Formula
+
+TV, Crime, Murder She Wrote
+
+Sun, 27 Dec 2026 17:30:12 GMT
+
+https://www.cbr.com/case-of-the-week-procedurals-perfected-the-formula-list/
+
+Procedurals have been a mainstay of primetime for decades, and a few iconic shows perfected the formula the latest ones still follow.
+---------
+
+# David Boreanaz Gets Praise From James Garner's Daughter Ahead of NBC's Rockford Files Reboot
+
+TV, The Rockford Files, NBC
+
+Sun, 27 Dec 2026 17:15:13 GMT
+
+https://www.cbr.com/david-boreanaz-praise-james-garner-daughter-rockford-files-reboot/
+
+James Garner's daughter served as "a bit of a Rockford muse" for David Boreanaz.
+---------
+
+# 8 Best Crunchyroll Anime Returning in 2027, Ranked
+
+Anime, Crunchyroll, Innovation, Jujutsu Kaisen, The Apothecary Diaries
+
+Sun, 27 Dec 2026 17:15:12 GMT
+
+https://www.cbr.com/best-crunchyroll-anime-returning-2027-ranked/
+
+2027 is shaping up to be a ridiculously good year for anime, with some of the greatest series of all time returning.
+---------
+
+# Robert Eggers Seals the Fate of His Christmas Carol Remake 1 Year Later
+
+Movies, A Christmas Carol
+
+Sun, 27 Dec 2026 17:00:41 GMT
+
+https://www.cbr.com/robert-eggers-willem-dafoe-christmas-carol-remake-canceled/
+
+The world just got a massive update from the Werwulf director about his A Christmas Carol remake.
+---------
+
+# Star Trek Had Its Own Version of Secret Wars – And It’s Been Forgotten
+
+Comics
+
+Sun, 27 Dec 2026 17:00:12 GMT
+
+https://www.cbr.com/star-trek-lore-war-secret-wars-parallel/
+
+The crossover draws on several Star Trek series, keeping Lore's absolute rule front and center.
+---------
+
+# ‘The Hunger Games: Sunrise on the Reaping’ Says Goodbye to 2K Theaters
+
+Movie News, The Hunger Games: Sunrise on the Reaping, The Hunger Games, Box Office, Sci-Fi
+
+Sun, 27 Dec 2026 18:30:12 GMT
+
+https://collider.com/hunger-games-sunrise-on-the-reaping-removed-from-2000-theaters-box-office/
+
+The Hunger Games: Sunrise on the Reaping is gearing up for its digital debut, having lost more than 2,000 theaters over the course of its run.
+---------
+
+# We Officially Ranked the 10 Best Thriller Books of All Time
+
+Books and Comics, Thriller, Books, Donna Tartt, Gillian Flynn
+
+Sun, 27 Dec 2026 18:04:12 GMT
+
+https://collider.com/best-thriller-books-of-all-time/
+
+From The Day of the Jackal to Gone Girl, these thrillers deliver masterful deception, shocking turns and unforgettable suspense.
+---------
+
+# Jim Caviezel’s ‘Passion of the Christ’ Replacement Officially Removed from 2,000+ Theaters
+
+Movie News, Jim Caviezel, Zero A.D.: The Birth of Christ, Box Office, The Passion of the Christ
+
+Sun, 27 Dec 2026 18:00:12 GMT
+
+https://collider.com/jim-caviezel-zero-ad-birth-of-christ-removed-from-2000-theaters-box-office/
+
+Jim Caviezel's Zero A.D.: The Birth of Christ is hoping for a Christmastime bump at the box office as it loses more theaters.
+---------
+
+# ‘Fallout’ Star’s New Fantasy Movie Officially Removed From 2,000 Theaters
+
+Movie News, Hexed, Box Office, Hailee Steinfeld, The Angry Birds Movie 3
+
+Sun, 27 Dec 2026 17:30:12 GMT
+
+https://collider.com/walton-goggins-hexed-removed-from-2000-theaters-box-office/
+
+Faced with fresh competition from The Angry Birds Movie 3, Disney's Hexed is losing more theaters this week after an underwhelming box-office run.
+---------
+
+# 5 Rock Songs That Sound Like a Tropical Vacation
+
+Music Features, Music, Weezer, Guns N' Roses, The Beach Boys
+
+Sun, 27 Dec 2026 17:07:12 GMT
+
+https://collider.com/best-rock-songs-tropical-vacation-vibes/
+
+Classic rock songs for winter escapism from legendary bands such as The Beach Boys, Weezer, and The Police. Warm up with these infectious tracks.
+---------
+
+# Robert De Niro’s $90M Sequel Officially Passes a Very Big Box Office Milestone
+
+Movie News, Focker-In-Law, Ariana Grande, Ben Stiller, Box Office
+
+Sun, 27 Dec 2026 17:00:12 GMT
+
+https://collider.com/robert-de-niro-focker-in-law-box-office-120-million/
+
+The legacy sequel Focker In-Law is losing theaters amid a crowded Christmastime frame at the box office. Find out more.
+---------
+
+# Denis Villeneuve’s Final Dune Movie Officially Passes New Box Office Milestone
+
+Movie News, Denis Villeneuve, Dune: Part Three, Box Office, Sci-Fi
+
+Sun, 27 Dec 2026 16:55:13 GMT
+
+https://collider.com/dune-part-three-box-office-150-million/
+
+Anya Taylor-Joy’s Dune: Part Three has officially recouped its reported budget at the box office. Read on for more details.
+---------
+
+# 7 Years Before Batman, This Superhero Actor Was an Unrecognizable Western Hero
+
+TV Features, Adam West, Batman, Western, Superhero
+
+Sun, 27 Dec 2026 16:54:12 GMT
+
+https://collider.com/batman-adam-west-frontier-world-of-doc-holliday-western/
+
+Before Adam West became Batman, he played Doc Holliday in a pilot for a Warner Bros. Western series that never got picked up.
+---------
+
+# ‘Stranger Things’ Star’s New Action Thriller Leaves 2,500 More Theaters After Christmas
+
+Movie News, David Harbour, Violent Night 2, Box Office, Action
+
+Sun, 27 Dec 2026 16:30:12 GMT
+
+https://collider.com/david-harbour-violent-night-2-removed-from-2500-theaters-box-office/
+
+The action-fantasy sequel Violent Night 2, starring David Harbour, is having to make room for new releases in a crowded Christmastime window.
+---------
+
+# ‘Avengers: Doomsday’ Passes Another Box Office Milestone as New ‘Jumanji’ Hits Theaters
+
+Movie News, Avengers: Doomsday, Box Office, Jumanji: Open World, The Marvels
+
+Sun, 27 Dec 2026 16:15:51 GMT
+
+https://collider.com/avengers-doomsday-box-office-600-million/
+
+Avengers: Doomsday is still making a killing at the box office, now grossing over 7x the amount of one of the MCU’s biggest bombs.
+---------
+
+# Emma Stone's New 105-Minute Movie Finally Gets Rotten Tomatoes Audience Verdict After Near-Perfect Critics Score
+
+Movie News, Emma Stone, The Debut, Comedy, Jesse Eisenberg, Julianne Moore
+
+Sun, 27 Dec 2026 18:11:12 GMT
+
+https://movieweb.com/the-debut-audience-reviews/
+
+Audiences are not as enthusiastic as critics.
+---------
+
+# Stephen King's 16-Episode Sci-Fi Thriller Series Finally Gets Rotten Tomatoes Audience Verdict
+
+TV News, Stephen King, Sci-Fi, Thriller, The Institute
+
+Sun, 27 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/the-institute-season-2-rotten-tomatoes-audience-score/
+
+Audiences have delivered a verdict on its ambitious new direction.
+---------
+
+# All 7 Guy Ritchie British Crime Thrillers, Ranked
+
+Movie Lists, Guy Ritchie, Crime, Thriller
+
+Sun, 27 Dec 2026 18:00:16 GMT
+
+https://movieweb.com/guy-ritchie-british-crime-thrillers-ranked/
+
+From chaotic heists to ruthless crime families, Ritchie's signature style brings Britain's criminal underworld to life.
+---------
+
+# Netflix's 10-Episode Action Series Teaches 'John Wick' a Lesson To Become One of 2026's Biggest Hits
+
+TV News, Teach You A Lesson, Netflix, Action, John Wick, Hot on Streaming
+
+Sun, 27 Dec 2026 17:30:16 GMT
+
+https://movieweb.com/teach-you-a-lesson-action-netflix-streaming-hit-2026/
+
+The action series scored 90% on Rotten Tomatoes and makes the perfect action-packed binge-watch.
+---------
+
+# Audiences Officially Deliver Their Verdict on Dwayne Johnson's New 126-Minute Action-Adventure Hit
+
+Movie News, Jumanji: Open World, Jumanji, Dwayne Johnson, Action, Adventure
+
+Sun, 27 Dec 2026 17:23:48 GMT
+
+https://movieweb.com/jumanji-open-world-rotten-tomatoes-audience-score/
+
+Closing out a nine-year run that began in 2017, the blockbuster reboot trilogy brings its core quartet back for one final round.
+---------
+
+# Alan Ritchson Is Officially Ready to Take On Live-Action 'Johnny Bravo' on One Condition
+
+TV News, Johnny Bravo, Alan Ritchson, Comedy
+
+Sun, 27 Dec 2026 17:08:46 GMT
+
+https://movieweb.com/johnny-bravo-alan-ritchson/
+
+There's already a visual proof-of-concept.
+---------
+
+# Keanu Reeves' Martial Arts Masterpiece Beats 'John Wick' at Its Own Game
+
+Features, Keanu Reeves, Action, Man of Tai Chi, John Wick, Comparison Recommendation
+
+Sun, 27 Dec 2026 17:00:17 GMT
+
+https://movieweb.com/man-of-tai-chi-john-wick-comparison/
+
+The underrated Keanu Reeves action movie laid the groundwork for 'John Wick' the year before the franchise changed the genre forever.
+---------
+
+# Taylor Sheridan's 38-Part Thriller Remains a Streaming Hit for 8 Straight Weeks With 471M Minutes Viewed
+
+TV News, Taylor Sheridan, Tulsa King, Crime, Paramount Plus
+
+Sun, 27 Dec 2026 16:30:17 GMT
+
+https://movieweb.com/tulsa-king-eight-week-nielsen-streaming-hit/
+
+The drama refuses to slow down, pulling in even bigger numbers as its remarkable streaming streak continues.
+---------
+
+# HBO's New 8-Part 'Harry Potter' Series Officially Gets Rotten Tomatoes Audience Verdict After Premiere
+
+TV News, Harry Potter, Fantasy, HBO Max
+
+Sun, 27 Dec 2026 16:10:20 GMT
+
+https://movieweb.com/harry-potter-audience-reviews/
+
+Audiences like the show even more than critics.
+---------
+
+# Goodbye ‘Lioness,’ a 114-Episodes Military Action Thriller Shoots to 109 Million Views on Netflix
+
+TV News, SEAL Team, Netflix, Action
+
+Sun, 27 Dec 2026 16:01:16 GMT
+
+https://movieweb.com/seal-team-netflix-streaming-yougov-december-2026/
+
+Those with 'Lioness' withdrawals may find the hit series even better.
+---------
+
 # All 17 Episodes Of Charlie Hunnam & Seth Rogen’s Single-Camera Sitcom Are Peak College Humor
 
 Classic TV, Masked Recs
