@@ -1,3 +1,432 @@
+# Clint Eastwood's 10 Greatest Quotes From Rawhide
+
+Classic TV, Clint Eastwood
+
+Sun, 27 Dec 2026 22:30:18 GMT
+
+https://screenrant.com/clint-eastwood-best-rawhide-quotes/
+
+Before becoming one of the greatest Western movie actors, Clint Eastwood's breakout role was playing Rowdy Yates in the Western TV show Rawhide.
+---------
+
+# 7 Transformers Movie Scenes That Have Aged Like Milk
+
+Movies, Transformers
+
+Sun, 27 Dec 2026 22:01:18 GMT
+
+https://screenrant.com/transformers-movies-scenes-aged-badly/
+
+Giant robots were hardly the most unbelievable thing about Michael Bay's Transformers movies, as these sevev poorly aged scenes prove.
+---------
+
+# 9 Best Fantasy TV Shows Of 2026
+
+Streaming TV, Fantasy
+
+Sun, 27 Dec 2026 22:00:17 GMT
+
+https://screenrant.com/best-fantasy-shows-2026-ranked/
+
+2026 had a lot to offer in the way of fantasy television between returning masterpieces and the premieres of brand-new magical projects.
+---------
+
+# Mobile Assassin's Creed Game Is Officially Unplayable Forever From January 12
+
+Gaming, Assassin's Creed, Triple-A Games
+
+Sun, 27 Dec 2026 22:00:17 GMT
+
+https://screenrant.com/assassins-creed-game-shutdown-unplayable-january-12-2027/
+
+Assassin's Creed Rebellion leaves app stores and shuts its servers on January 12, so existing players only have a little while left to play.
+---------
+
+# 7 Standout Peanuts Merch Drops From 2026 There's Still Time To Buy
+
+Comics, Peanuts
+
+Sun, 27 Dec 2026 21:56:59 GMT
+
+https://screenrant.com/peanuts-merch-drops-still-available-end-2026/
+
+Many viral 2026 Peanuts collabs have already sold out, yet these 7 standout Snoopy merch drops are still in stock at retail prices.
+---------
+
+# 56 Episodes Of Prime Video's R-Rated Superhero Franchise Show How To Adapt An 'Unfilmable' Story
+
+Streaming TV, Masked Recs
+
+Sun, 27 Dec 2026 21:31:18 GMT
+
+https://screenrant.com/the-boys-prime-video-adapt-unfilmable-story/
+
+Garth Ennis' The Boys comics had long been considered "unfilmable" before Amazon Prime turned it into one of the biggest TV hits of the decade.
+---------
+
+# The Hunger Games Cutting 1 Key Book Character Looks So Much Worse 14 Years Later
+
+Movies, The Hunger Games: Sunrise on the Reaping, The Hunger Games
+
+Sun, 27 Dec 2026 21:31:18 GMT
+
+https://screenrant.com/the-hunger-games-madge-undersee-mockingjay-pin-sunrise-on-the-reaping/
+
+The first Hunger Games movie removed a major character from the books, and 14 years later, Sunrise on the Reaping confirmed that was the wrong choice.
+---------
+
+# The Rookie: North’s Chenford Replacements Teased By Creator: “There’ll Be A Lot Of Shipping Going On”
+
+Network TV, The Rookie: North, The Rookie
+
+Sun, 27 Dec 2026 21:26:39 GMT
+
+https://screenrant.com/the-rookie-north-chenford-replacements-alexi-hawley-explained/
+
+The Rookie: North creator Alexi Hawley revealed that the highly anticipated spinoff series will have a lot going on in the romance department.
+---------
+
+# 27 Years Later, Marvel's Ultimate Universe Finally Has A Worthy Successor
+
+Comics, Marvel
+
+Sun, 27 Dec 2026 21:16:18 GMT
+
+https://screenrant.com/marvel-ultimate-universe-successor-midnight/
+
+The Midnight Universe could be everything that the Ultimate Universe was and more, but there’s no happy ending coming for the heroes of this world.
+---------
+
+# Ryan Gosling's 116-Minute R-Rated Neo-Noir Action Classic Finds New Streaming Home
+
+Movies, The Nice Guys
+
+Sun, 27 Dec 2026 22:30:11 GMT
+
+https://www.cbr.com/ryan-gosling-the-nice-guys-paramount-plus-january-2026/
+
+This cult classic will be dropping alongside a long list of exciting additions to the service.
+---------
+
+# 10 Longest Anime Arcs of All Time, Ranked
+
+Anime, Dragon Ball, Naruto, One Piece
+
+Sun, 27 Dec 2026 22:15:11 GMT
+
+https://www.cbr.com/longest-anime-arcs-of-all-time-ranked/
+
+The longest anime arcs of all time show the strengths and weaknesses of the long-form storytelling that the medium allows.
+---------
+
+# What's Coming to Disney+ in January 2027? Everything Arriving Next Month
+
+TV, Disney+
+
+Sun, 27 Dec 2026 22:00:11 GMT
+
+https://www.cbr.com/what-coming-disney-january-2027-full-list/
+
+A hit Star Wars series is coming back in January, alongside more original content.
+---------
+
+# Marvel's Battleworld Origins and History, Explained
+
+Comics, Marvel, Secret Wars, Doctor Doom
+
+Sun, 27 Dec 2026 22:00:11 GMT
+
+https://www.cbr.com/marvel-battleworld-origins-and-history-explained/
+
+Explaining Battleworld, one of Marvel Comics' most iconic locations.
+---------
+
+# Anne Hathaway's 169-Minute Sci-Fi Masterpiece Is 1 of the Most-Watched Films on Streaming
+
+Movies, Interstellar
+
+Sun, 27 Dec 2026 21:30:11 GMT
+
+https://www.cbr.com/anne-hathaway-interstellar-sci-apple-tv-success-december-2026/
+
+Before The Odyssey, Anne Hathaway took a grand venture across space and time.
+---------
+
+# 30 Years Later, George Costanza's Funniest Seinfeld Episode Remains a 20-Minute Masterpiece
+
+TV, Seinfeld, Sitcoms
+
+Sun, 27 Dec 2026 21:30:11 GMT
+
+https://www.cbr.com/seinfeld-george-costanza-funniest-episode-the-andrea-doria/
+
+Of all the ridiculous schemes George Costanza cooked up over the course of Seinfeld, one of his funniest was making a case for his own misery.
+---------
+
+# Art the Clown Actor Fires Back at Robert Eggers’ Terrifier Criticism With Brutal Werwulf Dig
+
+Movies, Werwulf, Terrifier, Terrifier 3, Terrifier 2
+
+Sun, 27 Dec 2026 21:19:27 GMT
+
+https://www.cbr.com/werwulf-terrifier-feud-david-howard-thornton/
+
+Art the Clown actor David Howard Thornton was ready to respond after Robert Eggers criticized the Terrifier trilogy.
+---------
+
+# LEGO Gingerbread Train Officially Returns as Free 190-Piece Holiday Gift Before 2027
+
+Games, LEGO, toys
+
+Sun, 27 Dec 2026 21:16:11 GMT
+
+https://www.cbr.com/lego-gingerbread-train-ornament-kit-set-2026-free-holiday-gift/
+
+Anyone interested should act fast, as the deal is set to end in the near future.
+---------
+
+# 7 Action Anime With Better Fights Than Solo Leveling
+
+Anime, Solo Leveling, Jujutsu Kaisen
+
+Sun, 27 Dec 2026 21:15:11 GMT
+
+https://www.cbr.com/action-anime-like-solo-leveling-better-fights/
+
+Solo Leveling obviously has some remarkable fights, yet battles in series like Hunter x Hunter and Jujutsu Kaisen pack more of a punch.
+---------
+
+# LEGO Star Wars' Massive 7,541-Piece Millennium Falcon Sells Out Ahead of Retir
+
+Games, LEGO, Star Wars
+
+Sun, 27 Dec 2026 21:05:11 GMT
+
+https://www.cbr.com/lego-star-wars-millennium-falcon-set-sells-out/
+
+The beloved LEGO Star Wars Millennium Falcon set is slated for retirement, but it's already sold out.
+---------
+
+# Netflix Brings In James Bond for New 2027 Heist Thriller Releasing in 3 Weeks
+
+Movie News, The Take, Denzel Washington, Robert Pattinson, Netflix
+
+Sun, 27 Dec 2026 22:30:12 GMT
+
+https://collider.com/robert-pattinson-denzel-washington-netflix-the-take-release-date/
+
+Netflix is officially bringing in the next James Bond for a new 2027 heist thriller releasing in just a few weeks.
+---------
+
+# 'Modern Family' Meets 'That '70s Show' in Fox’s Forgotten 5-Part Sitcom
+
+TV Features, Modern Family, That '70s Show, Sitcom, Grounded For Life
+
+Sun, 27 Dec 2026 22:14:12 GMT
+
+https://collider.com/modern-family-meets-that-70s-show-in-foxs-forgotten-5-part-sitcom/
+
+The forgotten sitcom Grounded for Life, starring Megyn Price and Donal Logue, follows two young parents learning to grow up alongside their kids.
+---------
+
+# Hulu’s Hit Sci-Fi Series With Over 13 Billion Minutes Watched Officially Ends in 2027
+
+TV News, Paradise, Hulu, Sci-Fi, Sterling K. Brown
+
+Sun, 27 Dec 2026 22:00:12 GMT
+
+https://collider.com/hulu-paradise-season-3-release-date-2027/
+
+Hulu's beloved sci-fi series with over 13 billion minutes watched across its first two seasons returns with its final outing in 2027.
+---------
+
+# The Greatest Sci-Fi Miniseries Will Rip Your Heart Out 5 Years Later
+
+TV Features, Station Eleven, HBO Max, Sci-Fi, Mackenzie Davis
+
+Sun, 27 Dec 2026 21:48:12 GMT
+
+https://collider.com/greatest-sci-fi-miniseries-station-eleven-hbo-max/
+
+HBO Max’s Station Eleven is a 10-episode sci-fi miniseries starring Mackenzie Davis and Himesh Patel as survivors of a devastating pandemic.
+---------
+
+# Taylor Sheridan’s 10/10 Neo-Western Officially Surges on Apple TV Ahead of the New Movie
+
+Movie News, Sicario, Taylor Sheridan, Apple TV, Josh Brolin
+
+Sun, 27 Dec 2026 21:31:12 GMT
+
+https://collider.com/taylor-sheridan-sicario-streaming-success-apple-tv-december-2026/
+
+Taylor Sheridan's two-hour neo-Western has officially become one of Apple TV's most-watched movies of 2026.
+---------
+
+# 6 Elite Children’s Books That Defined the 1990s
+
+Books and Comics, Harry Potter, The Golden Compass, Ella Enchanted, Holes
+
+Sun, 27 Dec 2026 21:27:12 GMT
+
+https://collider.com/childrens-books-defined-the-1990s/
+
+From Harry Potter to Holes and The Giver, these six children’s books shaped what kids read in the 1990s and beyond, ranked.
+---------
+
+# ‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release
+
+TV News, Stranger Things, Other Worlds: A Stranger Things Adventure, Netflix, Duffer Brothers
+
+Sun, 27 Dec 2026 21:00:12 GMT
+
+https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/
+
+Netflix is officially bringing back Stranger Things in 2028 with the first live-action spin-off series. Find out more about Other Worlds here.
+---------
+
+# Apple TV’s 2-Part Mystery Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes
+
+TV Features, Bad Sisters, Sharon Horgan, Mystery, Apple TV
+
+Sun, 27 Dec 2026 20:42:12 GMT
+
+https://collider.com/bad-sisters-apple-tv-mystery-thriller-perfect-rotten-tomatoes-score/
+
+Apple TV's Bad Sisters perfectly blends dark comedy, family drama, and murder mystery, so it's no surprise it's earned 100% on Rotten Tomatoes.
+---------
+
+# Taylor Sheridan Officially Brings Back 2 ‘Yellowstone’ Spin-Offs in 2027
+
+TV News, Dutton Ranch, Marshals, Taylor Sheridan, Yellowstone
+
+Sun, 27 Dec 2026 20:30:12 GMT
+
+https://collider.com/taylor-sheridan-marshals-dutton-ranch-2027-return/
+
+Taylor Sheridan officially brings back a pair of Yellowstone spin-offs for new seasons in 2027. Find out more details here.
+---------
+
+# Fox’s Hit 3-Part Crime Thriller Officially Returns in 2027
+
+TV News, Murder in a Small Town, Fox, Kristin Kreuk, Smallville
+
+Sun, 27 Dec 2026 20:00:12 GMT
+
+https://collider.com/murder-in-a-small-town-season-3-premiere-date-fox-2027/
+
+Fox's overlooked sleeper hit crime drama returns for its third season next year, over a year after the Season 2 finale ended on a cliffhanger.
+---------
+
+# 'Lioness' & 'Landman' Are Good, But Paramount's 515-Episode Crime Series Is a 1000-Day Streaming Hit
+
+TV News, NCIS, Hot on Streaming, Paramount Plus, Lioness, Landman
+
+Sun, 27 Dec 2026 22:30:16 GMT
+
+https://movieweb.com/ncis-stream-paramount-december-2026/
+
+The hit series returns with new episodes in January 2027.
+---------
+
+# 10 Best 'The X-Files' Episodes That Aren't Even Close To Being Sci-Fi
+
+TV Lists, The X-Files, Horror, Thriller, Sci-Fi
+
+Sun, 27 Dec 2026 22:01:16 GMT
+
+https://movieweb.com/x-files-episodes-not-sci-fi/
+
+These episodes can still chill you to the bone, but they ditch the franchise's alien mythology and sci-fi twists for more grounded storytelling.
+---------
+
+# 9 Years Later, CBS' Canceled 138-Episode Series Hits Half a Billion Minutes Viewed
+
+TV News, 2 Broke Girls, CBS All Access, Comedy
+
+Sun, 27 Dec 2026 21:45:57 GMT
+
+https://movieweb.com/2-broke-girls-nielsen-streaming-ratings/
+
+It pays for a show to produce over 100 episodes, and it pays even better if those episodes are on Netflix.
+---------
+
+# 30 Years Later, George R.R. Martin’s Best Line Is Still the Most Powerful Quote in Modern Fantasy
+
+Features, Game of Thrones, George R.R. Martin, Fantasy
+
+Sun, 27 Dec 2026 21:30:16 GMT
+
+https://movieweb.com/asoiaf-george-martin-war-quote/
+
+'A Song of Ice and Fire' understands how unfair power dynamics affect the innocent, and George R.R. Martin's best quote proves it.
+---------
+
+# Prime Video's Detective Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes
+
+Features, Prime Video, Deadloch, Crime, Thriller, Comedy, Action, Broadchurch
+
+Sun, 27 Dec 2026 21:00:17 GMT
+
+https://movieweb.com/deadloch-streaming-recommendation/
+
+Murder, mayhem, and morbid humor combine in this wildly irreverent crime thriller.
+---------
+
+# Alan Ritchson's Near-Perfect 4-Part Action Thriller Is Officially One of the Biggest Shows of 2026
+
+TV News, Reacher, Alan Ritchson, Thriller, Action, Prime Video, Hot on Streaming
+
+Sun, 27 Dec 2026 21:00:17 GMT
+
+https://movieweb.com/reacher-alan-ritchson-prime-video-stream-hit-2026/
+
+2026 has been huge for Ritchson, and this milestone might just be the most important yet.
+---------
+
+# ‘The Rookie’ Spinoff Gets Major Crossover Update as Showrunner Confirms OG Icons’ Return
+
+TV News, The Rookie, The Rookie: North, Drama
+
+Sun, 27 Dec 2026 20:30:39 GMT
+
+https://movieweb.com/abc-the-rookie-north-crossover-update/
+
+Showrunner Alexi Hawley hints at a playful clash between Alex Holland and Tim, while keeping one visit under wraps.
+---------
+
+# Forget ‘Tulsa King,’ Jason Bateman’s 8-Episode Netflix Series Is a Crime Thriller You Can Binge in a Day
+
+Features, Black Rabbit, Tulsa King, Crime, Thriller
+
+Sun, 27 Dec 2026 20:30:16 GMT
+
+https://movieweb.com/black-rabbit-netflix-recommendation/
+
+Netflix's story of two brothers knows precisely how to escalate tension and dread, and its setting is where 'Tulsa King' is heading next.
+---------
+
+# Sarah Jessica Parker and Rachel McAdams' Long-Awaited Movie Sequel Hits Major Production Milestone After 21 Years
+
+Movie News, Sarah Jessica Parker, Rachel McAdams, The Family Stone, Comedy
+
+Sun, 27 Dec 2026 20:28:40 GMT
+
+https://movieweb.com/the-families-stone-sarah-jessica-parker-rachel-mcadams/
+
+The entire cast is getting back together, save one member.
+---------
+
+# ‘The Pitt’ Is Great, but This 427-Episode Series Scored 144 Million Views on Netflix in 1 Month
+
+TV News, Grey's Anatomy, Netflix, Drama
+
+Sun, 27 Dec 2026 20:00:17 GMT
+
+https://movieweb.com/greys-anatomy-views-netflix/
+
+Even after two decades on the air, it still has viewers hooked.
+---------
+
 # Fantastic Four’s Galactus Actor Addresses Possible MCU Return Ahead Of Avengers: Secret Wars
 
 Movies, Marvel Cinematic Universe
