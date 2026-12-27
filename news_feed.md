@@ -1,3 +1,443 @@
+# Vince Vaughn Gives 1 Condition For Dodgeball 2, Three Years After Development Was Announced
+
+Movies, Vince Vaughn, Dodgeball: A True Underdog Story
+
+Sun, 27 Dec 2026 00:09:27 GMT
+
+https://screenrant.com/dodgeball-2-development-condition-vince-vaughn/
+
+In 2023, a sequel to the film Dodgeball: A True Underdog Story was in development, but now its star has one condition as it moves forward
+---------
+
+# How Big Nick Frost's Hagrid Is In HBO's Harry Potter
+
+Streaming TV, Harry Potter
+
+Sun, 27 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/hbo-harry-potter-how-big-hagrid-nick-frost/
+
+Nick Frost’s Hagrid in HBO's Harry Potter series compares in height to the book and film versions, with some major tweaks for the new generation.
+---------
+
+# Backrooms: Impending Doom Game Releases January 2027
+
+Gaming, Backrooms, PC
+
+Sun, 27 Dec 2026 00:00:18 GMT
+
+https://screenrant.com/backrooms-impending-doom-january-2027-release-psa/
+
+A brand-new Backrooms game is set to launch in just a few weeks, with fans getting yet another chance to explore this scary location.
+---------
+
+# Netflix Is Dropping A 25-Episode Hitman Thriller That Rivals John Wick
+
+Anime, Netflix, Masked Recs
+
+Sat, 26 Dec 2026 23:35:02 GMT
+
+https://screenrant.com/netflix-fable-hitman-thriller-rivals-john-wick/
+
+While John Wick: Chapter 5 stays in limbo, Netflix is dropping a 25-episode thriller about a deadly hitman forbidden to kill.
+---------
+
+# 10 Ways Avengers: Doomsday & Secret Wars Just Repeat Infinity War & Endgame
+
+Movies, Marvel Cinematic Universe, Avengers: Doomsday, Avengers: Secret Wars, Avengers: Infinity War, Avengers: Endgame
+
+Sat, 26 Dec 2026 23:33:01 GMT
+
+https://screenrant.com/avengers-doomsday-secret-wars-repeat-infinity-war-endgame-same-stories/
+
+Avengers: Doomsday and Secret Wars are already repeating key moments from Avengers: Infinity War and Endgame than Marvel many viewers might expect.
+---------
+
+# Kurt Russell & Kevin Costner’s Greatest Western Character Has His Own 71-Year-Old TV Masterpiece
+
+Classic TV, Kevin Costner, Kurt Russell, Western
+
+Sat, 26 Dec 2026 23:30:18 GMT
+
+https://screenrant.com/wyatt-earp-the-life-and-legend-best-version-not-kurt-russell-kevin-costner/
+
+While Kurt Russell and Kevin Costner are two of the Western genre's most iconic actors, this portrayal of their greatest character is even better.
+---------
+
+# What's Coming To Prime Video In January 2027: Full List Of TV Shows & Movies
+
+Streaming TV
+
+Sat, 26 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/movies-shows-coming-to-prime-video-january-2027/
+
+Prime Video is adding plenty of titles to its library in the new year. Here's everything that will be available to stream in early 2027.
+---------
+
+# Every Red Rising Book, Ranked
+
+Books, red rising, Sci-Fi
+
+Sat, 26 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/red-rising-books-ranked/
+
+Red Rising has become one of the most popular modern sci-fi book series, so here is every Red Rising book ranked and why you should read them.
+---------
+
+# 6 Hottest Magic: The Gathering Nauctis Chase Cards (So Far)
+
+Gaming, Magic: The Gathering, PC
+
+Sat, 26 Dec 2026 23:00:18 GMT
+
+https://screenrant.com/magic-the-gathering-nauctis-sunken-realm-chase-cards/
+
+Magic: The Gathering's new Nauctis: The Sunken Realm set arrives in 2027, and these six chase cards are already on players' radars.
+---------
+
+# 7 Best Character Team-Ups In Avengers: Doomsday, Ranked
+
+Movies, Avengers: Doomsday, Marvel Cinematic Universe
+
+Sat, 26 Dec 2026 22:50:18 GMT
+
+https://screenrant.com/avengers-doomsday-best-character-pairings-teamups-ranked/
+
+Avengers: Doomsday brings characters together from across Marvel's multiverse, and these new and familiar pairings deliver the best team-ups.
+---------
+
+# 10 Best Action Anime of the 21st Century, Ranked
+
+Anime, Mob Psycho 100, Attack On Titan, Innovation
+
+Sun, 27 Dec 2026 00:15:11 GMT
+
+https://www.cbr.com/best-action-anime-21st-century-ranked/
+
+Action anime in the 21st century was defined by masterpieces like Black Lagoon and Mob Psycho 100.
+---------
+
+# Firefly Wedding VAs Defend Controversial Romance Ahead of Season 2
+
+CBR Exclusives, Firefly Wedding, Crunchyroll
+
+Sun, 27 Dec 2026 00:05:11 GMT
+
+https://www.cbr.com/firefly-wedding-english-dub-rowan-gilvie-kieran-flitton-interview/
+
+In an exclusive interview with CBR, Firefly Wedding's voices of Satoko and Shinpei discuss why they feel the pair's 'toxic' romance is misunderstood.
+---------
+
+# Quentin Tarantino's R-Rated Western Is Coming to Peacock
+
+Movies, Quentin Tarantino, The Hateful Eight, Peacock
+
+Sun, 27 Dec 2026 00:00:11 GMT
+
+https://www.cbr.com/quentin-tarantino-the-hateful-eight-peacock-january-2027/
+
+Tarantino's Western divided some fans, but is making its return to streaming to check out again.
+---------
+
+# Yu-Gi-Oh!'s Exodia the Forbidden One Returns With a Softer Side in New 2027 Release
+
+Anime, Yu-Gi-Oh!, merchandise
+
+Sun, 27 Dec 2026 00:00:11 GMT
+
+https://www.cbr.com/yu-gi-oh-exodia-2027-release/
+
+Exodia the Forbidden One from Yu-Gi-Oh! is returning in 2027 with a new release for those who want to hold one of the game's most iconic monsters.
+---------
+
+# 31-Year-Old SNES RPG Officially Returns With Full 3D Remake February 4
+
+Games, Nintendo, retro games, JRPG
+
+Sat, 26 Dec 2026 23:35:11 GMT
+
+https://www.cbr.com/snes-rpg-official-return-3d-remake-february-4/
+
+Romancing Saga 3: Destinies United comes to modern consoles in just a few months.
+---------
+
+# Hugh Jackman's 25-Year-Old Time-Travel Drama Finds a New Streaming Home
+
+Movies, Kate & Leopold, Paramount, Paramount Plus
+
+Sat, 26 Dec 2026 23:30:11 GMT
+
+https://www.cbr.com/hugh-jackman-kate-leopold-time-travel-drama-new-streaming-home/
+
+A forgotten gem from the Wolverine actor just found a shiny new streaming home 25 years later.
+---------
+
+# 10 Best SNES Games, Ranked Once and for All
+
+Games, Nintendo, RPG, Final Fantasy, Chrono Trigger
+
+Sat, 26 Dec 2026 23:15:11 GMT
+
+https://www.cbr.com/best-snes-games-ranked-once-and-for-all/
+
+From Chrono Trigger to Super Metroid, these ten games represent some of the finest experiences the SNES has to offer.
+---------
+
+# Jason Statham's $162M R-Rated Action Hit Finds New Streaming Home Next Month
+
+Movies, Action, The Beekeeper, The Beekeeper 2, Peacock
+
+Sat, 26 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/jason-statham-beekeeper-r-rated-action-hit-new-streaming/
+
+The $162 million film that spawned an action-packed sequel just found a major new streaming home.
+---------
+
+# Splatoon Officially Drops New Graphic Novel Adventure In 2026
+
+Comics, Splatoon
+
+Sat, 26 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/splatoon-3-splatlands-vol-7-release-date-confirmed/
+
+Splatoon quietly made its comeback in 2026, but with a twist.
+---------
+
+# Stephen King's 3-Season Detective Thriller Is Becoming a Modern Crime Classic
+
+TV, Mr. Mercedes, Stephen King, Crime
+
+Sat, 26 Dec 2026 23:00:12 GMT
+
+https://www.cbr.com/stephen-king-mr-mercedes-modern-crime-classic/
+
+Stephen King's Mr. Mercedes is one of his best non-horror novels and one of his best TV adaptations.
+---------
+
+# The Original ‘Friday the 13th’ Officially Leaves Netflix on New Year’s Day
+
+Movie News, Friday The 13th, Friday the 13th, Kevin Bacon, Netflix
+
+Sun, 27 Dec 2026 00:00:12 GMT
+
+https://collider.com/friday-the-13th-leaving-netflix-january-2027/
+
+Friday the 13th is sinking back into the depths of Crystal Lake in a few days. Read on for more.
+---------
+
+# 8 Fantasy Shows With Pilot Episodes That Are 10/10, No Notes
+
+TV, Fantasy, Supernatural, Game Of Thrones, true blood
+
+Sat, 26 Dec 2026 23:08:12 GMT
+
+https://collider.com/fantasy-shows-pilot-episodes-perfect/
+
+Fantasy shows like Supernatural, Interview with the Vampire, and Game of Thrones masterfully start their series with a bang and never let up.
+---------
+
+# 7 Great Books Recommended by Stephen King
+
+Books and Comics, Books, Horror, Stephen King, Lonesome Dove
+
+Sat, 26 Dec 2026 23:05:12 GMT
+
+https://collider.com/best-books-recommended-by-stephen-king/
+
+The great Stephen King has recommended many great books throughout his career, including classics like Lonesome Dove and newer gems like Trad Wife.
+---------
+
+# AMC's 4-Season Western Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes
+
+TV Features, Dark Winds, AMC, Zahn McClarnon, Western
+
+Sat, 26 Dec 2026 22:48:12 GMT
+
+https://collider.com/dark-winds-amc-western-thriller-perfect-rotten-tomatoes-score/
+
+AMC's Western thriller Dark Winds has released four critically acclaimed seasons to date, all of which have earned a coveted 100% on Rotten Tomatoes.
+---------
+
+# 5 Sci-Fi Books That Predicted the Future a Little Too Well
+
+TV, Sci-Fi, Books, Brave New World, 2001: A Space Odyssey
+
+Sat, 26 Dec 2026 22:42:12 GMT
+
+https://collider.com/sci-fi-books-predicted-future/
+
+These prophetic sci-fi books foresaw some of the most troubling aspects of modern life, from Fahrenheit 451 to Brave New World.
+---------
+
+# 10 Hard Sci-Fi Books That Are Perfect From the First Word to the Last
+
+Books and Comics, Books, Science Fiction, Project Hail Mary, 3 Body Problem
+
+Sat, 26 Dec 2026 22:30:12 GMT
+
+https://collider.com/hard-sci-fi-books-perfect-first-word-to-last/
+
+Sci-fi masterpieces like Tau Zero and Ringworld can proudly claim to be absolutely perfect, from the very first word all the way to the final period.
+---------
+
+# 'Andor' Meets 'Firefly' in This Forgotten 47-Year-Old Sci-Fi Space Opera
+
+TV Features, Andor, Firefly, Blake's 7, Sci-Fi
+
+Sat, 26 Dec 2026 22:10:12 GMT
+
+https://collider.com/blakes-7-sci-fi-space-opera-andor-meets-firefly/
+
+Blake's 7 was a groundbreaking sci-fi series for the genre with stories that rival Andor and Firefly in intensity and heart.
+---------
+
+# Every Jurassic Park Movie, Ranked Once and for All
+
+Movie, Jurassic Park, Jurassic World, Jurassic World Rebirth
+
+Sat, 26 Dec 2026 21:38:12 GMT
+
+https://collider.com/jurassic-park-movies-ranked/
+
+The Jurassic Park franchise has been an icon of blockbuster cinema since the 90s, but not every entry in the beloved dinosaur series is created equal.
+---------
+
+# We Officially Ranked the 10 Best Sci-Fi Horror Movies of All Time
+
+Movie, Sci-Fi, Horror, Alien, The Thing
+
+Sat, 26 Dec 2026 21:05:12 GMT
+
+https://collider.com/best-sci-fi-horror-movies/
+
+There have been a lot of great movies that have blended sci-fi and horror over the years, including Frankenstein, Annihilation, and The Thing.
+---------
+
+# The 10 Best New Wave Albums of All Time, Ranked
+
+Music Features, Music, David Bowie, Blondie, Talking Heads
+
+Sat, 26 Dec 2026 20:50:12 GMT
+
+https://collider.com/best-new-wave-albums-all-time-ranked/
+
+The best new wave albums of all time include classics from the '70s and '80s like Parallel Lines, Scary Monsters, and Songs from the Big Chair.
+---------
+
+# Netflix's (Very) R-Rated Smash Hit Thriller Scores 812 Million Minutes Viewed in 1 Week
+
+TV News, The Hunting Wives, Hot on Streaming, Drama, Thriller, Netflix
+
+Sun, 27 Dec 2026 00:07:06 GMT
+
+https://movieweb.com/the-hunting-wives-netflix-nielsen-ratings-december-2026/
+
+Already locked in for a third season, the small-town drama outpaced veteran hits on Nielsen's streaming charts.
+---------
+
+# Amazon's Record-Breaking 3-Part Fantasy Epic Scores 85 Million Views in 1 Month After New Season
+
+Movie News, The Lord of the Rings: The Rings of Power, Action, Adventure, Fantasy, Drama, Prime Video
+
+Sun, 27 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/rings-of-power-prime-video-streaming-yougov-december-2026/
+
+One of Prime Video's most successful and most expensive shows is pulling in massive viewing numbers before the start of Season 4 and the end of 2026.
+---------
+
+# 8 Action-Packed Martial Arts Movies That Are 10/10, No Notes
+
+Movie Lists, Martial Arts, Action
+
+Sun, 27 Dec 2026 00:00:16 GMT
+
+https://movieweb.com/perfect-martial-arts-action-movies/
+
+From action-packed hidden gems to hits starring the biggest genre stars, these martial arts masterpieces are hard to beat.
+---------
+
+# 'Severance' & 'Silo' Are Good, But Apple's 4-Part Hit Is Officially the Streamer's Biggest Show of 2026
+
+TV News, Ted Lasso, Apple TV, Hot on Streaming, Severance, Silo
+
+Sat, 26 Dec 2026 23:30:16 GMT
+
+https://movieweb.com/ted-lasso-streaming-hit-apple-2026/
+
+The hit series has a 90% Rotten Tomatoes rating.
+---------
+
+# Stephen King's 8 Best Crime Thriller Books
+
+Movie Lists, Stephen King, Crime, Thriller
+
+Sat, 26 Dec 2026 23:00:16 GMT
+
+https://movieweb.com/stephen-king-crime-thriller-books/
+
+The King of Horror proves equally adept at crafting suspenseful crime mysteries.
+---------
+
+# 'Avengers: Doomsday': All X Confirmed Cut or Deleted Scenes & When We Might See Them
+
+Movie Lists, Avengers: Doomsday, Marvel Cinematic Universe, Action, Superhero
+
+Sat, 26 Dec 2026 22:30:17 GMT
+
+https://movieweb.com/avengers-doomsday-cut-deleted-scenes/
+
+Cast revelations and missing trailer footage reveal how much content was cut, and it's hard to say if we'll ever see it.
+---------
+
+# Star Trek Showrunner Officially Addresses Fate of Long-Awaited 'Picard' Sequel After HBO News
+
+TV News, Star Trek, Sci-Fi, Terry Matalas
+
+Sat, 26 Dec 2026 22:23:34 GMT
+
+https://movieweb.com/star-trek-legacy-matalas-update/
+
+For years, 'Star Trek: Legacy' was a distant maybe. Things have changed.
+---------
+
+# J.K. Rowling Officially Delivers Her Verdict on HBO's New 'Harry Potter' Series: 'We Did It Right'
+
+TV News, Harry Potter, J.K. Rowling, Fantasy, Adventure
+
+Sat, 26 Dec 2026 22:14:07 GMT
+
+https://movieweb.com/harry-potter-hbo-jk-rowling-reaction/
+
+Beyond her glowing review, the author explains how the show expands the books and backs two standout cast members.
+---------
+
+# HBO's 'Harry Potter' Reboot Can't Justify Its Existence | Review
+
+TV Reviews, Harry Potter, Fantasy
+
+Sat, 26 Dec 2026 22:05:49 GMT
+
+https://movieweb.com/harry-potter-review/
+
+I can't help but feeling I've seen this before...
+---------
+
+# Russo Bros Shoot Down One of the Biggest Rumors About 'Doomsday's Runtime
+
+Movie News, Avengers: Doomsday, Joe Russo, Anthony Russo, Action, Drama, Fantasy, Superhero
+
+Sat, 26 Dec 2026 22:00:16 GMT
+
+https://movieweb.com/avengers-doomsday-runtime-russo-bros-rumor/
+
+Amidst discussions of an 'Avengers: Doomsday' director's cut, Joe and Anthony Russo set the record straight about their new movie's runtime.
+---------
+
 # All 27 Episodes Of Bruce Campbell’s Fallout Predecessor Deserve To Be Revisited
 
 Classic TV, Masked Recs
