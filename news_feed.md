@@ -1,3 +1,377 @@
+# All 33 Episodes Of Netflix's 10/10 Thriller Are Great From Start To Finish
+
+TV, Masked Recs
+
+Sun, 27 Dec 2026 06:00:17 GMT
+
+https://screenrant.com/bloodline-netflix-thriller-great-start-to-finish/
+
+With a starry cast led by Kyle Chandler and Ben Mendelsohn, Netflix's incredible thriller turns a dark family saga into a pileup of secrets and lies.
+---------
+
+# Bloodborne Officially Returns May 2027 With New Merch
+
+Gaming, Bloodborne, PlayStation
+
+Sun, 27 Dec 2026 06:00:17 GMT
+
+https://screenrant.com/bloodborne-may-2027-old-hunters-edition/
+
+Bloodborne fans can rejoice, as the legendary game's Hunter is set to return in May 2027 with an unexpected new figma release.
+---------
+
+# A 10/10 PlayStation 2 JRPG Masterpiece Is Officially Getting A Remake February 2027
+
+Gaming, PlayStation
+
+Sun, 27 Dec 2026 05:30:18 GMT
+
+https://screenrant.com/playstation-10-rated-ps2-jrpg-masterpiece-remake/
+
+Persona 4 Revival launches in February 2027 with updated visuals, new editions, and Xbox Game Pass availability.
+---------
+
+# New PlayStation Hardware Releasing February 2027
+
+Gaming, PlayStation, PlayStation 5
+
+Sun, 27 Dec 2026 05:00:18 GMT
+
+https://screenrant.com/playstation-new-hardware-february-2027/
+
+A brand-new piece of PlayStation hardware is set to launch in February 2027, giving fans even more ways to play their favorite games.
+---------
+
+# 28 Years Later, Cowboy Bebop's Best Line Is Still The Greatest Anime Quote Of The 1990s
+
+Anime, Cowboy Bebop
+
+Sun, 27 Dec 2026 04:59:18 GMT
+
+https://screenrant.com/best-cowboy-bebop-quote-line-aging-fine-wine/
+
+Spike Spiegel's first truly great moment in Cowboy Bebop quickly set it apart from the rest of the '90s offerings and made it a legend.
+---------
+
+# 10 Objectively Bad Anime Fans Can’t Help But Love
+
+Anime
+
+Sun, 27 Dec 2026 04:48:15 GMT
+
+https://screenrant.com/objectively-bad-anime-fans-love/
+
+Flawed plots, wild twists, and questionable choices—so why are fans still obsessed with these anime? The answer may surprise you.
+---------
+
+# Netflix’s “Stephen King Meets Narnia” Series Delivers Peak Magical Worldbuilding
+
+Classic TV, Masked Recs
+
+Sun, 27 Dec 2026 04:46:11 GMT
+
+https://screenrant.com/netflix-locke-and-key-stephen-king-narnia-worldbuilding/
+
+Stephen King’s terror meets Narnia’s fantastical magic systems in one of Netflix’s greatest horror fantasy shows that delivers peak worldbuilding.
+---------
+
+# Netflix’s Dystopian 96% RT Thriller Is One Its Most Ambitious Adaptations
+
+Streaming TV, Masked Recs
+
+Sun, 27 Dec 2026 04:15:17 GMT
+
+https://screenrant.com/netflix-eternaut-ambitious-dystopian-adaptation/
+
+Netflix is the streaming home of many ambitious sci-fi shows, but one of its most ambitious adaptations from the genre is an epic dystopian thriller.
+---------
+
+# 30 Years Later, Batman's Best Redesign Of All Time Still Has No Equal
+
+Comics, Batman The Long Halloween, Batman, DC Comics
+
+Sun, 27 Dec 2026 04:03:26 GMT
+
+https://screenrant.com/batman-best-redesign-long-halloween/
+
+Batman has had many designs over the years, but his absolute best design premiered thirty years ago in a legendary story.
+---------
+
+# All 8 Episodes Of Disney+'s 10/10 Sci-Fi Series Are Perfect From Start To Finish
+
+Superheroes, Disney+
+
+Sun, 27 Dec 2026 04:00:18 GMT
+
+https://screenrant.com/visionquest-disney-plus-sci-fi-series-perfect-every-episode/
+
+Disney+ has had some success in the science-fiction genre, from Star Wars to Alien, but one 10/10 series is overly perfect in its entirety.
+---------
+
+# Werwulf Director Robert Eggers Hates the Terrifier Movies: 'I Want to Turn It Off'
+
+Movies, Terrifier, Werwulf
+
+Sun, 27 Dec 2026 04:57:10 GMT
+
+https://www.cbr.com/robert-eggers-werwulf-terrifier/
+
+Robert Eggers, who just released the shockingly violent Werwulf, admits he's no fan of the Terrifier franchise.
+---------
+
+# Top Comic Book Artists: #10-7
+
+Comics, CSBG, top 100 comic book writers and artists, Spider-Man
+
+Sun, 27 Dec 2026 04:55:32 GMT
+
+https://www.cbr.com/top-comic-book-artists-10-7-2022/
+
+We continue to count down your pick for the greatest comic book artists of all-time with #10-7!
+---------
+
+# 10 Masterpiece Anime Movies Better Than Akira, According to Letterboxd
+
+Anime
+
+Sun, 27 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/masterpiece-anime-movies-better-than-akira-letterboxd/
+
+Going by official Letterboxd scores, these masterpiece anime movies are all better than Akira.
+---------
+
+# DC's Green Lantern Rebirth Succeeds Where The Flash Stumbles
+
+Comics, DC Comics, Flash, Green Lantern
+
+Sun, 27 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/green-lantern-rebirth-success-flash-failure/
+
+Green Lantern: Rebirth did wonders for that franchise, but it didn't work in the long run for the Flash.
+---------
+
+# Disney's Upcoming Fantasy Cult Classic Remake Will Redeem the Original
+
+TV, Eragon, Disney+, Fantasy
+
+Sun, 27 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/disney-eragon-remake-redeem-the-original/
+
+Disney+ is remaking cult-classic fantasy film Eragon, and one of the streamer's recent projects proves it will be even better the second time around.
+---------
+
+# Long-Lost Pokémon Rival From Game Boy Advance Era Finally Arrives January 7
+
+Anime, Steam
+
+Sun, 27 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/pokemon-rival-game-boy-advance-navinosuke-demo/
+
+Kohachi Studio announces a long-awaited update for Navinosuke -- a scrapped Japanese mythology-inspired RPG that's being revived for modern players.
+---------
+
+# 10 Classic Game Boy Advance Games That Are 10/10 Masterpieces
+
+Games, Nintendo, Video Games, Pokemon
+
+Sun, 27 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/classic-game-boy-advance-games-1010-masterpieces/
+
+The Game Boy Advance is one of Nintendo's most underrated systems, producing a killer selection of 10/10 masterpieces that fans still adore.
+---------
+
+# Chainsaw Man Gives the PS5 a 1TB Upgrade With New $247 Release
+
+Anime, Chainsaw Man, PlayStation 5, merchandise
+
+Sun, 27 Dec 2026 04:00:11 GMT
+
+https://www.cbr.com/chainsaw-man-ps5-1tb-ssd-release/
+
+ADATA Technology has just released an amazing pair of products perfect for the PlayStation fan who loves storage and Chainsaw Man equally.
+---------
+
+# 5 Unplayable Dreamcast Games That Were Once Considered Masterpieces
+
+Games, Video Games, Resident Evil, Sonic the Hedgehog
+
+Sun, 27 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/unplayable-dreamcast-games-once-considered-masterpieces/
+
+These Dreamcast games were once considered Sega's potential saviors, but they're clearly not masterpieces today.
+---------
+
+# Warner Bros.' Brand-New Dark Fantasy Reboot Makes Lord of the Rings Look Small
+
+Movies, The Lord of the Rings, Attack on Titan
+
+Sun, 27 Dec 2026 03:40:11 GMT
+
+https://www.cbr.com/the-lord-of-the-rings-fantasy-replacement-attack-on-titan/
+
+The fantasy genre has another evil that does not sleep.
+---------
+
+# 27 Years Later, This Free Streaming 119-Minute Psychological Thriller Is Still a Masterclass
+
+Movie Features, Jeff Bridges, Tim Robbins, Arlington Road, Mark Pellington
+
+Sun, 27 Dec 2026 05:05:12 GMT
+
+https://collider.com/arlington-road-psychological-thriller-streaming-free-tubi-january-2027/
+
+The tense 1999 thriller Arlington Road, now streaming free on Tubi and YouTube, features outstanding performances from Jeff Bridges and Tim Robbins.
+---------
+
+# 9 Years Later, Ridley Scott’s Netflix Hit 'All the Money in the World' Is a Thriller Masterclass
+
+Movie Features, All the Money in the World, Anne Hathaway, Michelle Williams, Mark Wahlberg
+
+Sun, 27 Dec 2026 04:43:12 GMT
+
+https://collider.com/ridley-scott-all-the-money-in-the-world-netflix-hit-streaming-december-2026/
+
+The production of 2017 Ridley Scott thriller All the Money in the World was notable for scandal, but the finished product holds up.
+---------
+
+# 10 Highest-Rated Movies of 2026, According to Rotten Tomatoes
+
+Movie, Rotten Tomatoes, Project Hail Mary, Obsession, The Odyssey
+
+Sun, 27 Dec 2026 04:39:12 GMT
+
+https://collider.com/2026-highest-rated-movies-rotten-tomatoes/
+
+The Odyssey, Obsession, Spider-Man: Brand New Day, You Can See Everything, and more are the highest-rated 2026 movies on Rotten Tomatoes.
+---------
+
+# Netflix Has 3 Elite Psychological Thriller Series You Need To Watch
+
+TV, Netflix, Ozark, Mindhunter, Lord of the Flies
+
+Sun, 27 Dec 2026 04:12:12 GMT
+
+https://collider.com/netflix-psychological-thriller-shows-to-watch/
+
+These Netflix psychological thrillers explore the darker side of human nature with gripping storytelling, from Mindhunter to Lord of the Flies.
+---------
+
+# Denzel Washington’s 138-Minute Psychological Thriller Still Delivers a Masterclass in Tension
+
+Movie Features, Flight, Denzel Washington, Robert Zemeckis, Thriller
+
+Sun, 27 Dec 2026 04:03:12 GMT
+
+https://collider.com/denzel-washington-flight-thriller-streaming-paramount-plus-december-2026/
+
+Oscar winner Denzel Washington delivers a rare vulnerable performance in the tense 2012 thriller/drama Flight.
+---------
+
+# Disney+’s 2-Part Star Wars Series Officially Returns in 2027 After a 3-Year Wait
+
+TV News, Ahsoka, Star Wars, Dave Filoni, Rosario Dawson
+
+Sun, 27 Dec 2026 03:30:12 GMT
+
+https://collider.com/ahsoka-season-2-disney-plus-premiere-date/
+
+After over three years, Star Wars: Ahsoka is finally back for season 2. Read on for more.
+---------
+
+# Spider-Man Officially Returns to Disney+ in January 2027
+
+TV News, Your Friendly Neighborhood Spider-Man, Spider-Man, Marvel
+
+Sun, 27 Dec 2026 03:01:12 GMT
+
+https://collider.com/your-friendly-neighborhood-spider-man-season-2-disney-plus-release-date/
+
+Marvel’s Your Friendly Neighborhood Spider-Man Season 2 premieres January 13, 2027, on Disney+, with Gwen Stacy and an alien symbiote.
+---------
+
+# ‘Broadchurch’ Meets ‘The Exorcist’ in This Forgotten 3-Part BritBox Thriller
+
+TV Features, Britbox, Midwinter of the Spirit, Series, Thriller
+
+Sun, 27 Dec 2026 02:37:12 GMT
+
+https://collider.com/midwinter-of-the-spirit-british-horror-thriller-britbox/
+
+Discover Midwinter of the Spirit, the forgotten three-part British horror-thriller starring Anna Maxwell Martin that blend crime and the supernatural.
+---------
+
+# 7 Shows Like ‘Stranger Things,’ but Better
+
+TV, Stranger Things, The Boroughs, Paper Girls, The Midnight Club
+
+Sun, 27 Dec 2026 02:33:12 GMT
+
+https://collider.com/shows-like-stranger-things-but-better/
+
+Twin Peaks, Dark, Dead Boy Detectives, It: Welcome to Derry, and more make up our list of shows that are even better than Stranger Things.
+---------
+
+# Netflix's 'Squid Game' Spin-Off Officially Arrives in January
+
+TV News, Netflix, Squid Game, Squid Game: The Challenge, Reality
+
+Sun, 27 Dec 2026 02:30:12 GMT
+
+https://collider.com/squid-game-the-vip-challenge-netflix-premiere-date-january-2027/
+
+Netflix has set late January as the premiere date for its Squid Game spin-off series. Get more details here.
+---------
+
+# All 8 Harry Potter Films, Ranked by How Much Book Each One Cuts
+
+Movie Lists, Harry Potter, Fantasy, Harry Potter and the Sorcerer's Stone, Harry Potter and the Chamber of Secrets, Harry Potter and the Prisoner of Azkaban, Harry Potter and the Goblet of Fire, Harry Potter and the Order of the Phoenix, Harry Potter and the Half-Blood Prince, Harry Potter and the Deathly Hallows - Part 1, Harry Potter and the Deathly Hallows - Part 2
+
+Sun, 27 Dec 2026 03:01:16 GMT
+
+https://movieweb.com/harry-potter-films-ranked-book-cuts/
+
+There's a lot of 'Harry Potter' lore that didn't make it into the movies.
+---------
+
+# 10 Spoiler Questions Answered By 'Avengers Doomsday' Directors
+
+Movie Lists, Avengers: Doomsday, Marvel Cinematic Universe, Action, Superhero
+
+Sun, 27 Dec 2026 01:30:16 GMT
+
+https://movieweb.com/avengers-doomsday-directors-explain-spoilers/
+
+The Russo brothers have shed light on some of Doomsday's biggest mysteries.
+---------
+
+# 'Terminator Meets Die Hard' 92-Minute Action Thriller Flop Officially Shoots Up Streaming Charts
+
+Movie News, Onslaught, Terminator, Die Hard, HBO Max, Hot on Streaming
+
+Sun, 27 Dec 2026 00:31:16 GMT
+
+https://movieweb.com/onslaught-hbo-max-december-2026/
+
+The action thriller bombed spectacularly in theaters. Now, it's fighting its way up the streaming charts.
+---------
+
+# Tom Hanks' 20-Part WWII Series Is One of Amazon's Biggest Streaming Hits of the Year
+
+TV News, Tom Hanks, War, Documentary, Hot on Streaming, World War II with Tom Hanks
+
+Sun, 27 Dec 2026 00:31:16 GMT
+
+https://movieweb.com/world-war-ii-tom-hanks-stream-hit-2026-amazon/
+
+Along with World War II classics like 'Saving Private Ryan,' this one is a must-see.
+---------
+
 # Vince Vaughn Gives 1 Condition For Dodgeball 2, Three Years After Development Was Announced
 
 Movies, Vince Vaughn, Dodgeball: A True Underdog Story
