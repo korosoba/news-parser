@@ -1,3 +1,366 @@
+# PlayStation Plus Extra's Free 66-Hour Open-World Zombie Game Is An Underrated Gem
+
+Gaming, PlayStation Plus
+
+Mon, 28 Dec 2026 10:30:18 GMT
+
+https://screenrant.com/playstation-plus-extra-free-66-hour-open-world-hidden-gem/
+
+A free zombie game with a huge open-world to explore, as long as you're a PlayStation Plus Extra subscriber.
+---------
+
+# GTA 6's Latest Update Quietly Added A Much-Requested Feature
+
+Gaming, Grand Theft Auto 6
+
+Mon, 28 Dec 2026 10:25:14 GMT
+
+https://screenrant.com/gta-6-latest-update-hidden-feature/
+
+Rockstar appears to have quietly addressed one of GTA 6's most common complaints, but players won't find the change in their menus just yet.
+---------
+
+# Steam Gamers Can Play 6 New Free Games Now (December 28)
+
+Gaming, Steam
+
+Mon, 28 Dec 2026 10:00:18 GMT
+
+https://screenrant.com/steam-6-free-games-december-28-2026/
+
+Explore six new free Steam games, including a city builder, VR social game, dungeon crawler, and space MMORPG.
+---------
+
+# We're 5 Months Away From Star Wars' New Era That Could Change The Franchise Forever
+
+Movies, Star Wars, Star Wars: Starfighter
+
+Mon, 28 Dec 2026 09:00:17 GMT
+
+https://screenrant.com/star-wars-starfighter-movie-release-2027-new-era-change-franchise/
+
+Star Wars movies & shows have struggle in recent years, and the release of Ryan Gosling's Star Wars: Starfighter in 2027 will make or break the saga.
+---------
+
+# Harry Potter Meets Stardew Valley In Free New Cozy Life Sim On Steam
+
+Gaming, Harry Potter, Steam, Stardew Valley, PC
+
+Mon, 28 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/harry-potter-stardew-valley-cauldron-chaos-free-steam/
+
+This new cozy life sim is available on Steam entirely for free and is perfect if you're in the Harry Potter spirit and love Stardew.
+---------
+
+# Paramount’s 17-Episode Sci-Fi Flop Is One Of Streaming’s Best Video Game Adaptations
+
+Classic TV, Paramount Plus
+
+Mon, 28 Dec 2026 08:00:18 GMT
+
+https://screenrant.com/halo-tv-show-flop-best-video-game-adaptation/
+
+Paramount+'s 17-episode adaptation of the Halo video game was an expensive experiment that failed to capture audiences, despite the show's quality.
+---------
+
+# PlayStation, Nintendo Switch Game Officially Going Offline Forever On December 31
+
+Gaming, PlayStation 5, PlayStation, Nintendo Switch, Nintendo Switch 2, PC
+
+Mon, 28 Dec 2026 07:30:18 GMT
+
+https://screenrant.com/playstation-nintendo-switch-game-shutdown-december-31/
+
+The developers behind one of the most ambitious video game reboots of a beloved 90s-era franchise to date are officially pulling the plug.
+---------
+
+# Groundbreaking 134-Episode Fantasy Series Has One Of TV’s Best Action Heroes
+
+Classic TV, Masked Recs
+
+Mon, 28 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/xena-warrior-princess-tv-show-best-action-hero/
+
+Fantasy and action go hand in hand. No classic television series proves that better than Xena: Warrior Princess, starring the iconic Lucy Lawless.
+---------
+
+# A Nintendo Switch Game Is Being Delisted December 31
+
+Gaming, Nintendo Switch
+
+Mon, 28 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/nintendo-switch-game-delisted-december-31/
+
+In the all-digital age, the threat of a game's removal from stores is ever-present, and another game is about to bite the dust.
+---------
+
+# 10 Years Later, The Greatest Acting Streak In TV History Still Hasn’t Been Beaten
+
+TV, Masked Recs
+
+Mon, 28 Dec 2026 07:00:18 GMT
+
+https://screenrant.com/michael-kenneth-williams-the-wire-boadwalk-empire-the-night-of-best-tv-acting-run/
+
+One iconic superstar redefined crime drama with three consecutive HBO roles in three classic series, stealing scenes in shows that reshaped the genre.
+---------
+
+# Gremlins' Biggest Plot Hole Finally Explained in Unearthed Deleted Scene 42 Years Later
+
+Movies, Gremlins
+
+Mon, 28 Dec 2026 04:58:16 GMT
+
+https://www.cbr.com/gremlins-deleted-scene-plot-hole/
+
+There was a simple explanation all along, but it was left on the cutting room floor.
+---------
+
+# Top Comic Book Writers: #10-7
+
+Comics, Avengers, CSBG, top 100 comic book writers and artists
+
+Mon, 28 Dec 2026 04:53:43 GMT
+
+https://www.cbr.com/top-comic-book-writers-10-7-2026/
+
+We continue to count down your picks for the greatest comic book writers of all-time with #10-7!
+---------
+
+# 5 Unwatchable 2000s Anime Series That Were Once Considered Masterpieces
+
+Anime
+
+Mon, 28 Dec 2026 04:45:11 GMT
+
+https://www.cbr.com/unwatchable-2000s-anime-considered-masterpieces-list/
+
+Anime like Elfen Lied used to be hugely popular but have aged like milk.
+---------
+
+# 17 Years Ago, HBO Quietly Delivered the Most Accurate War Miniseries Ever
+
+TV, hbo, War, Generation Kill
+
+Mon, 28 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/hbo-generation-kill-most-accurate-war-miniseries-ever/
+
+It's often hard to make a war epic both accurate and cinematic, but the Generation Kill miniseries managed to balance those two elements perfectly.
+---------
+
+# 10 Reasons Why Kyle Rayner Is The Best Green Lantern
+
+Comics, DC Comics, Green Lantern, kyle rayner
+
+Mon, 28 Dec 2026 04:30:11 GMT
+
+https://www.cbr.com/kyle-rayner-best-green-lantern/
+
+Kyle Rayner wasn't just the 1990s' Green Lantern, but perhaps the best Green Lantern in DC Comics canon.
+---------
+
+# 10 Most Unplayable '80s Arcade Games, Ranked
+
+Games, Arcade Games
+
+Mon, 28 Dec 2026 04:15:11 GMT
+
+https://www.cbr.com/most-unplayable-80s-arcade-games-ranked-list/
+
+Arcade games like Hard Drivin' haven't aged well and are almost unplayable by modern standards.
+---------
+
+# My Hero Academia Issues Official Apology After AI Backlash
+
+Anime, My Hero Academia, Artificial Intelligence
+
+Mon, 28 Dec 2026 04:00:11 GMT
+
+https://www.cbr.com/my-hero-academia-ai-backlash-apology/
+
+Staff members used generative AI to alter official My Hero Academia artwork for its upcoming exhibition.
+---------
+
+# Billie Lourd Shares Emotional Tribute to Mother Carrie Fisher 10 Years After Her Death
+
+Movies, Carrie Fisher, Star Wars
+
+Mon, 28 Dec 2026 03:58:54 GMT
+
+https://www.cbr.com/star-wars-carrie-fisher-billie-lourd-10-years-later/
+
+Billie Lourd says "there is no time limit on grief," sharing how she still keeps the spirit of her mother alive.
+---------
+
+# 5 Open-World RPGs With Virtually Perfect Combat
+
+Games, Role Playing Game, open world
+
+Mon, 28 Dec 2026 03:45:11 GMT
+
+https://www.cbr.com/open-world-rpgs-virtually-perfect-combat-list/
+
+Open-world games like Elden Ring are exceptional because of their combat.
+---------
+
+# 40 Years Later, Optimus Prime's Best Transformers Line Is the Greatest Quote in Sci-Fi History
+
+Anime, Transformers
+
+Mon, 28 Dec 2026 03:30:11 GMT
+
+https://www.cbr.com/transformers-optimus-prime-best-quote/
+
+Transformers celebrated its 40th anniversary in 2026, but its greatest Optimus Prime quote is still timeless.
+---------
+
+# Chris Pratt’s ‘Karate Kid’ Replacement Officially Hits 30-Day Streaming Streak
+
+Movie News, Chris Pratt, Way of the Warrior Kid, Apple TV, Karate Kid
+
+Mon, 28 Dec 2026 10:30:12 GMT
+
+https://collider.com/chris-pratt-way-of-warrior-kid-apple-tv-streaming-success-december-2026/
+
+Chris Pratt remains a major draw on streaming, as shown by his critically panned new movie, Way of the Warrior Kid.
+---------
+
+# The 10 Greatest Detective Book Series of All Time, Ranked
+
+TV, Books, Mystery, Agatha Christie, Sherlock Holmes
+
+Mon, 28 Dec 2026 10:12:12 GMT
+
+https://collider.com/best-detective-book-series-all-time-ranked/
+
+The best detective book series keep readers coming back for the sleuths as much as the mysteries, from Harry Bosch to Sherlock Holmes.
+---------
+
+# HBO’s ‘Westworld’ Is Still a Streaming Hit Despite Being Removed From the Streamer
+
+TV News, Westworld, Jonathan Nolan, Sci-Fi, HBO
+
+Mon, 28 Dec 2026 10:00:12 GMT
+
+https://collider.com/hbo-westworl-streaming-success-itunes-december-2026/
+
+HBO's Westworld is climbing the streaming charts four years after being officially removed from HBO Max. Find out more.
+---------
+
+# ‘Obsession’ Meets ‘Nightmare on Elm Street’ in Forgotten Gothic Thriller ' I, Madman'
+
+Movie Features, I, Madman, A Nightmare on Elm Street, Obsession, Curry Barker
+
+Mon, 28 Dec 2026 05:14:12 GMT
+
+https://collider.com/i-madman-obsession-streaming-free-tubi-december-2026/
+
+The forgotten 1986 gothic thriller I, Madman, now streaming on Tubi, evokes A Nightmare on Elm Street and Obsession, and deserves to be revisited.
+---------
+
+# This Often-Ignored Scene in 'Alice in Wonderland' Is the Perfect Mix of Mundane and Strange
+
+Books and Comics, Books, Fantasy, Alice in Wonderland
+
+Mon, 28 Dec 2026 05:05:12 GMT
+
+https://collider.com/alice-in-wonderland-book-puppy-scene/
+
+The most out-of-place scene in Alice in Wonderland concerns not talking animals or other nonsense, but a perfectly normal game of chase with a puppy.
+---------
+
+# 7 Years Later, Pierce Brosnan's Gritty Western Series Is 'Yellowstone's Best Replacement
+
+TV Features, The Son, Western, AMC, Pierce Brosnan
+
+Mon, 28 Dec 2026 05:00:12 GMT
+
+https://collider.com/the-son-western-amc-pierce-brosnan-yellowstone-replacement/
+
+Pierce Brosnan's gritty Western series The Son is a must-watch for fans of Taylor Sheridan's Yellowstone.
+---------
+
+# Before ‘Deadwood,’ This Epic Western Was the Greatest and Now It’s Streaming for Free
+
+TV Features, Deadwood, Lonesome Dove, Tubi, Pluto TV
+
+Mon, 28 Dec 2026 04:49:12 GMT
+
+https://collider.com/greatest-western-before-deadwood-lonesome-dove-streaming-free/
+
+Stream all four parts of Lonesome Dove, the classic Western starring Robert Duvall and Tommy Lee Jones, free in the U.S. on Pluto TV, Plex, and Tubi.
+---------
+
+# The 7 Most Important Movies in Thriller History
+
+Movie, Thriller, M, Psycho, Chinatown
+
+Mon, 28 Dec 2026 04:48:12 GMT
+
+https://collider.com/most-important-movies-thriller-history/
+
+From legendary classics like Psycho to modern masterpieces like Parasite, these thriller movies are the most important in the genre's long history.
+---------
+
+# 6 Books To Read if You Love 'The Gilded Age'
+
+Books and Comics, The Gilded Age, Belgravia, The Age of Innocence
+
+Mon, 28 Dec 2026 04:22:12 GMT
+
+https://collider.com/books-like-the-gilded-age-hbo/
+
+While you wait for The Gilded Age Season 5, be sure to check out books like Julian Fellowes’ Belgravia and Edith Wharton’s The Age of Innocence.
+---------
+
+# 21 Years Ago, Anne Hathaway’s Very R-Rated Thriller Officially Transformed Her Career
+
+Movie Features, Anne Hathaway, The Princess Diaries, Drama, Havoc
+
+Mon, 28 Dec 2026 04:19:12 GMT
+
+https://collider.com/anne-hathaway-crime-thriller-havoc-streaming-december-2026/
+
+Anne Hathaway followed the second Princess Diaries with the controversial crime drama Havoc, which showed her in a very different light.
+---------
+
+# Robert Eggers Officially Addresses Live-Action 'Berserk' Movie After Push to Adapt the R-Rated Fantasy Epic
+
+Movie News, Robert Eggers, Berserk, Horror
+
+Mon, 28 Dec 2026 08:42:24 GMT
+
+https://movieweb.com/robert-eggers-addresses-berserk-movie/
+
+The question of whether Eggers knew about the dark fantasy anime was put directly to him in a podcast.
+---------
+
+# ‘Bridgerton’ Season 5 Unveils First Look as Netflix Confirms Major Release Change
+
+TV News, Bridgerton, Netflix, Drama
+
+Mon, 28 Dec 2026 05:39:03 GMT
+
+https://movieweb.com/bridgerton-season-5-first-look/
+
+The Shondaland series is returning to a format many fans will appreciate.
+---------
+
+# The 12 Best MCU Movie Villains, Ranked
+
+Movie Lists, Marvel Cinematic Universe, Superhero, Avengers: Infinity War, Avengers: Endgame, The Avengers, Black Panther, Spider-Man, Deadpool & Wolverine
+
+Mon, 28 Dec 2026 03:30:16 GMT
+
+https://movieweb.com/mcu-best-villains/
+
+The MCU has some of the best antagonists to grace the big screen.
+---------
+
 # Harry Potter’s New Sorting Hat Finally Solves A 29-Year-Old Hermione Mystery
 
 Streaming TV, Harry Potter
