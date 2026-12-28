@@ -1,3 +1,399 @@
+# Harry Potter’s New Sorting Hat Finally Solves A 29-Year-Old Hermione Mystery
+
+Streaming TV, Harry Potter
+
+Mon, 28 Dec 2026 02:30:18 GMT
+
+https://screenrant.com/hbo-harry-potter-sorting-hat-hermione-ravenclaw/
+
+HBO's Harry Potter is already diving deeper into the story, using the Sorting Hat to reveal a truth about Hermione's future book arc.
+---------
+
+# Diablo Is Going Tabletop In Diablo: Unbound
+
+Gaming, Diablo, tabletop games
+
+Mon, 28 Dec 2026 02:30:18 GMT
+
+https://screenrant.com/diablo-unbound-switching-genres/
+
+Diablo: Unbound is an incredibly ambitious project, which seeks to bring the nuance and complexity of the Diablo series to tabletop.
+---------
+
+# Jumanji Star Reveals The Unexpected Moment That Made Filming The Sequel So Special
+
+Movies, Jumanji: Open World
+
+Mon, 28 Dec 2026 02:23:19 GMT
+
+https://screenrant.com/jumanji-open-world-karen-gillan-special-moment-filming/
+
+Jumanji: Open World star revealed one of the best moments she had on set while filming the final installment of the hit film trilogy.
+---------
+
+# Wanda Maximoff’s Scarlet Witch Suits Up With A New Costume Design In Avengers: Secret Wars Art
+
+Superheroes, Avengers: Secret Wars, Avengers: Doomsday, Marvel Cinematic Universe
+
+Mon, 28 Dec 2026 02:09:48 GMT
+
+https://screenrant.com/avengers-secret-wars-scarlet-witch-battleworld-design-mcu-art/
+
+Elizabeth Olsen's Scarlet Witch sports a God Emperor Doom-inspired costume redesign in a stunning new Avengers: Secret Wars fan poster.
+---------
+
+# This 2010s R-Rated Superhero Series Is So Good, Even Its Weakest Season Beats Most Marvel Shows
+
+Classic TV, Masked Recs
+
+Mon, 28 Dec 2026 02:01:17 GMT
+
+https://screenrant.com/misfits-worst-season-still-better-marvel/
+
+The Boys might be better known for R-rated superhero adventures, but this show hit the same beats a decade earlier, and was far ahead of its time.
+---------
+
+# Lord Of The Rings: Return Of The King New Card Game Adaptation Officially Arrives February 2027
+
+Gaming, The Lord of the Rings, tabletop games
+
+Mon, 28 Dec 2026 02:01:17 GMT
+
+https://screenrant.com/lord-of-the-rings-return-king-new-game-adaptation-february-2027/
+
+While many see The Lord Of The Rings: The Return of the King as the best in the trilogy, another gaming adaptation is coming very soon.
+---------
+
+# 5 Best New Prime Video Series To Binge-Watch This Week (Dec 28–Jan 1)
+
+Streaming TV, Prime Video, What to Watch on Prime Video
+
+Mon, 28 Dec 2026 01:45:18 GMT
+
+https://screenrant.com/best-new-prime-video-series-binge-watch-week-dec-28-jan-1-2027/
+
+The 5 best Prime Video series this week, December 28, 2026–January 1, 2027, are Peacemaker, Beast Games, The 100, One Night in Idaho & Winning Time.
+---------
+
+# All 10 The Rings Of Power Characters Who Also Appear In LOTR
+
+Streaming TV, The Lord of the Rings: The Rings of Power, The Lord of the Rings
+
+Mon, 28 Dec 2026 01:15:17 GMT
+
+https://screenrant.com/the-rings-of-power-characters-also-in-lotr/
+
+Immortality and a condensed timeline mean that Prime Video's Rings of Power and Peter Jackson's Lord of the Rings actually get some overlap.
+---------
+
+# Robert Eggers’ Werwulf Slammed By Terrifier Star After Brutal Franchise Criticism
+
+Movies, Werwulf
+
+Mon, 28 Dec 2026 01:14:16 GMT
+
+https://screenrant.com/terrifier-robert-eggers-criticism-david-howard-thornton-werwulf-response/
+
+The star behind Art the Clown from the Terrifier franchise slams Robert Eggers' Werwulf after the the director criticized the slasher films.
+---------
+
+# PlayStation Giving Away End-Of-Year Freebie, No PS Plus Required
+
+Gaming, PlayStation, PlayStation Plus
+
+Mon, 28 Dec 2026 01:01:17 GMT
+
+https://screenrant.com/playstation-plus-wrapped-2026-free-avatar-download/
+
+PlayStation users, even those without PS Plus, can get an end-of-year bonus with absolutely no strings attached for free.
+---------
+
+# Alan Ritchson's New 113-Minute Prime Video Movie Keeps Dominating the Charts
+
+Movies, The Man with the Bag
+
+Mon, 28 Dec 2026 02:30:12 GMT
+
+https://www.cbr.com/alan-ritchson-the-man-with-the-bag-december-nielsen-charts/
+
+Alan Ritchson is a major draw on Prime Video.
+---------
+
+# 5 Classic Studio Ghibli Movies That Are Even Better as an Adult
+
+Anime, Studio Ghibli
+
+Mon, 28 Dec 2026 02:25:11 GMT
+
+https://www.cbr.com/classic-studio-ghibli-movies-hit-harder-as-adults/
+
+While Studio Ghibli movies have always captivated children, these classic Ghibli films hit even harder as adults.
+---------
+
+# Steven Spielberg & Harrison Ford's Iconic Adventure Trilogy Is Coming to HBO Max
+
+Movies, Indiana Jones, HBO Max, Raiders of the Lost Ark
+
+Mon, 28 Dec 2026 02:00:11 GMT
+
+https://www.cbr.com/indiana-jones-trilogy-coming-to-hbo-max/
+
+This beloved movie franchise is coming to HBO Max in the new year.
+---------
+
+# 8 Western Movies That Make Yellowstone Feel Small
+
+Movies, Western, Yellowstone, The Good, the Bad and the Ugly
+
+Mon, 28 Dec 2026 02:00:11 GMT
+
+https://www.cbr.com/best-western-movies-that-make-yellowstone-feel-small-list/
+
+Yellowstone might be the king of neo-Western TV drama, but some movies make the story of the Dutton ranch feel small.
+---------
+
+# 5 Masterpiece Isekai Anime Without a Single Flaw
+
+Anime, Isekai
+
+Mon, 28 Dec 2026 01:45:11 GMT
+
+https://www.cbr.com/flawless-isekai-anime-masterpieces-list/
+
+The isekai anime genre is crowded with ill-balanced plotlines, and only a few gems have delivered flawless performances.
+---------
+
+# 24 Common Magical Items Your D&D Party Will Thank You For
+
+Games, Dungeons and Dragons
+
+Mon, 28 Dec 2026 01:30:12 GMT
+
+https://www.cbr.com/dnd-best-common-magical-items/
+
+Happening upon magical items in Dungeons & Dragons is half the fun for adventuring parties, and these common magic items are a perfect reward.
+---------
+
+# Chris Evans' 'Cheesy' Adventure Movie Emerges as a Streaming Classic Hit After Flopping Hard
+
+Movies, Red One, Christmas, Prime Video
+
+Mon, 28 Dec 2026 01:30:11 GMT
+
+https://www.cbr.com/red-one-christmas-action-comedy-prime-video-success-december-2026/
+
+Chris Evan's 2-year-old action-comedy Red One is one of the most-watched movies on streaming after flopping in theaters.
+---------
+
+# 10 Greatest Horror Authors of All Time, Ranked
+
+Books, books, Horror
+
+Mon, 28 Dec 2026 01:30:11 GMT
+
+https://www.cbr.com/best-horror-authors-ranked-list/
+
+Terrifying readers for generations, the greatest horror writers - both alive and dead - ensure their stories will send shivers up your spine
+---------
+
+# 7 Strongest Autobots Who Could Have Become a Prime, Ranked
+
+Anime, Transformers, Innovation
+
+Mon, 28 Dec 2026 01:15:11 GMT
+
+https://www.cbr.com/strongest-autobots-who-could-have-become-a-prime-ranked/
+
+The strongest Autobot contenders turn personal power into hope for every soldier, and some of them had the capacity to become a Prime.
+---------
+
+# Netflix's New 103-Minute Comedy Is a Streaming Hit After Mixed Reviews
+
+Movies, Bad Day, Netflix, Comedy
+
+Mon, 28 Dec 2026 01:00:11 GMT
+
+https://www.cbr.com/netflix-bad-day-comedy-streaming-hit-after-mixed-reviews/
+
+Reviews are mixed about it, but the fact is this lighthearted Netflix comedy is dominating streaming for a reason.
+---------
+
+# 7 Classic Books Everyone Should Read at Least Once
+
+Books and Comics, Classics, Dracula, Frankenstein, Pride and Prejudice
+
+Mon, 28 Dec 2026 02:32:12 GMT
+
+https://collider.com/classic-books-must-read-once/
+
+To Kill a Mockingbird, Pride and Prejudice, Dracula, Frankenstein, and more make up our list of classic books everyone should read at least once.
+---------
+
+# Sydney Sweeney's 104-Minute Ridley Scott Thriller Is One of Apple TV’s Biggest Movies
+
+Movie News, Echo Valley, Ridley Scott, Sydney Sweeney, Apple TV
+
+Mon, 28 Dec 2026 02:30:12 GMT
+
+https://collider.com/ridley-scott-sydney-sweeney-echo-valley-apple-tv-streaming-success-2026/
+
+Ridley Scott's 104-minute Sydney Sweeney thriller is officially one of the biggest movies of the year on Apple TV.
+---------
+
+# The 10 Best Standalone Fantasy Books of All Time, Ranked
+
+TV, Books, Good Omens, The Princess Bride, Fantasy
+
+Mon, 28 Dec 2026 02:22:12 GMT
+
+https://collider.com/best-standalone-fantasy-books-all-time-ranked/
+
+The best standalone fantasy novels prove that a single book can contain an extraordinary magical adventure, from Good Omens to The Princess Bride.
+---------
+
+# Peter Jackson’s (Very) Scary Monster Movie Leaves Netflix Ahead of Lord of the Rings Spin-Off
+
+Movie News, King Kong, Peter Jackson, Netflix
+
+Mon, 28 Dec 2026 02:01:12 GMT
+
+https://collider.com/peter-jackson-king-kong-leaving-netflix-january-2027/
+
+Peter Jackson’s King Kong is leaving Netflix in the U.S. on January 1, 2027. December 31 is the last scheduled day to watch.
+---------
+
+# The Best Video Game Movie Ever Made Is a Streaming Smash Hit
+
+Movie News, Resident Evil, Austin Abrams, Zach Cregger, Horror
+
+Mon, 28 Dec 2026 01:45:12 GMT
+
+https://collider.com/resident-evil-itunes-streaming-success-december-2026/
+
+The best-reviewed video game adaptation of all time, Resident Evil, has hit a 50-day streak on streaming following a blockbuster box-office run.
+---------
+
+# 7 Elite Thriller Series To Binge Right Now
+
+TV, Thriller, Breaking Bad, Mindhunter, Money Heist
+
+Mon, 28 Dec 2026 01:41:12 GMT
+
+https://collider.com/elite-thriller-shows-binge/
+
+Breaking Bad, Mindhunter, Money Heist, Peaky Blinders, and more make up our list of the best thriller shows to binge right now.
+---------
+
+# Grand Theft Auto Officially Pays Tribute to Bruce Willis’ ‘Die Hard’
+
+Gaming News, Grand Theft Auto, Grand Theft Auto 5, Rockstar Games, Die Hard
+
+Mon, 28 Dec 2026 01:30:12 GMT
+
+https://collider.com/gta-online-die-hard-weazel-plaza-shootout-christmas/
+
+GTA Online’s holiday event brings back the Die Hard-inspired Weazel Plaza Shootout through January 6.
+---------
+
+# Michael Scott’s Cringiest Moment on 'The Office' Is Basically Unwatchable Today
+
+TV Features, Steve Carell, The Office, Sitcom, NBC
+
+Mon, 28 Dec 2026 01:20:12 GMT
+
+https://collider.com/the-office-michael-scott-prison-mike-scene-unwatchable/
+
+The cringey brilliance of Michael Scott's Prison Mike persona in The Office is a scene that highlights his ignorance and is one we can't forget.
+---------
+
+# Quentin Tarantino’s ‘Once Upon a Time in Hollywood’ Sequel Is a No. 1 Streaming Hit
+
+Movie News, The Further Mis-Adventures of Cliff Booth, Quentin Tarantino, David Fincher, Brad Pitt
+
+Mon, 28 Dec 2026 01:15:12 GMT
+
+https://collider.com/quentin-tarantino-further-mis-adventures-of-cliff-booth-netflix-streaming-success-december-2026/
+
+The Further Mis-Adventures of Cliff Booth, written by Quentin Tarantino and directed by David Fincher, is officially a Netflix streaming sensation.
+---------
+
+# 7 Netflix Westerns That Are 10/10 Masterpieces
+
+Movie, Wind River, The Power of the Dog, The Ballad of Buster Scruggs, El Camino: A Breaking Bad Movie
+
+Mon, 28 Dec 2026 01:09:11 GMT
+
+https://collider.com/netflix-westerns-that-are-perfect/
+
+Seven Netflix westerns ranked, from The Power of the Dog and The Ballad of Buster Scruggs to Old Henry and Wind River. Find the best western to stream
+---------
+
+# Brad Pitt's New 101-Minute Action Thriller Hit Officially Becomes the No. 1 Movie After Streaming Debut
+
+Movie News, Heart of the Beast, Action, Thriller, Paramount Plus, Hot on Streaming
+
+Mon, 28 Dec 2026 02:30:16 GMT
+
+https://movieweb.com/heart-of-the-beast-paramount-december-2026/
+
+Brad Pitt's latest action thriller has wasted no time climbing the streaming charts.
+---------
+
+# Sam Worthington & Jim Caviezel's New Historical Epic Faces Box Office Setback as It Exits 1,500+ Theaters
+
+Movie News, Zero A.D.: The Birth of Christ, Fantasy, Adventure, Box Office Milestones
+
+Mon, 28 Dec 2026 01:30:16 GMT
+
+https://movieweb.com/zero-ad-box-office-update-december-2026/
+
+Its Christmas box office run has taken a sharp turn.
+---------
+
+# The 10 Most Influential Martial Arts Stars of the 21st Century
+
+Movie Lists, Martial Arts, Action, 2000s, 2010s, 2020s
+
+Mon, 28 Dec 2026 01:01:16 GMT
+
+https://movieweb.com/influential-martial-arts-stars-21st-century/
+
+From icons that shaped the genre to new faces that redefined action, these influential martial arts stars pushed the envelope.
+---------
+
+# Jason Statham's 95-Minute "John Wick Meets Die Hard" Action Thriller Flop Is Officially a Streaming Hit
+
+Movie News, Mutiny, Jason Statham, Action, Thriller, Die Hard, John Wick, Hot on Streaming
+
+Mon, 28 Dec 2026 00:30:16 GMT
+
+https://movieweb.com/mutiny-jason-statham-action-thriller-streaming-hit-2026/
+
+After leaking and bombing, The Stath's latest action movie finds streaming redemption.
+---------
+
+# Yellowstone: 10 John Dutton Quotes That Live Rent-Free In Our Heads
+
+TV Lists, Yellowstone, Western
+
+Mon, 28 Dec 2026 00:01:16 GMT
+
+https://movieweb.com/yellowstone-john-dutton-best-quotes/
+
+From bits of advice to philosophical musings, Kevin Costner's John Dutton dished out several iconic lines across the five seasons of Yellowstone.
+---------
+
+# Apple TV’s Historical Drama With 83% on Rotten Tomatoes Is Perfect from Start to Finish
+
+Features, Lessons In Chemistry, Apple TV, Drama
+
+Sun, 27 Dec 2026 23:00:16 GMT
+
+https://movieweb.com/lessons-in-chemistry-streaming-recommendation/
+
+Among Apple TV's notable historical drama shows is one that celebrates women's empowerment, condemns racism, and encourages entrepreneurship.
+---------
+
 # Clint Eastwood's 10 Greatest Quotes From Rawhide
 
 Classic TV, Clint Eastwood
