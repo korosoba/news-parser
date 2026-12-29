@@ -1,3 +1,432 @@
+# Casting Disney's Live-Action Casper Series: All 8 Main Roles
+
+Streaming TV, Casper
+
+Tue, 29 Dec 2026 03:30:21 GMT
+
+https://screenrant.com/casper-disney-live-action-series-casting-actor-predictions/
+
+Disney's upcoming live-action Casper TV series is set to have "a dark edge," requiring an exciting mix of actors who can fit with this new tone.
+---------
+
+# 10 Most Bizarre Marvel Superhero Teams Fans Won't Believe Actually Exist
+
+Comics, Marvel
+
+Tue, 29 Dec 2026 03:30:21 GMT
+
+https://screenrant.com/most-bizarre-marvel-superhero-team-ups/
+
+From a teenage Franklin Richards' task force to motorcycle-racing crime-fighters, these offbeat lineups maintain Marvel's bizarre heroscape
+---------
+
+# Avengers: Doomsday’s Missing Stark Actor Reacts To Cliffhanger Ending
+
+Movies, Marvel Cinematic Universe, Avengers: Doomsday
+
+Tue, 29 Dec 2026 03:23:49 GMT
+
+https://screenrant.com/avengers-doomsday-tony-stark-ending-lexi-rabe-reaction/
+
+An actor who plays one of Tony Stark's family members in the Marvel Cinematic Universe has reacted to Avengers: Doomsday's cliffhanger ending.
+---------
+
+# New Lilo & Stitch Movie Sets Disney+ Release Date
+
+Movies, Lilo & Stitch
+
+Tue, 29 Dec 2026 03:04:15 GMT
+
+https://screenrant.com/lilo-and-scratch-disney-plus-release-date/
+
+After being shown ahead of Hexed in theaters, the new animated short movie Lilo & Scratch has confirmed when it is coming to Disney+.
+---------
+
+# The 10 Most Ambitious Books of All Time, Ranked
+
+Books
+
+Tue, 29 Dec 2026 03:00:31 GMT
+
+https://screenrant.com/most-ambitious-books-all-time-ranked/
+
+Explore a selection of very ambitious books, from Ulysses to War and Peace, that push literature's boundaries.
+---------
+
+# Netflix's 4-Season Fantasy Series Is A Masterclass In Creature Design & Worldbuilding
+
+Streaming TV
+
+Tue, 29 Dec 2026 02:00:21 GMT
+
+https://screenrant.com/the-witcher-fantasy-series-creature-design-worldbuilding/
+
+Despite its flaws throughout four seasons so far, Netflix's The Witcher has been consistently great at worldbuilding and creature design.
+---------
+
+# Daredevil: Born Again Season 3's Timeline With Avengers: Doomsday Clarified By EP
+
+TV, Marvel Cinematic Universe, Daredevil: Born Again, Avengers: Doomsday
+
+Tue, 29 Dec 2026 01:44:10 GMT
+
+https://screenrant.com/daredevil-born-again-season-3-avengers-doomsday-timeline-sana-amanat-explained/
+
+It's been cleared up how Daredevil: Born Again season 3 will line up on the MCU timeline with the earth-shattering events of Avengers: Doomsday.
+---------
+
+# 10 Most Iconic Iron Man Variants In Marvel Comics
+
+Comics, Iron Man, Marvel
+
+Tue, 29 Dec 2026 01:39:18 GMT
+
+https://screenrant.com/most-iconic-iron-man-variants-marvel/
+
+Though Earth-616’s Tony Stark is the original, these iconic Iron Man variants have carved out their own unforgettable legacies in Marvel Comics.
+---------
+
+# 5 Best New Apple TV Series To Binge-Watch This Week (Dec 28–Jan 1)
+
+Streaming TV, Apple TV, What to Watch on Apple TV+
+
+Tue, 29 Dec 2026 01:30:21 GMT
+
+https://screenrant.com/best-new-apple-tv-series-binge-watch-week-dec-28-jan-1-2027/
+
+The 5 best new Apple TV shows to binge-watch this week, December 28, 2026–January 1, 2027, are Stick, Bad Monkey, 12 12 12, Nocturne, and TIMBERLAKE.
+---------
+
+# 4 Years Ago, Netflix's Best Sci-Fi Masterpiece Peaked So Hard That Everything's Been Downhill Ever Since
+
+Anime, Netflix, Cyberpunk: Edgerunners
+
+Tue, 29 Dec 2026 03:45:18 GMT
+
+https://www.cbr.com/netflix-cyberpunk-edgerunners-best-sci-fi-anime-ever/
+
+The best sci-fi series on Netflix has yet to be topped after 4 years.
+---------
+
+# 5 Strongest Witches In Fantasy Book History, Ranked
+
+Movies, Fantasy
+
+Tue, 29 Dec 2026 03:30:18 GMT
+
+https://www.cbr.com/most-powerful-witches-fantasy-book-history-ranked-list/
+
+Fantasy books have no shortage of powerful witches, both good and evil, but these five witches are the strongest women of them all.
+---------
+
+# 10 Beloved '80s Arcade Games That Time Forgot
+
+Games, Video Games, Nintendo, Arcade Games
+
+Tue, 29 Dec 2026 03:30:18 GMT
+
+https://www.cbr.com/beloved-forgotten-80s-arcade-games/
+
+Mappy and Zoo Keeper aren't exactly well known today, but they once dominated the 1980s arcade scene.
+---------
+
+# Reacher Star Alan Ritchson Responds to Viral Rumors He's Replacing Chris Hemsworth as Thor
+
+Movies, Thor, Marvel Cinematic Universe
+
+Tue, 29 Dec 2026 03:04:30 GMT
+
+https://www.cbr.com/alan-ritchson-thor-mcu-casting-response/
+
+Alan Ritchson has gone viral with his peculiar response to those Thor casting rumors.
+---------
+
+# 5 Strongest New Generation Ninjas in Naruto, Ranked
+
+Anime, Naruto, Boruto: Naruto Next Generations
+
+Tue, 29 Dec 2026 03:00:28 GMT
+
+https://www.cbr.com/strongest-new-gen-ninjas-in-naruto-ranked-list/
+
+Some of the strongest new-gen ninjas in Boruto have already surpassed the most powerful Naruto characters.
+---------
+
+# Warner Bros.' 129-Minute Superhero Reboot Is 1 of Netflix's Most-Watched Movies Worldwide
+
+Movies, Superman, Netflix, DCU
+
+Tue, 29 Dec 2026 03:00:28 GMT
+
+https://www.cbr.com/superman-superhero-netflix-success-december-2026/
+
+Warner Bros.' superhero reboot is a global streaming hit on Netflix.
+---------
+
+# Marvel Previews the Origin of Spider-Man's New Symbiote Ally
+
+Comics, Spider-Man
+
+Tue, 29 Dec 2026 02:45:36 GMT
+
+https://www.cbr.com/spider-man-symbie-marvel-preview/
+
+In a preview of Amazing Spider-Man: Symbie #1, see how Marvel sets up the origin of Spider-Man's offbeat new symbiote ally
+---------
+
+# 10 Best LEGO Releases Coming in 2027, So Far
+
+Games, LEGO, Marvel, Star Wars
+
+Tue, 29 Dec 2026 02:45:18 GMT
+
+https://www.cbr.com/best-lego-releases-coming-2027-so-far/
+
+2027 is already shaping up to be a huge year for LEGO, with dozens of releases right around the corner.
+---------
+
+# Jim Caviezel's 90-Minute Rambo Meets Yellowstone Action Thriller Is a Streaming Hit After 1 Day
+
+Movies, Ghost Soldier
+
+Tue, 29 Dec 2026 02:30:18 GMT
+
+https://www.cbr.com/ghost-soldier-action-thriller-streaming-december-2026/
+
+Jim Caviezel is called into action in the new action-packed movie that's blowing up on streaming.
+---------
+
+# Josh Duhamel’s Bandit is Netflix's Perfect R-rated Thriller
+
+Movies, Bandit
+
+Tue, 29 Dec 2026 02:30:18 GMT
+
+https://www.cbr.com/josh-duhamel-bandit-perfect-r-rated-crime-thriller/
+
+Josh Duhamel is back with another perfect crime thriller in Netflix's latest R-rated masterpiece.
+---------
+
+# 7 Prime Video War Movies That Are 10/10 Masterpieces
+
+Movie, The Hurt Locker, Platoon, Guy Ritchie's The Covenant, The Thin Red Line
+
+Tue, 29 Dec 2026 03:37:18 GMT
+
+https://collider.com/perfect-prime-video-war-movies/
+
+Seven war movies on Prime Video ranked, from Platoon and The Thin Red Line to Hotel Rwanda and The Hurt Locker. Find the best war movie to stream now
+---------
+
+# Prime Video Officially Says Goodbye to Tommy Lee Jones’ Western Masterclass 'The Homesman'
+
+Movie Features, The Homesman, Tommy Lee Jones, Hilary Swank, Rodrigo Prieto
+
+Tue, 29 Dec 2026 02:38:18 GMT
+
+https://collider.com/tommy-lee-jones-western-the-homesman-leaving-prime-video-december-2026/
+
+Tommy Lee Jones' 2014 Western The Homesman, which he directed and stars in, deserves a viewing before it leaves Prime Video on December 31.
+---------
+
+# 3 Elite Prime Video Series to Binge This Week (Dec 28-Jan 1)
+
+TV, Prime Video, Make It or Break It, Scarpetta, Good Omens
+
+Tue, 29 Dec 2026 02:11:18 GMT
+
+https://collider.com/prime-video-shows-binge-december-28-2026/
+
+Make It or Break It, Good Omens, and Scarpetta make up our list of the best Prime Video shows to binge this week.
+---------
+
+# Apple TV’s Biggest Sci-Fi Series Just Got a Major Upgrade Ahead of Season 2
+
+TV News, Pluribus, Apple TV, Sci-Fi, Rhea Seehorn
+
+Tue, 29 Dec 2026 02:00:18 GMT
+
+https://collider.com/pluribus-season-2-episode-count/
+
+Rhea Seehorn confirms how many episodes are in Apple TV’s Pluribus Season 2, although fans still face a lengthy wait for the sci-fi hit’s return.
+---------
+
+# The 10 Best-Loved Fantasy Movies of All Time, Ranked
+
+Movie, Fantasy, The Lion King, The Lord of the Rings: The Return of the King, The Lord of the Rings: The Fellowship of the Ring
+
+Tue, 29 Dec 2026 01:41:18 GMT
+
+https://collider.com/best-loved-fantasy-movies-all-time-ranked/
+
+From 'Harry Potter and the Prisoner of Azkaban' to 'The Lion King', these beloved adventures prove fantasy can take countless unforgettable forms.
+---------
+
+# ‘Tracker’ Is Officially Bringing Back Justin Hartley’s Favorite Guest Star in 2027
+
+TV News, Tracker, CBS, Justin Hartley, Drama
+
+Tue, 29 Dec 2026 01:40:18 GMT
+
+https://collider.com/tracker-season-4-sofia-pernas-justin-hartley-return-january-2027/
+
+Justin Hartley’s wife, Sofia Pernas, returns as Billie Matalon in Tracker Season 4’s midseason premiere on CBS on January 17, 2027.
+---------
+
+# ‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event
+
+TV News, The Rookie, Alexi Hawley, Nathan Fillion, The Rookie: North
+
+Tue, 29 Dec 2026 01:20:18 GMT
+
+https://collider.com/the-rookie-season-9-rookie-north-crossover-chenford/
+
+The Rookie creator Alexi Hawley teases Tim and Lucy’s crossover with The Rookie North and confirms the spin-off stars will visit Los Angeles.
+---------
+
+# Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage
+
+TV News, Spider-Man: Brand New Day, Spider-Man, Netflix, Marvel
+
+Tue, 29 Dec 2026 01:00:18 GMT
+
+https://collider.com/spider-man-brand-new-day-extended-cut-release-date-netflix/
+
+Spider-Man: Brand New Day hits Netflix in the US on December 29 with up to 10 minutes of extra footage and new Avengers: Doomsday connections.
+---------
+
+# ‘John Wick’ Star’s Very R-Rated Action Thriller Storms Netflix Top 10
+
+Movie News, Netflix, Scott Adkins, One Last Shot, John Wick
+
+Tue, 29 Dec 2026 00:40:19 GMT
+
+https://collider.com/scott-adkins-one-last-shot-netflix-streaming-success-december-2026/
+
+John Wick: Chapter 4 star Scott Adkins has landed a Christmas streaming hit on Netflix with his 100% Rotten Tomatoes action thriller, One Last Shot.
+---------
+
+# ‘Landman’ Star Billy Bob Thornton’s 4-Part Legal Thriller Is Officially a Netflix Hit
+
+TV News, Goliath, Billy Bob Thornton, Netflix, Prime Video
+
+Tue, 29 Dec 2026 00:20:18 GMT
+
+https://collider.com/billy-bob-thornton-goliath-streaming-success-december-2026-netflix/
+
+Landman star Billy Bob Thornton has landed another streaming hit as all four seasons of his acclaimed crime drama Goliath arrive on Netflix.
+---------
+
+# 7 ‘Harry Potter’ Remake Actors Who Are Already as Good as the Original Cast in Just 2 Episodes
+
+TV Lists, Harry Potter, HBO Max, Fantasy
+
+Tue, 29 Dec 2026 03:30:33 GMT
+
+https://movieweb.com/harry-potter-remake-actors-good-as-originals/
+
+It's impossible to replace the original stars, but these actors are already making the characters their own.
+---------
+
+# 7 Wisest ‘Calvin and Hobbes’ Quotes From Calvin’s Dad
+
+Movie Lists, Calvin and Hobbes, comics
+
+Tue, 29 Dec 2026 03:00:30 GMT
+
+https://movieweb.com/calvin-hobbes-dad-best-quotes/
+
+From the struggles of adulthood to the frustrations of modern technology, Calvin's father delivers surprisingly timeless lessons about everyday life.
+---------
+
+# Aaron Taylor-Johnson Officially Responds to Robert Pattinson Becoming James Bond: "No Animosity"
+
+Movie News, Aaron Taylor-Johnson, James Bond, James Bond 26, Robert Pattinson, Action, Adventure, Drama, Mystery
+
+Tue, 29 Dec 2026 01:49:28 GMT
+
+https://movieweb.com/james-bond-robert-pattinson-aaron-taylor-johnson/
+
+While Robert Pattinson will add James Bond to his long resume of roles, one big competitor for the part is not mad about not being selected.
+---------
+
+# Clint Eastwood's Last Film Was a Near-Perfect 114-Minute Thriller That Has Become a New Streaming Hit
+
+Movie News, Clint Eastwood, Juror #2, Thriller, Apple TV, Hot on Streaming
+
+Tue, 29 Dec 2026 01:00:20 GMT
+
+https://movieweb.com/juror-2-clint-eastwood-stream-apple-december-2026/
+
+At 93% on Rotten Tomatoes, the twisty thriller is one of Eastwood's highest-rated movies.
+---------
+
+# The 10 Best Fantasy Movies & TV Shows of 2026, Ranked
+
+Movie Lists, Fantasy, House of the Dragon, The Lord of the Rings: The Rings of Power, Harry Potter
+
+Tue, 29 Dec 2026 00:00:52 GMT
+
+https://movieweb.com/best-fantasy-movies-shows-2026-ranked/
+
+Fantasy has thrived throughout the 2020s. With its returning hits and exciting new releases, this year was no exception.
+---------
+
+# 'Tulsa King' and 'The Gentlemen' Are Good, but Tom Hardy's 2-Part Crime Series Is a No. 1 Streaming Hit
+
+Movie News, Tom Hardy, MobLand, Crime, Thriller, Hot on Streaming
+
+Mon, 28 Dec 2026 23:30:21 GMT
+
+https://movieweb.com/mobland-tom-hardy-apple-global-stream-december-2026/
+
+Never doubt who rules the gangster thriller genre in today's TV offering.
+---------
+
+# 12 Years Later, Cult-Classic Thriller Franchise Finally Returns in Long-Awaited First Sequel Trailer
+
+Movie News, Wolf Creek, Wolf Creek 3, Horror
+
+Mon, 28 Dec 2026 23:18:22 GMT
+
+https://movieweb.com/wolf-cre3k-first-trailer/
+
+For awhile, it seemed like the film might never happen.
+---------
+
+# Villeneuve's New 140-Minute Sci-Fi Sequel Officially Breaks Franchise Record at IMAX in 10 Days
+
+Movie News, Dune: Part Three, Sci-Fi, Adventure, Action, Denis Villeneuve
+
+Mon, 28 Dec 2026 23:00:32 GMT
+
+https://movieweb.com/dune-part-3-imax-record/
+
+The first 'Dune' film shot with IMAX-certified digital cameras breaks a record its predecessors never reached.
+---------
+
+# Brad Pitt's 'F1' Sequel Revs Up With New Release Target as Formula 1 Boss Confirms Major Update
+
+Movie News, F1, Drama, Brad Pitt
+
+Mon, 28 Dec 2026 22:19:36 GMT
+
+https://movieweb.com/f1-sequel-brad-pitt-release-date/
+
+F1 CEO Stefano Domenicali says things are moving right along for the racing sequel.
+---------
+
+# Emma Stone's New R-Rated 105-Minute Movie Officially Expands to 1,200+ Screens After Near-Perfect RT Score
+
+Movie News, Emma Stone, The Debut, Drama, Box Office Milestones
+
+Mon, 28 Dec 2026 22:10:55 GMT
+
+https://movieweb.com/the-debut-box-office-december-2026/
+
+The critically acclaimed R-rated film has enjoyed a massive theatrical expansion.
+---------
+
 # Lord Of The Rings Meets Final Fantasy In New Open-World RPG On Steam
 
 Gaming, The Lord of the Rings, Final Fantasy, PC, Steam, Indie
