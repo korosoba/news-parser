@@ -1,3 +1,443 @@
+# 10 Greatest Black Bulls Moments in Black Clover
+
+Anime, Black Clover
+
+Wed, 30 Dec 2026 00:30:21 GMT
+
+https://screenrant.com/greatest-black-bulls-moments-black-clover/
+
+Though once mocked as outcasts, the Black Bulls consistently steal the spotlight with heart-pounding battles and unforgettable triumphs.
+---------
+
+# Netflix’s 11-Part Crime Thriller Based On Bestselling Novels Is The Perfect New Binge This Week
+
+Streaming TV, Masked Recs
+
+Wed, 30 Dec 2026 00:15:21 GMT
+
+https://screenrant.com/netflix-the-are-murders-season-2-new-crime-thriller-binge-watch/
+
+The Åre Murders returns to Netflix for season 2, bringing its total to 11 gripping episodes based on bestselling crime novels by author Viveca Sten.
+---------
+
+# GTA 6's Next Update Looks Set To Enable A Huge New Feature
+
+Gaming, Grand Theft Auto 6, Triple-A Games
+
+Wed, 30 Dec 2026 00:00:21 GMT
+
+https://screenrant.com/gta-6-next-update-vignette-feature-in-action/
+
+If you're still playing Grand Theft Auto 6, or want to return to it in the near future, keep an eye out for this upcoming update.
+---------
+
+# 10 Marvel Villains Who Could End the Universe
+
+Comics, Marvel
+
+Wed, 30 Dec 2026 00:00:21 GMT
+
+https://screenrant.com/marvel-villains-end-the-universe/
+
+From Doom’s Battleworld to Thanos wielding the Stones, their most dangerous feats reach far beyond Earth.
+---------
+
+# 8 Alien Invasion Books Better Than The War Of The Worlds
+
+Books, Sci-Fi
+
+Wed, 30 Dec 2026 00:00:21 GMT
+
+https://screenrant.com/alien-invasion-books-better-than-war-of-the-worlds/
+
+The War of the Worlds may have written the blueprint for alien invasion stories, but several sci-fi novels have beat H.G. Wells at his own game.
+---------
+
+# 28 Years Later, Jack O’Neill’s Best Quote In Stargate SG-1 Is Still Unmatched In The Sci-Fi Genre
+
+Classic TV, Stargate SG-1
+
+Tue, 29 Dec 2026 23:45:21 GMT
+
+https://screenrant.com/stargate-sg-1-jack-oneill-best-line/
+
+Jack O'Neill was the very heartbeat of Stargate SG-1, and his best quote shows just what that meant to the wider science fiction genre.
+---------
+
+# Taylor Sheridan’s Best Sons Of Anarchy Line Is The Perfect Advice For The Dutton Family
+
+Classic TV, Sons of Anarchy, Yellowstone, Taylor Sheridan
+
+Tue, 29 Dec 2026 23:30:21 GMT
+
+https://screenrant.com/taylor-sheridan-best-sons-of-anarchy-quote-good-for-duttons-yellowstone/
+
+The character Taylor Sheridan plays in Sons of Anarchy has some advice that Yellowstone's Dutton family would do well to take on board.
+---------
+
+# Nathan Fillion’s Rookie Spinoff Crossover & Further Franchise Returns Get New Details From Star
+
+TV, The Rookie: North
+
+Tue, 29 Dec 2026 23:00:21 GMT
+
+https://screenrant.com/the-rookie-north-nathan-fillion-crossover-more-characters-future-details-jay-ellis/
+
+The Rookie franchise newcomer Jay Ellis offers details on Nathan Fillion's potential return on The Rookie: North, as well as the crossover potential.
+---------
+
+# Did Cliff Booth Die? His Fate & Final Line In The Further Mis-Adventures Of Cliff Booth Explained
+
+Movies, The Further Mis-Adventures of Cliff Booth
+
+Tue, 29 Dec 2026 23:00:21 GMT
+
+https://screenrant.com/does-cliff-die-in-the-further-mis-adventures-of-cliff-booth/
+
+The Further Mis-Adventures of Cliff Booth ends on an ambiguous note for Brad Pitt's stuntman, but there are clues about what really happened to him.
+---------
+
+# Fantasy Books Better Than The Stormlight Archive
+
+Books, The Stormlight Archive, Brandon Sanderson, The Cosmere, Fantasy
+
+Tue, 29 Dec 2026 23:00:21 GMT
+
+https://screenrant.com/fantasy-books-better-than-stormlight-archive/
+
+Brandon Sanderson's The Stormlight Archive is one of the greatest modern fantasy epics, but these ten fantasy books and series may be better.
+---------
+
+# Netflix's 3-Part Action Thriller Series Makes Reacher Look Tame
+
+TV, Reacher, The Night Agent, Netflix
+
+Wed, 30 Dec 2026 00:00:18 GMT
+
+https://www.cbr.com/netflix-the-night-agent-beats-reacher/
+
+Reacher is a great action show with a formula that works, whereas Netflix's The Night Agent takes a different approach with much higher stakes.
+---------
+
+# Will Smith's Iconic 115-Minute Sci-Fi Action Movie Is Coming to Hulu on New Year's Day
+
+Movies, I, Robot, will smith, Sci-Fi, Hulu
+
+Wed, 30 Dec 2026 00:00:18 GMT
+
+https://www.cbr.com/will-smith-i-robot-hulu-january-2027/
+
+Hulu is rotating the 2004 film I, Robot, starring Will Smith, into its catalog starting January 1, 2027.
+---------
+
+# 10 Disney Princess Movies That Are 10/10 Masterpieces
+
+Movies, Disney, Animation, Cinderella
+
+Wed, 30 Dec 2026 00:00:18 GMT
+
+https://www.cbr.com/masterpiece-disney-princess-movies-list/
+
+Disney's stable of princesses is vast, but some of these iconic characters stand above the rest.
+---------
+
+# The Highest-Grossing Zombie Movie of All Time Is a Free Streaming Hit Ahead of Sequel
+
+Movies, World War Z
+
+Tue, 29 Dec 2026 23:57:22 GMT
+
+https://www.cbr.com/world-war-z-horror-streaming-december-2026/
+
+The violent zombie flick is back from the dead on streaming ahead of its long overdue sequel's release.
+---------
+
+# Gundam SEED Officially Ranks Its Top 10 Characters of All Time After 300,000 Votes
+
+Anime, Gundam SEED, Mobile Suit Gundam SEED, Mobile Suit Gundam
+
+Tue, 29 Dec 2026 23:35:18 GMT
+
+https://www.cbr.com/gundam-seed-most-popular-characters-2026-ranking/
+
+The Mobile Suit Gundam SEED fandom has spoken.
+---------
+
+# Clint Eastwood's Final Photo Shared by Daughter: 'There Was Still a Twinkle in His Eye'
+
+Movies, Clint Eastwood
+
+Tue, 29 Dec 2026 23:33:02 GMT
+
+https://www.cbr.com/clint-eastwood-final-photo/
+
+Clint Eastwood is enjoying his final days on his beloved ranch in the last image taken of the legendary Hollywood star.
+---------
+
+# Say Hello to the Next 6 Big Fantasy Anime
+
+Anime, Fantasy, Isekai
+
+Tue, 29 Dec 2026 23:16:18 GMT
+
+https://www.cbr.com/biggest-new-fantasy-anime-2027/
+
+Along with all the classic fantasy anime coming back, there's a new wave of fantasy series on the way in 2027.
+---------
+
+# Top Comic Book Writers: #6-4
+
+Comics, CSBG, top 100 comic book writers and artists, frank miller
+
+Tue, 29 Dec 2026 23:00:22 GMT
+
+https://www.cbr.com/top-comic-book-writers-6-4-2026/
+
+We continue to count down your picks for the greatest comic book writers of all-time with #6-4!
+---------
+
+# Jackie Chan's 2-Part Action Classic Is Still a Free Streaming Hit 1 Year After Trigger Warning
+
+Movies, Rush Hour, Rush Hour 2, Pluto TV
+
+Tue, 29 Dec 2026 23:00:18 GMT
+
+https://www.cbr.com/rush-hour-pluto-tv-streaming-success-december-2026/
+
+Despite the content warning, the Rush Hour franchise remains popular on streaming.
+---------
+
+# Persona 5 Drops New Manga Release Date Before Persona 6 Officially Arrives
+
+Comics, Persona 5
+
+Tue, 29 Dec 2026 23:00:18 GMT
+
+https://www.cbr.com/persona-5-vol-16-english-release-date-confirmed/
+
+It's no (last) surprise that the Persona 5 manga would be translated into English.
+---------
+
+# The John Wick Franchise Gets a New Streaming Home in 2027
+
+Movie News, John Wick, Keanu Reeves, Chad Stahelski, Constantine 2
+
+Wed, 30 Dec 2026 00:45:18 GMT
+
+https://collider.com/john-wick-franchise-streaming-hulu-january-2027/
+
+All four John Wick movies arrive on Hulu on January 1, 2027, ahead of the franchise’s fifth film.
+---------
+
+# ‘Fire Country’ Is in Desperate Need of a Major Formula Change After 5 Seasons
+
+TV Features, Fire Country, CBS, Max Thieriot
+
+Wed, 30 Dec 2026 00:42:18 GMT
+
+https://collider.com/fire-country-season-5-formula-change-crime-thriller/
+
+The current direction of Fire Country Season 5 has the characters going in bizarre directions and proves the show needs a major formula change.
+---------
+
+# Guy Ritchie’s Indiana Jones Rival Officially Redeems Itself on Streaming
+
+Movie News, Fountain of Youth, Guy Ritchie, John Krasinski, Natalie Portman
+
+Wed, 30 Dec 2026 00:30:18 GMT
+
+https://collider.com/guy-ritchie-fountain-of-youth-streaming-success-apple-tv-december-2026/
+
+Guy Ritchie's hit Apple TV adventure movie, The Fountain of Youth, is still a major streaming staple.
+---------
+
+# HBO's 'Harry Potter' Is Already Fixing the Books' Most Beloved Character
+
+TV Features, Harry Potter, HBO Max, HBO
+
+Wed, 30 Dec 2026 00:18:18 GMT
+
+https://collider.com/harry-potter-tv-series-hbo-premiere-fixing-hermione/
+
+HBO’s Harry Potter adaptation introduces new key scenes for Hermione that explore her background before she becomes a part of the core trio.
+---------
+
+# 6 Elite Thriller Books That Have Defined the 2020s, Ranked
+
+Books and Comics, Books, Thriller, The Housemaid, Psychological Thriller
+
+Wed, 30 Dec 2026 00:15:18 GMT
+
+https://collider.com/thriller-books-defined-the-2020s-ranked/
+
+The Housemaid by Freida McFadden and London Falling by Patrick Radden Keefe are among the best thriller books of the 2020s so far.
+---------
+
+# 'The Conjuring's Very R-Rated Spin-Off Sets New 2027 Release Ahead of Sequel
+
+Movie News, Horror, Michael Chaves, The Conjuring: Last Rites, The Curse of La Llorona
+
+Wed, 30 Dec 2026 00:00:18 GMT
+
+https://collider.com/the-curse-of-la-llorona-4k-blu-ray-release-february-2027/
+
+The Curse of La Llorona is officially getting a brand-new release ahead of the upcoming sequel.
+---------
+
+# 6 Elite Superhero Movies That Have Defined the 2020s, Ranked
+
+Movie, Superhero, The Batman, Superman, Guardians of the Galaxy Vol. 3
+
+Tue, 29 Dec 2026 23:21:19 GMT
+
+https://collider.com/superhero-movies-defined-the-2020s/
+
+The Batman and James Gunn's Superman are among the best superhero movies of the 2020s so far.
+---------
+
+# We Officially Ranked the 8 Best Movies Set in Space
+
+Movie, Moon, Sci-Fi, 2001: A Space Odyssey, Alien
+
+Tue, 29 Dec 2026 22:55:18 GMT
+
+https://collider.com/best-movies-set-in-space-ranked/
+
+Moon, Alien, and 2001: A Space Odyssey are among the best science fiction movies set in space.
+---------
+
+# 10 Upcoming New TV Shows of 2027, Ranked by Hype
+
+TV, Television, Neuromancer, The Rookie: North, Vought Rising
+
+Tue, 29 Dec 2026 22:45:18 GMT
+
+https://collider.com/new-tv-shows-2027-ranked-hype/
+
+2027 is shaping up to be a great year of television thanks to new shows like The Rookie: North, Neuromancer, Vought Rising, and The Wanted Man.
+---------
+
+# 5 Years Later, Netflix’s Short-Lived Fantasy Series Is Still One of the Streamer’s Best
+
+TV Features, Shadow and Bone, Fantasy, Netflix, Sci-Fi
+
+Tue, 29 Dec 2026 22:24:19 GMT
+
+https://collider.com/netflix-best-fantasy-series-shadow-and-bone-deserved-season-3/
+
+Netflix canceled Shadow and Bone after two seasons, leaving a cliffhanger unresolved and plenty of Leigh Bardugo’s Grishaverse left to adapt.
+---------
+
+# David Boreanaz's Reboot of Beloved 70s Crime Thriller Lands Jaw-Dropping Rotten Tomatoes Debut
+
+TV News, The Rockford Files, David Boreanaz, Crime
+
+Wed, 30 Dec 2026 00:23:30 GMT
+
+https://movieweb.com/rockford-files-reboot-rotten-tomatoes-score/
+
+David Boreanaz is so back.
+---------
+
+# All 15 ‘Harry Potter’ HBO Scenes That Aren’t in the Books, Ranked
+
+TV Lists, Harry Potter, Fantasy
+
+Tue, 29 Dec 2026 23:30:20 GMT
+
+https://movieweb.com/harry-potter-hbo-new-scenes-ranked/
+
+With a TV runtime, the reboot is able to expand on characters and references even the books never did.
+---------
+
+# Ella Purnell's (Very) R-Rated 4-Part Thriller Is Officially a Streaming Smash
+
+TV News, Yellowjackets, Paramount Plus, Hot on Streaming, Ella Purnell, Thriller
+
+Tue, 29 Dec 2026 23:30:20 GMT
+
+https://movieweb.com/yellowjackets-stream-paramount-december-2026/
+
+The final episode releases in January 2027.
+---------
+
+# Florence Pugh's 7-Part Western Epic on Netflix Officially Ends 2026 as One of TV's Most Popular Shows
+
+TV News, Florence Pugh, East of Eden, Western
+
+Tue, 29 Dec 2026 23:03:23 GMT
+
+https://movieweb.com/east-of-eden-rt-popular-shows-2026/
+
+The Netflix Western drama ends 2026 among Rotten Tomatoes' most popular TV shows, with a strong critics' score.
+---------
+
+# ‘Hunger Games’ Prequel Crosses Major Box Office Milestone as It Exits Over 900 Theaters
+
+Movie News, The Hunger Games, Fantasy, Box Office Milestones
+
+Tue, 29 Dec 2026 23:00:20 GMT
+
+https://movieweb.com/hunger-games-prequel-box-office-december-2026/
+
+Sunrise on the Reaping has established itself as another substantial commercial success.
+---------
+
+# Sydney Sweeney's New Gothic Thriller Reboot Gets Major Update Ahead of Release
+
+Movie News, Hollow, Sydney Sweeney, The Legend of Sleepy Hollow, Thriller
+
+Tue, 29 Dec 2026 22:52:22 GMT
+
+https://movieweb.com/sydney-sweeney-hollow-fliming-window/
+
+Its the first attempt at the age-old story in more than two decades.
+---------
+
+# Tom Hardy's 2-Part Crime Thriller Hit Officially Ends 2026 as One of TV's Most Popular Shows
+
+TV News, MobLand, Tom Hardy, Crime, Drama, Thriller
+
+Tue, 29 Dec 2026 22:44:00 GMT
+
+https://movieweb.com/mobland-tom-hardy-most-popular-tv-shows-2026/
+
+The Paramount+ hit spent over 150 days in the Top 10 and jumped to 91% on Rotten Tomatoes, with another chapter on the way.
+---------
+
+# 'Mortal Kombat 3' Gets Exciting Status Update Over 7 Months Later
+
+Movie News, Mortal Kombat II, Action
+
+Tue, 29 Dec 2026 22:01:39 GMT
+
+https://movieweb.com/mortal-kombat-3-script-update/
+
+A 'Mortal Kombat II' star teases an update on a sequel in 2027.
+---------
+
+# Forget 'Heat,' Ben Affleck & Jeremy Renner's 124-Minute Heist Thriller Hit Lands New Streaming Home
+
+TV News, Ben Affleck, Jeremy Renner, The Town, Thriller, Coming/Leaving Streaming, Paramount Plus
+
+Tue, 29 Dec 2026 22:00:20 GMT
+
+https://movieweb.com/the-town-affleck-renner-stream-paramount-plus-january-2027/
+
+At 92% on Rotten Tomatoes, it remains one of Affleck's highest-rated projects.
+---------
+
+# Near-Perfect Spy Thriller Officially Confirms Digital Streaming Date After Exiting 1k Theaters
+
+Movie News, Wild Horse Nine, Comedy, Drama, Martin McDonagh, Sam Rockwell, John Malkovich
+
+Tue, 29 Dec 2026 21:09:13 GMT
+
+https://movieweb.com/wild-horse-nine-digital-release/
+
+The latest Martin McDonagh film will soon be available to watch at home.
+---------
+
 # Jim Caviezel's New Nativity Thriller Debuts To Solid Rotten Tomatoes Audience Score
 
 Movies, Zero A.D.: The Birth of Christ
