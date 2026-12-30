@@ -1,3 +1,366 @@
+# Steve Carell’s 10-Part Psychological Thriller Miniseries Deserves Its 89% Rotten Tomatoes Score
+
+Streaming TV, Masked Recs
+
+Wed, 30 Dec 2026 07:15:21 GMT
+
+https://screenrant.com/steve-carell-the-patient-10-part-psychological-thriller-rotten-tomatoes/
+
+The Patient stars Steve Carell as a captive therapist in a 10-part psychological thriller on Hulu that deserves its strong 89% Rotten Tomatoes score.
+---------
+
+# Red Dead Redemption 2 Can Now Run At 110fps On PlayStation 4 Thanks To Fans
+
+Gaming, Red Dead Redemption 2
+
+Wed, 30 Dec 2026 07:00:20 GMT
+
+https://screenrant.com/red-dead-redemption-2-110fps-mod/
+
+While Rockstar has yet to give Red Dead Redemption 2 the upgrade fans have been asking for, an interesting discovery has emerged on the PS4.
+---------
+
+# Hogwarts Legacy Meets Zelda: A Link To The Past In This Free 10/10 Steam RPG
+
+Gaming, Hogwarts Legacy, The Legend of Zelda: A Link to the Past, PC, Steam
+
+Wed, 30 Dec 2026 06:30:20 GMT
+
+https://screenrant.com/hogwarts-legacy-meets-zelda-free-steam-game/
+
+This 10/10 Steam RPG is completely free and the perfect game for Hogwarts Legacy and Zelda: A Link to the Past fans.
+---------
+
+# Controversial PlayStation, Steam Game Being Pulled Offline Spring 2027
+
+Gaming, PlayStation, Steam, Live Service Games, PC
+
+Wed, 30 Dec 2026 06:00:20 GMT
+
+https://screenrant.com/playstation-steam-gundam-game-offline-spring-2027/
+
+A free-to-play mech game with a troubled history on PC is facing another major change, and longtime fans have good reason to pay attention.
+---------
+
+# Steam Adds 12 New Free Games You Can Play Now (December 30)
+
+Gaming, Steam
+
+Wed, 30 Dec 2026 05:30:21 GMT
+
+https://screenrant.com/steam-11-free-games-december-30-2026/
+
+Steam has added 12 new free games this December, from dark fantasy RPGs to horror adventures and quirky co-op sims worth checking out today.
+---------
+
+# Xbox Game Pass Is Losing 4 Square Enix JRPGs On December 31
+
+Gaming, Xbox Game Pass, Xbox
+
+Wed, 30 Dec 2026 05:00:23 GMT
+
+https://screenrant.com/xbox-game-pass-losing-4-square-enix-games-december-31/
+
+Xbox Game Pass is losing four Square Enix JRPGs on December 31, including a truly classic Final Fantasy and games from the Mana series.
+---------
+
+# 'Isaac Asimov Meets Predator' Sci-Fi Series Can Only Get Better In Season 2
+
+Streaming TV, Masked Recs
+
+Wed, 30 Dec 2026 04:51:04 GMT
+
+https://screenrant.com/alien-earth-season-2-only-get-better/
+
+A sci-fi series that is bound to get better in its season 2 seems to combine some of the best story beats from Predator with Isaac Asimov’s tropes.
+---------
+
+# Stephen King Meets The Walking Dead In J.J. Abrams' 42-Episode Sci-Fi Set In 2027
+
+Classic TV, J.J. Abrams
+
+Wed, 30 Dec 2026 04:30:21 GMT
+
+https://screenrant.com/revolution-jj-abrams-series-2027-setting/
+
+Stephen King, The Walking Dead, and even The Boys come together in Revolution, a 42-episode sci-fi series from J.J. Abrams set in the year 2027.
+---------
+
+# Diego Luna's 30-Episode Thriller Made For Binge-Watching Is One Of Netflix's Best Shows
+
+Classic TV, Masked Recs
+
+Wed, 30 Dec 2026 04:15:21 GMT
+
+https://screenrant.com/narcos-mexico-diego-luna-netflix-thriller-best-shows/
+
+Before he made the leap to a galaxy far, far away, Diego Luna starred in Narcos: Mexico, one of Netflix's most bingeable thriller shows.
+---------
+
+# 5 Anime More Influential Than Dragon Ball Z
+
+Anime, Dragon Ball Z
+
+Wed, 30 Dec 2026 04:00:21 GMT
+
+https://screenrant.com/5-anime-more-influential-than-dragon-ball-z/
+
+From cyberpunk cityscapes to battles shaped by spiritual identity, each entry left a distinct mark beyond anime.
+---------
+
+# Seth Rogen's Mom Fires Back After Best-Selling Author Calls Him 'Unattractive'
+
+Movies, Seth Rogen
+
+Wed, 30 Dec 2026 04:57:03 GMT
+
+https://www.cbr.com/seth-rogen-mom-says-he-is-handsome/
+
+Mama bear had to step in when a famous author called her Hollywood star son "thoroughly unattractive."
+---------
+
+# 7 Classic Anime English Dubs That Have Aged Like Milk
+
+Anime, Dragon Ball, Sailor Moon, Transformers
+
+Wed, 30 Dec 2026 04:45:18 GMT
+
+https://www.cbr.com/classic-anime-english-dubs-that-have-aged-like-milk/
+
+Some of the most nostalgic anime English dubs have sadly aged poorly.
+---------
+
+# 8 Unwatchable Erotic Movies That Were Once Considered Masterpieces
+
+Movies
+
+Wed, 30 Dec 2026 04:45:18 GMT
+
+https://www.cbr.com/erotic-movies-that-are-hard-to-watch-today-list/
+
+These eight acclaimed erotic movies are now much harder to watch, for reasons that go beyond their explicit scenes.
+---------
+
+# Christopher Lloyd Reveals His One Back to the Future Trilogy Regret: 'I Still Feel It'
+
+Movies, Back to the Future
+
+Wed, 30 Dec 2026 04:34:25 GMT
+
+https://www.cbr.com/christopher-lloyd-back-tot-he-future-regret/
+
+Chrsitopher Lloyd Reveals His One Back to the Future Trilogy Regret: 'I Still Feel It'
+---------
+
+# Supernatural's Most-Watched Episode Is the Most Problematic 42 Minutes of Winchester Lore
+
+TV, Supernatural, Horror, The CW
+
+Wed, 30 Dec 2026 04:30:18 GMT
+
+https://www.cbr.com/supernatural-route-666-most-watched-episode-problematic/
+
+Sam and Dean Winchester's most-watched Supernatural episode is still considered highly controversial among most fans.
+---------
+
+# 25 Best Fantastic Four Comics, Ranked
+
+Comics, The Fantastic Four
+
+Wed, 30 Dec 2026 04:30:18 GMT
+
+https://www.cbr.com/best-fantastic-four-comics-ranked/
+
+With The Fantastic Four now in the MCU, it's a good time to check out some of the best stories that explore Marvel's iconic First Family.
+---------
+
+# 5 Unplayable NES Platformers That Were Once Considered Masterpieces
+
+Games, Nintendo, Video Games
+
+Wed, 30 Dec 2026 04:15:18 GMT
+
+https://www.cbr.com/unplayable-nes-platformers-that-were-once-considered-masterpieces/
+
+NES platformers like Super Mario Bros. and Battletoads aren't the masterpieces they once were.
+---------
+
+# Demon Slayer Creator Officially Recommends New Shonen Jump Fantasy Series for 2027
+
+Anime, Demon Slayer, weekly shonen jump
+
+Wed, 30 Dec 2026 04:10:18 GMT
+
+https://www.cbr.com/demon-slayer-creator-graykeith-translator-daemonica-recommend/
+
+Koyoharu Gotouge praised the fantasy manga noting that it was exciting to see language barriers overcome in the story.
+---------
+
+# Zelda Movies Ignores Important Ocarina of Time & Wind Waker Lore
+
+Games, The Legend of Zelda: Ocarina of Time, The Legend of Zelda
+
+Wed, 30 Dec 2026 03:45:18 GMT
+
+https://www.cbr.com/zelda-ocarina-time-kokiri-wind-waker-korok-movie/
+
+The Legend of Zelda movie continues a series tradition of playing fast and loose with canonical events from Ocarina of Time and The Wind Waker.
+---------
+
+# 6 Strongest Transformers Who Never Had a Vehicle Mode, Ranked
+
+Anime, Transformers, mecha
+
+Wed, 30 Dec 2026 03:31:18 GMT
+
+https://www.cbr.com/strongest-transformers-never-had-a-vehicle-mode/
+
+The Robots in Disguise have been more than just cars and jets throughout decades of Transformers stories.
+---------
+
+# Billy Bob Thornton and Matt Damon’s Historical Western 'All the Pretty Horses' Officially Leaves Free Streaming
+
+Movie Features, All the Pretty Horses, Billy Bob Thornton, Matt Damon, Cormac McCarthy
+
+Wed, 30 Dec 2026 06:00:18 GMT
+
+https://collider.com/billy-bob-thornton-matt-damon-western-all-the-pretty-horses-leaving-tubi-december-2026/
+
+The 2000 Western All the Pretty Horses, directed by Billy Bob Thornton and starring Matt Damon, leaving free streaming on Tubi on December 31.
+---------
+
+# 18 Years Later, HBO's Most Visceral Miniseries Still Hits Harder Than Most Modern War Dramas
+
+TV Features, Generation Kill, HBO, David Simon, Alexander Skarsgard
+
+Wed, 30 Dec 2026 05:45:18 GMT
+
+https://collider.com/generation-kill-hbo-miniseries-hits-harder-modern-war-dramas/
+
+HBO's Generation Kill, from David Simon, Ed Burns, and Evan Wright, is an absorbing, kinetic miniseries that still surpasses most war dramas today.
+---------
+
+# HBO Max Officially Says Goodbye to Keanu Reeves' 121-Minute Dark Fantasy 'Constantine'
+
+Movie Features, Keanu Reeves, Francis Lawrence, Tilda Swinton, Constantine
+
+Wed, 30 Dec 2026 05:34:18 GMT
+
+https://collider.com/keanu-reeves-constantine-fantasy-leaving-hbo-max-january-2027/
+
+Keanu Reeves' 2005 dark fantasy comic book adaptation Constantine will be leaving HBO Max in January 2027, with December 31 your last day to watch.
+---------
+
+# 7 Books Like Dune, but Better
+
+Books and Comics, Dune, Foundation, Sci-Fi, Books
+
+Wed, 30 Dec 2026 05:27:18 GMT
+
+https://collider.com/books-like-dune-but-better/
+
+Hyperion, Neverness, Foundation, The Dispossessed, and more make up our list of books that are even better than Dune.
+---------
+
+# 35 Years Later, This Masterful Series Still Has the Most Powerful Opening Quote in Fantasy
+
+Books and Comics, Books, Fantasy, The Wheel of Time, Robert Jordan
+
+Wed, 30 Dec 2026 05:07:18 GMT
+
+https://collider.com/the-wheel-of-time-opening-quote-most-poweful-fantasy/
+
+The Wheel of Time has a now-iconic opening paragraph, repeated at the start of every book, that is among the most powerful in fantasy history.
+---------
+
+# Matt Damon’s 142-Minute Sci-Fi Masterpiece 'The Martian' Is Officially Leaving Free Streaming
+
+Movie Features, Ridley Scott, The Martian, Matt Damon, Sci-Fi
+
+Wed, 30 Dec 2026 04:19:18 GMT
+
+https://collider.com/matt-damon-sci-fi-the-martian-leaving-tubi-january-2027/
+
+Ridley Scott's uplifting 2015 science fiction blockbuster The Martian, starring Matt Damon as an abandoned astronaut, is leaving Tubi on December 31.
+---------
+
+# Robert Pattinson’s Very R-Rated Heist Thriller Sets Netflix Release Date
+
+Movie News, Robert Pattinson, Denzel Washington, The Take, Netflix
+
+Wed, 30 Dec 2026 03:00:28 GMT
+
+https://collider.com/robert-pattinson-thriller-the-take-release-date-netflix-january-2027/
+
+Robert Pattinson and Denzel Washington star in The Take, arriving on Netflix January 15, 2027.
+---------
+
+# Robert Pattinson’s Most Divisive Performance of 2026 Hits Streaming
+
+Movie News, Robert Pattinson, Primetime, Thriller, Dune: Part Three
+
+Wed, 30 Dec 2026 02:45:18 GMT
+
+https://collider.com/robert-pattinson-primetime-streaming-hbo-max-january-2027/
+
+Robert Pattinson's most divisive performance of 2026 hits streaming in the new year on HBO Max.
+---------
+
+# David Leitch’s ‘John Wick’-Style Crime Thriller Sets New Release Date
+
+Movie News, How to Rob a Bank, Action Thriller, David Leitch, John Wick
+
+Wed, 30 Dec 2026 02:31:18 GMT
+
+https://collider.com/david-leitch-how-to-rob-a-bank-blu-ray-release-date-january-2027/
+
+David Leitch's How to Rob a Bank is breaking out with a new physical release in early 2027.
+---------
+
+# ‘Mayfair Witches’ Is a No. 1 Streaming Hit Before the Fantasy Series Returns Tomorrow
+
+TV News, Alexandra Daddario, AMC+, Drama, Mayfair Witches
+
+Wed, 30 Dec 2026 02:15:18 GMT
+
+https://collider.com/alexandra-daddario-mayfair-witches-streaming-success-amc-plus-december-2026/
+
+Alexandra Daddario's beloved Anne Rice series, Mayfair Witches, is a streaming hit ahead of the show's return.
+---------
+
+# 'Avengers: Secret Wars': 10 Major Characters From the Comic, Ranked by How Likely They Are To Appear
+
+Movie Lists, Avengers: Secret Wars, Marvel Cinematic Universe, Superhero
+
+Wed, 30 Dec 2026 03:00:30 GMT
+
+https://movieweb.com/avengers-secret-wars-comic-characters-appearance/
+
+Miles Morales might be a long shot, but Thanos is a strong contender.
+---------
+
+# ’Peanuts’s Unforgettable Quote on Mortality Remains Unbeaten After 48 Years
+
+Features, Peanuts, comics, Comedy
+
+Wed, 30 Dec 2026 02:30:20 GMT
+
+https://movieweb.com/peanuts-snoopy-mortality-quote/
+
+It continues the comic strip's trend of using sports to unpack deeper subjects.
+---------
+
+# Gary Oldman & Dermot Mulroney's 99-Minute R-Rated Action Thriller Is Making a Comeback on Streaming
+
+Movie News, The Courier, Paramount Plus, Hot on Streaming, Gary Oldman, Action
+
+Wed, 30 Dec 2026 02:00:20 GMT
+
+https://movieweb.com/the-courier-stream-paramount-december-2026/
+
+"What is Gary Oldman doing in this?" wrote one RT user.
+---------
+
 # 10 Greatest Black Bulls Moments in Black Clover
 
 Anime, Black Clover
