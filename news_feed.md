@@ -1,3 +1,421 @@
+# 6 Sci-Fi Book Series With the Best Lore, Ranked
+
+Books
+
+Thu, 31 Dec 2026 02:00:21 GMT
+
+https://screenrant.com/sci-fi-book-series-best-lore-ranked/
+
+A selection of sci-fi book series with rich lore, from Dune and Foundation to The Expanse and Known Space.
+---------
+
+# Animal Crossing Survival Horror Replacement Arrives February 2027
+
+Gaming, Animal Crossing, PC, Steam
+
+Thu, 31 Dec 2026 02:00:21 GMT
+
+https://screenrant.com/animal-crossing-horror-themed-replacement-february-2027/
+
+Animal Crossing fans looking for a little bit of horror in their lives will want to check out this upcoming release in February 2027.
+---------
+
+# Netflix’s 6-Part Psychological Thriller Miniseries About A Real Spy Is A Perfect One-Night Binge
+
+Streaming TV, Masked Recs
+
+Thu, 31 Dec 2026 02:00:21 GMT
+
+https://screenrant.com/netflix-the-spy-sacha-baron-cohen-6-part-psychological-thriller-perfect-binge/
+
+The Spy stars Sacha Baron Cohen as real-life secret agent Eli Cohen in a gripping 6-part Netflix psychological thriller ideal for a one-night binge.
+---------
+
+# Prime Video's 24-Episode High Fantasy Series Delivers Stunning Costumes & Visuals
+
+Streaming TV, Masked Recs
+
+Thu, 31 Dec 2026 01:45:21 GMT
+
+https://screenrant.com/the-wheel-of-time-prime-video-fantasy-costumes-visuals/
+
+Selling a fantasy is all about the visuals, and there's one Prime Video TV series that succeeded in this in a way that reinforces a fantastic lore.
+---------
+
+# Thanos’ Return In Avengers: Secret Wars Looks Inevitable Now
+
+Superheroes, Thanos, Avengers: Secret Wars, Marvel Cinematic Universe
+
+Thu, 31 Dec 2026 01:10:21 GMT
+
+https://screenrant.com/thanos-avengers-secret-wars-mcu-return-inevtable/
+
+Following some surprise appearances in Avengers: Doomsday, a Thanos return in Avengers: Secret Wars is feeling even more likely next year.
+---------
+
+# 8 YA Books Better Than Harry Potter
+
+Books, Harry Potter, Fantasy
+
+Thu, 31 Dec 2026 01:00:21 GMT
+
+https://screenrant.com/ya-books-better-than-harry-potter/
+
+Harry Potter will likely always be a smash-hit YA fantasy franchise, but these books prove there are better novels out there waiting to be read.
+---------
+
+# 23 Years Later, It Still Feels Too Soon To Reboot Battlestar Galactica
+
+Classic TV, Battlestar Galactica
+
+Thu, 31 Dec 2026 01:00:21 GMT
+
+https://screenrant.com/battlestar-galactica-reboot-too-soon/
+
+It has been 23 years since the premiere of 2004’s Battlestar Galactica, but, somehow, it still feels too soon for another reboot of the franchise.
+---------
+
+# 10 Most Overpowered Anime Characters Who Are Basically Unkillable
+
+Anime
+
+Thu, 31 Dec 2026 00:30:22 GMT
+
+https://screenrant.com/most-overpowered-anime-characters-unkillable/
+
+Many anime heroes and villains boast incredible strength, but these overpowered characters stand apart thanks to being virtually impossible to kill.
+---------
+
+# 20 Years Later, Mistborn: The Final Empire's Best Line Still Lands
+
+Books, Mistborn
+
+Thu, 31 Dec 2026 00:00:21 GMT
+
+https://screenrant.com/mistborn-final-empire-best-line-20-years-later/
+
+One quote on hope and resistance in Brandon Sanderson's The Final Empire remains a defining Mistborn message, even 20 years later.
+---------
+
+# Matthew McConaughey's Yellowstone Meets Fargo Crime Thriller Is Hulu's No. 1 Movie in America
+
+Movies, The Rivals of Amziah King, Hulu, matthew mcconaughey
+
+Thu, 31 Dec 2026 02:00:32 GMT
+
+https://www.cbr.com/the-rivals-of-amziah-king-hulu-streaming-success-december-2026/
+
+The Rivals of Amziah King is topping the streaming charts.
+---------
+
+# Paul Atreides's Age in Dune, Explained
+
+Movies, Dune
+
+Thu, 31 Dec 2026 02:00:18 GMT
+
+https://www.cbr.com/paul-atreides-age-dune/
+
+With the fractured state of the world he lives in, Paul Atreides has to grow up quickly, but his age at the start of Dune is surprisingly young.
+---------
+
+# 10 Best Loki Quotes From the TV Series
+
+TV, Disney+, Loki, Marvel Cinematic Universe
+
+Thu, 31 Dec 2026 02:00:18 GMT
+
+https://www.cbr.com/loki-best-quotes-mcu-disney/
+
+Loki has always been one of Marvel's cleverest characters, and when given his own series, he delivered plenty of quoteworthy lines.
+---------
+
+# Dune 3 Officially Outpaces Dune 2 With 2 Major Box Office Milestones in Just 13 Days
+
+Movies, Dune: Part Three, Dune: Part Two, Dune
+
+Thu, 31 Dec 2026 01:49:30 GMT
+
+https://www.cbr.com/dune-3-outpaces-dune-2-major-box-office-milestones/
+
+Dune: Part Three is breaking box office records.
+---------
+
+# 5 Unplayable GameCube Platformers That Were Once Considered Masterpieces
+
+Games, Nintendo, Video Games, Gaming
+
+Thu, 31 Dec 2026 01:45:18 GMT
+
+https://www.cbr.com/unplayable-gamecube-platformers-once-considered-masterpieces/
+
+Are GameCube platformers like Super Mario Sunshine and Shadow the Hedgehog the masterpieces fans make them out to be?
+---------
+
+# Avengers: Doomsday Gets a 4-Part Companion Series on Disney+
+
+TV, Avengers: Doomsday, Disney+, Marvel
+
+Thu, 31 Dec 2026 01:41:13 GMT
+
+https://www.cbr.com/avengers-doomsday-companion-series-marvel-recap-disney-plus/
+
+Marvel Recap delves into the history of some of the franchise's favorite characters.
+---------
+
+# 10 Greatest Thriller Books of All Time, According to Goodreads
+
+Books, Thriller
+
+Thu, 31 Dec 2026 01:30:18 GMT
+
+https://www.cbr.com/best-thriller-books-goodreads-ranked-list/
+
+Goodreads users voted for their favorite thriller books of all time, and these are the novels that made the cut.
+---------
+
+# Legendary 31-Year-Old Space Western Gets Surprise Praise From Avengers: Doomsday Star
+
+Anime, Avengers, Avengers: Doomsday, Trigun Stampede, Trigun
+
+Thu, 31 Dec 2026 01:25:18 GMT
+
+https://www.cbr.com/trigun-stampede-james-marsden-praise/
+
+Avengers: Doomsday Star James Marsden cites a '90s-era space western as one of his favorite anime works -- and its not Cowboy Bebop.
+---------
+
+# 5 Near-Perfect Anime to Watch in 2027
+
+Anime, Innovation, Spice and Wolf: Merchant Meets the Wise Wolf, Gachiakuta
+
+Thu, 31 Dec 2026 01:15:18 GMT
+
+https://www.cbr.com/near-perfect-anime-watch-2027/
+
+With 2027 bringing a roster of new anime releases, it's the best time to catch up with some near-perfect anime that promise fresh comebacks.
+---------
+
+# Harry Potter Officially Breaks Another All-Time Streaming Record, but Not on HBO Max
+
+TV, Harry Potter
+
+Thu, 31 Dec 2026 01:08:24 GMT
+
+https://www.cbr.com/harry-potter-streaming-record-canada/
+
+Harry Potter just can't stop breaking records with its TV series reboot.
+---------
+
+# ’Landman’s Billy Bob Thornton Has a Bingeable No. 1 Legal Thriller on Netflix
+
+TV News, Goliath, Billy Bob Thornton, Landman, Netflix
+
+Thu, 31 Dec 2026 02:00:18 GMT
+
+https://collider.com/billy-bob-thornton-goliath-streaming-success-netflix-december-2026/
+
+Landman star Billy Bob Thornton leads the Netflix’s #1 show, Goliath, which is being binged by fans across America.
+---------
+
+# Ridley Scott’s Very TV-MA Sci-Fi Series Finally Returns in 2027
+
+TV News, Alien: Earth, Ridley Scott, Sci-Fi, Hulu
+
+Thu, 31 Dec 2026 01:45:18 GMT
+
+https://collider.com/alien-earth-season-2-release-window-2027-ridley-scott/
+
+Ridley Scott's very TV-MA sci-fi series finally returns in 2027 with its second season. Find out more details here.
+---------
+
+# ‘Gavin and Stacey’ Revival Gets a Grim Update From Co-Creator
+
+TV News, Gavin & Stacey, Comedy, BBC, James Corden
+
+Thu, 31 Dec 2026 01:30:19 GMT
+
+https://collider.com/gavin-and-stacey-return-not-happening-ruth-jones/
+
+A potential return for Gavin and Stacey has been dealt a crushing blow from series co-creator Ruth Jones.
+---------
+
+# Pennywise Loses His Streaming Crown to HBO’s ‘Harry Potter’ Reboot
+
+TV News, Harry Potter, HBO, Stephen King, It: Welcome to Derry
+
+Thu, 31 Dec 2026 01:15:18 GMT
+
+https://collider.com/hbo-harry-potter-overtakes-it-welcome-to-derry-streaming-success-december-2026/
+
+The viewership for HBO's Harry Potter dwarfed the figures posted by the premiere episode of It: Welcome to Derry. Find out more.
+---------
+
+# Every Season of 'Emily in Paris,' Ranked
+
+TV, Emily in Paris, Netflix, Lily Collins, Romance
+
+Thu, 31 Dec 2026 01:06:18 GMT
+
+https://collider.com/emily-in-paris-seasons-ranked/
+
+Across six seasons, Emily in Paris transported audiences to Europe as Lily Collins’ titular character made a name for herself in the Netflix romance.
+---------
+
+# 'Avengers: Secret Wars’ Is Officially Following in the Footsteps of Clint Eastwood's Best Western
+
+Movie News, Avengers: Doomsday, Avengers: Secret Wars, Russo Brothers, Chris Evans
+
+Thu, 31 Dec 2026 01:00:18 GMT
+
+https://collider.com/avengers-secret-wars-filming-location-clint-eastwood-the-good-the-bad-the-ugly/
+
+Avengers: Secret Wars' first filming location has been revealed, and Marvel's heroes will share the screen with a familiar Clint Eastwood locale.
+---------
+
+# Prime Video Quietly Released the Best 16-Episode Sci-Fi Series of the Century
+
+TV Features, Undone, Prime Video, Bob Odenkirk, BoJack Horseman
+
+Thu, 31 Dec 2026 00:57:18 GMT
+
+https://collider.com/prime-video-quietly-released-the-best-16-episode-sci-fi-series-of-the-century/
+
+In 2019, Prime Video released Undone, a sci-fi dramedy that is more than worth a watch.
+---------
+
+# 'Harry Potter’s New Dumbledore Was Reduced to Tears By HBO’s Adaptation
+
+TV News, Harry Potter, John Lithgow, HBO, Fantasy
+
+Thu, 31 Dec 2026 00:45:18 GMT
+
+https://collider.com/hbo-harry-potter-series-john-lithgow-review/
+
+John Lithgow, who played Dumbledore in HBO's Harry Potter reboot, has given a glowing review of the new series.
+---------
+
+# ‘Dune: Part Three’ Officially Defeats Star Wars at the Box Office
+
+Movie News, Dune: Part Three, Box Office, The Mandalorian and Grogu, Star Wars
+
+Thu, 31 Dec 2026 00:30:18 GMT
+
+https://collider.com/dune-part-three-overtakes-star-wars-mandalorian-and-grogu-box-office/
+
+Denis Villeneuve's Dune: Part Three has officially overtaken the worldwide box-office haul of the biggest Star Wars flop in less than two weeks.
+---------
+
+# Taylor Sheridan’s 3-Part Action Spy Thriller Is So Good, It Deserves a Rewatch
+
+TV Features, Lioness, Taylor Sheridan, Action, Paramount
+
+Thu, 31 Dec 2026 00:25:18 GMT
+
+https://collider.com/taylor-sheridan-lioness-zoe-saldana-action-spy-thriller/
+
+Taylor Sheridan's Lioness series offers many twists and turns. The Paramount+ show stars Zoe Saldaña and follows a top-secret CIA program.
+---------
+
+# 'Lost' and 'Twin Peaks' Are Good, But TV's Best Sci-Fi Thriller Scores Over 188 Million Views on Netflix
+
+TV News, From, Netflix, Hot on Streaming, Lost, Twin Peaks, Sci-Fi
+
+Thu, 31 Dec 2026 00:30:21 GMT
+
+https://movieweb.com/from-stream-netflix-december-2026/
+
+The 4-part sci-fi series has a better Rotten Tomatoes score than 'Lost,' 'Twin Peaks,' and even 'The X-Files.'
+---------
+
+# The 10 Worst MCU Movies, Ranked By How Much Potential They Had
+
+Movie Lists, Marvel Cinematic Universe, Iron Man 2, Superhero, Thor: Love and Thunder, Avengers: Doomsday, Doctor Strange In the Multiverse of Madness, Eternals, Captain America: Brave New World, Thor: The Dark World, Ant-Man and the Wasp: Quantumania, The Marvels, Black Widow
+
+Thu, 31 Dec 2026 00:00:20 GMT
+
+https://movieweb.com/worst-mcu-movies-wasted-potential/
+
+Based on talent and past projects, these Marvel movies should have been great.
+---------
+
+# 'Avengers: Doomsday' Cameo Actor Calls For Restoration of Unreleased Marvel Movie 32 Years Later
+
+Movie News, Fantastic Four (1994), Marvel Cinematic Universe, Superhero
+
+Wed, 30 Dec 2026 23:22:28 GMT
+
+https://movieweb.com/avengers-doomsday-joseph-culp-fantastic-four-1994/
+
+Long before 'Iron Man' ignited the Marvel Cinematic Universe, this film came and went in total silence.
+---------
+
+# Alan Ritchson's Hit Action Thriller Makes Streaming Chart Return With 304 Million Minutes Viewed
+
+TV News, Reacher, Alan Ritchson, Prime Video, Action, Adventure, Crime, Drama, Mystery, Thriller
+
+Wed, 30 Dec 2026 23:12:31 GMT
+
+https://movieweb.com/reacher-nielsen-top-10-streaming-december-2026/
+
+Along with 'War Machine' and 'The Man with the Bag,' Alan Ritchson's most notable project returned to the streaming charts to close out 2026.
+---------
+
+# Scott Eastwood & Sylvester Stallone's 95-Minute Action Flop Remains One of Streaming's Biggest Hits
+
+Movie News, Scott Eastwood, Sylvester Stallone, Alarum, Action, Thriller, Hot on Streaming, STARZ
+
+Wed, 30 Dec 2026 23:00:20 GMT
+
+https://movieweb.com/alarum-eastwood-stallone-stream-starz-december-2026/
+
+Despite its critical reception, the Eastwood-Stallone thriller continues to thrive on streaming.
+---------
+
+# Apple TV's 7-Episode Psychological Thriller Miniseries Is a Rare Show That's Better Than the Book
+
+Features, Disclaimer, Apple TV, Thriller
+
+Wed, 30 Dec 2026 23:00:20 GMT
+
+https://movieweb.com/disclaimer-apple-tv-book-comparison/
+
+Apple TV's psychological thriller series improves upon the book it's based on with stellar performances and a shocking finale.
+---------
+
+# 'Avengers: Doomsday' Officially Ends an Era for James Cameron’s Classic After Nearly 29 Years
+
+Movie News, Avengers: Doomsday, Titanic, James Cameron, Box Office Milestones
+
+Wed, 30 Dec 2026 22:54:26 GMT
+
+https://movieweb.com/avengers-doomsday-titanic-box-office/
+
+The MCU's latest has dethroned an Academy Award-winning box office icon.
+---------
+
+# 'Ted Lasso' & 'Silo' Are Good, But Apple's Near-Perfect 10-Part Thriller Beats Them Both on Streaming
+
+TV News, Widow's Bay, Hot on Streaming, Ted Lasso, Silo, Thriller, Apple TV
+
+Wed, 30 Dec 2026 22:00:21 GMT
+
+https://movieweb.com/widows-bay-biggest-streaming-series-apple-tv-2026/
+
+Apple TV's biggest streaming hit of the year has accomplished something rare by winning over both critics and audiences.
+---------
+
+# Paramount's New 98-Minute Adventure Movie Faces Box Office Trouble Despite Opening in Over 3,000 Theaters
+
+Movie News, The Angry Birds Movie 3, Comedy, Box Office Milestones
+
+Wed, 30 Dec 2026 21:54:21 GMT
+
+https://movieweb.com/the-angry-birds-movie-3-box-office-december-2026/
+
+A new 98-minute family adventure movie has stumbled at the box office.
+---------
+
 # Vin Diesel’s Cult Favorite Sci-Fi Franchise Gets New Return Timeline Update
 
 Movies, Riddick: Furya, The Chronicles of Riddick, Vin Diesel
