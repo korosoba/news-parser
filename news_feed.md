@@ -1,3 +1,443 @@
+# Every Avengers vs X-Men Fight In Doomsday, Ranked
+
+Superheroes, Avengers: Doomsday, Marvel Cinematic Universe, X-Men
+
+Thu, 31 Dec 2026 22:55:21 GMT
+
+https://screenrant.com/every-avengers-vs-x-men-fight-in-doomsday-ranked/
+
+While there are some pretty impressive 1v1 fights in Avengers: Doomsday involving the X-Men of the Fox Universe, some are not so great.
+---------
+
+# Taylor Sheridan’s Involvement In Hit Yellowstone Spinoff Clarified By Showrunner
+
+TV, Marshals, Yellowstone, Taylor Sheridan
+
+Thu, 31 Dec 2026 22:30:26 GMT
+
+https://screenrant.com/taylor-sheridan-marshals-yellowstone-involvement-clarified-spencer-hudnut/
+
+Taylor Sheridan may have launched Yellowstone, but he didn’t create every spinoff. Now his involvement in one of those shows has been revealed.
+---------
+
+# MCU Jean Grey's Age Confirmation Is A Great Sign For Marvel's X-Men Reboot
+
+Movies, Marvel Cinematic Universe, X-Men, Spider-Man: Brand New Day
+
+Thu, 31 Dec 2026 22:30:21 GMT
+
+https://screenrant.com/mcu-jean-grey-age-confirmation-great-sign-x-men-reboot/
+
+Marvel’s confirmation of Jean Grey’s age in Spider-Man: Brand New Day could be a very promising sign for the MCU’s upcoming X-Men reboot.
+---------
+
+# 6 X-Men Heroes And Villains Stronger Than Jean Grey's Phoenix
+
+Comics, X-Men, jean grey
+
+Thu, 31 Dec 2026 22:30:21 GMT
+
+https://screenrant.com/x-men-heroes-villains-stronger-jean-grey-phoenix/
+
+Jean Grey’s Phoenix is one of Marvel’s deadliest forces, yet these X-Men heroes and villains possess enough power to overpower her.
+---------
+
+# Caroline Thompson, Beloved Nightmare Before Christmas & Edward Scissorhands Writer, Dies At 70
+
+Movies, The Nightmare Before Christmas, Edward Scissorhands
+
+Thu, 31 Dec 2026 22:11:13 GMT
+
+https://screenrant.com/caroline-thompson-death-obituary/
+
+One of the entertainment industry's most critically acclaimed and beloved screenwriters, Caroline Thompson, has sadly passed away.
+---------
+
+# This Free Steam RPG Is Secretly One Of 2026's Best Games
+
+Gaming, Steam
+
+Thu, 31 Dec 2026 22:00:21 GMT
+
+https://screenrant.com/steam-free-rpg-2026-hidden-gem/
+
+Play Heartfall free on Steam, a branching visual novel RPG with 400,000 words and an Overwhelmingly Positive rating.
+---------
+
+# Netflix's 6-Episode Historical Drama Miniseries Is So Good, It Demands A Rewatch
+
+Streaming TV, Masked Recs
+
+Thu, 31 Dec 2026 22:00:21 GMT
+
+https://screenrant.com/queen-charlotte-bridgerton-netflix-historical-miniseries-rewatch/
+
+Netflix's six-episode historical miniseries is a moving exploration of duty, love, and heartbreak. Few shows are as rewatchable as this one.
+---------
+
+# 7 Isaac Asimov Books Every Sci-Fi Fan Should Read At Least Once
+
+Books, Sci-Fi
+
+Thu, 31 Dec 2026 22:00:21 GMT
+
+https://screenrant.com/isaac-asimov-books-sci-fi-fans-should-read/
+
+Few, if any, sci-fi authors have influenced the genre like Isaac Asimov, and these books are the must-read gateways into his unique genius.
+---------
+
+# Most Anticipated Horror Movies Coming In 2027, Including The Exorcist: Martyrs
+
+Movies, The Exorcist: Martyrs
+
+Thu, 31 Dec 2026 22:00:21 GMT
+
+https://screenrant.com/most-anticipated-horror-movies-2027/
+
+From iconic franchise returns to terrifying original stories from visionary auteurs, these are the 10 horror movies to be excited for in 2027.
+---------
+
+# 10 Greatest One-Shot Comics Ever Published
+
+Comics
+
+Thu, 31 Dec 2026 21:45:21 GMT
+
+https://screenrant.com/best-one-shot-comics-of-all-time/
+
+These are some of the greatest one-shot comics ever created.
+---------
+
+# Netflix's Canceled Stranger Things Replacement Is Officially 1 of 2026's Most-Watched Shows
+
+TV, The Boroughs
+
+Thu, 31 Dec 2026 22:42:36 GMT
+
+https://www.cbr.com/the-boroughs-netflix-streaming-success-cancellation/
+
+Fans are still baffled about why Netflix canceled one of the most popular new shows of the year.
+---------
+
+# 10 Best '80s Games, Ranked Once and for All
+
+Games, Video Games, Arcade Games
+
+Thu, 31 Dec 2026 22:15:18 GMT
+
+https://www.cbr.com/best-80s-games-all-time-list/
+
+Pac-Man and Tetris are among the greatest games released in the '80s.
+---------
+
+# Prime Video's John Wick Meets Man on Fire Action Thriller Is a Streaming Hit 12 Years Later
+
+Movies, Falcon Rising, Prime Video, Action
+
+Thu, 31 Dec 2026 22:00:18 GMT
+
+https://www.cbr.com/falcon-rising-action-prime-video-streaming-success-december-2026/
+
+This pre-John Wick revenge thriller is rising on the streaming charts.
+---------
+
+# 32 Years Later, Sega Saturn Gets Major New Hardware Upgrade
+
+Games, Sega Genesis
+
+Thu, 31 Dec 2026 22:00:18 GMT
+
+https://www.cbr.com/32-years-later-sega-saturn-gets-major-new-hardware-upgrade/
+
+The Sega Saturn might be 32-years-old, but that isn't stopping fans from adding major quality-of-life updates that make the console feel fresh.
+---------
+
+# 10 Disney Movies That Are Almost Perfect, Ranked
+
+Movies, Disney
+
+Thu, 31 Dec 2026 22:00:18 GMT
+
+https://www.cbr.com/disney-movies-that-are-almost-perfect-ranked/
+
+These ten beloved Disney films have a few flaws that keep them from being completely perfect.
+---------
+
+# Bob Odenkirk's R-Rated Action Sequel Is Coming to Peacock in January
+
+Movies, Nobody 2, Peacock, Nobody
+
+Thu, 31 Dec 2026 22:00:18 GMT
+
+https://www.cbr.com/nobody-2-coming-peacock-january-2027/
+
+Nobody 2 gets a new streaming home in 2027.
+---------
+
+# Jon Bernthal's 6-Part Netflix Thriller Is Officially the Most-Watched TV Show of 2026
+
+TV, His & Hers, Netflix, jon bernthal
+
+Thu, 31 Dec 2026 21:58:42 GMT
+
+https://www.cbr.com/his-hers-netflix-most-watched-tv-show-2026/
+
+Jon Bernthal's Netflix series couldn't be matched all year long after its debut.
+---------
+
+# Solo Leveling Webtoon Officially Ends After 12 Episodes
+
+Anime, Solo Leveling
+
+Thu, 31 Dec 2026 21:41:18 GMT
+
+https://www.cbr.com/solo-leveling-karma-moments-in-between-end/
+
+Solo Leveling: Karma's webtoon side-story Moments in Between has reached its conclusory episode ahead of the game's projected March 2027 release date.
+---------
+
+# Star Trek's Best Chekov Quote Hits Harder Than Ever
+
+Movies, Star Trek
+
+Thu, 31 Dec 2026 21:30:18 GMT
+
+https://www.cbr.com/star-trek-chekov-best-quote-franchise-history/
+
+The tragic passing of Walter Koenig makes one of Chekov's greatest lines take on a deeper resonance as part of his Star Trek legacy.
+---------
+
+# Disney Officially Says Goodbye to a 52-Year Era
+
+Movies, Disney, bob iger
+
+Thu, 31 Dec 2026 21:15:19 GMT
+
+https://www.cbr.com/bob-iger-steps-down-disney-board-directors-december-2026/
+
+One of Disney's longest-serving leaders is officially stepping down, marking the end of an era for the company after more than half a century.
+---------
+
+# 5 Apple TV Thriller Shows With No Bad Seasons, Ranked
+
+TV, Apple TV, Thriller, Nocturne, Severance
+
+Thu, 31 Dec 2026 22:52:18 GMT
+
+https://collider.com/apple-tv-thriller-shows-no-bad-seasons-ranked/
+
+From the crime drama Nocturne to the dystopian sci-fi series Severance, these Apple TV thriller shows don't feature a single bad season.
+---------
+
+# The 10 Best-Loved Movies of All Time, Ranked
+
+Movie, The Lion King, The Dark Knight, The Godfather, Titanic
+
+Thu, 31 Dec 2026 22:45:19 GMT
+
+https://collider.com/best-loved-movies-all-time-ranked/
+
+From The Wizard of Oz to The Shawshank Redemption, these audience favorites show why certain films stay close to our hearts for years.
+---------
+
+# Goodreads and Libby Team Up for a Massive 2027 Reading Challenge
+
+Books and Comics News, Books, Thriller, Romance, Sci-Fi
+
+Thu, 31 Dec 2026 22:30:19 GMT
+
+https://collider.com/goodreads-libby-2027-reading-challenge-150-books/
+
+Goodreads and Libby announce Libby’s List, a free library reading challenge running January 1 through March 31, 2027.
+---------
+
+# Jason Statham’s 2026 Action Thriller Officially Revived as a Prime Video Hit
+
+Movie News, Shelter, Jason Statham, Prime Video, Ric Roman Waugh
+
+Thu, 31 Dec 2026 22:30:19 GMT
+
+https://collider.com/jason-statham-shelter-streaming-success-prime-video-december-2026/
+
+Jason Statham's very R-rated action thriller officially reaches 200 days as a streaming hit on Prime Video. Find out more details here.
+---------
+
+# Bryan Fuller’s 2-Part Cancelled Fantasy Masterpiece Still Has a Chance for a Revival
+
+TV Features, Bryan Fuller, Pushing Daisies, Lee Pace, Anna Friel
+
+Thu, 31 Dec 2026 22:27:19 GMT
+
+https://collider.com/pushing-daisies-bryan-fuller-season-3-streaming/
+
+Pushing Daisies creator Bryan Fuller reveals a Season 3 pitch, but he faces challenges in finding a streaming platform for the beloved show's revival.
+---------
+
+# The 5 Best Language Systems in Fantasy Books, Ranked
+
+Books and Comics, Books, Fantasy, The Lord of the Rings, The Stormlight Archive
+
+Thu, 31 Dec 2026 22:19:18 GMT
+
+https://collider.com/best-fantasy-book-languages-ranked/
+
+The Lord of the Rings' Sindarin and The Stormlight Archive's Alethi are among the best, most fleshed-out and extensive languages in fantasy books.
+---------
+
+# 15 Perfect Movie Opening Scenes That Hook You in Minutes
+
+Movie, The Dark Knight, Inglourious Basterds, Trainspotting, Scream
+
+Thu, 31 Dec 2026 22:10:18 GMT
+
+https://collider.com/perfect-movie-opening-scenes-ranked/
+
+Some of the best opening scenes of all time can be found in iconic movies like The Dark Knight, Scream, and Indiana Jones and the Last Crusade.
+---------
+
+# ‘Project Hail Mary’ Sequel Plans Get a Reality Check
+
+Movie News, Project Hail Mary, Ryan Gosling, Drew Goddard, Andy Weir
+
+Thu, 31 Dec 2026 22:00:18 GMT
+
+https://collider.com/project-hail-mary-2-sequel-update-drew-goddard-andy-weir/
+
+Will Project Hail Mary 2 happen? Drew Goddard discusses a potential Ryan Gosling sequel and Andy Weir’s future book plans.
+---------
+
+# Harry Potter’s Draco Malfoy Replacement Reveals Original Star’s Advice
+
+TV News, Harry Potter, Tom Felton, Fantasy, Harry Potter and the Sorcerer's Stone
+
+Thu, 31 Dec 2026 22:00:18 GMT
+
+https://collider.com/hbo-harry-potter-series-tom-felton-draco-malfoy-advice/
+
+Lox Pratt reveals Tom Felton’s advice for playing Draco Malfoy in HBO’s new Harry Potter series.
+---------
+
+# The 10 Best Hidden Gem Thrillers of 2026, Ranked
+
+Movie, Thriller, Paper Tiger, Dead Man's Wire, Your Mother Your Mother Your Mother
+
+Thu, 31 Dec 2026 21:57:18 GMT
+
+https://collider.com/best-thrillers-2026-hidden-gem-ranked/
+
+While 2026 saw the release of many exceptional well-crafted thrillers, films like Motor City, Is God Is, and Paper Tiger deserved more recognition.
+---------
+
+# Prime Video's Near-Perfect Sci-Fi Action Hit Officially Crowned One of the Biggest Shows of 2026
+
+TV News, Fallout, Prime Video, Science Fiction
+
+Thu, 31 Dec 2026 22:03:50 GMT
+
+https://movieweb.com/fallout-nielsen-ratings-2026/
+
+The show's first season was was nominated for 17 Primetime Emmy Awards.
+---------
+
+# It's Officially the End of an Era for Harlan Coben at Netflix
+
+Features, Thriller, Harlan Coben, Netflix
+
+Thu, 31 Dec 2026 22:00:20 GMT
+
+https://movieweb.com/harlan-coben-release-change-2027/
+
+A new mystery is still on the way, but its arrival date tells a different story about Netflix's plans for the bestselling author.
+---------
+
+# Forget 'Band of Brothers,' This 58-Episode Military Thriller Is Officially a Free Streaming Hit
+
+TV News, Tour of Duty, Hot on Streaming, Band of Brothers, War, Thriller
+
+Thu, 31 Dec 2026 22:00:20 GMT
+
+https://movieweb.com/tour-of-duty-streaming-free-december-2026/
+
+Premiering 14 years before 'Band of Brothers,' this three-season military thriller remains a favorite among viewers thanks to its emotional stories.
+---------
+
+# Jake Gyllenhaal's Return in Cult Classic Sci-Fi Thriller Sequel Officially Addressed 25 Years Later
+
+Movie News, Noir, Sci-Fi, Jake Gyllenhaal, Donnie Darko
+
+Thu, 31 Dec 2026 21:02:48 GMT
+
+https://movieweb.com/donnie-darko-sequel-jake-gyllenhaal/
+
+Richard Kelly says we've not seen the last 'Donnie Darko.'
+---------
+
+# All 11 MCU Series From Before Disney+, Ranked
+
+TV Lists, Marvel Cinematic Universe, Action, The Punisher, Daredevil
+
+Thu, 31 Dec 2026 21:00:21 GMT
+
+https://movieweb.com/mcu-tv-series-ranked/
+
+Marvel's early television ventures ranged from disappointing to excellent, and the best of them produced characters still in the MCU.
+---------
+
+# Taylor Sheridan's Best Franchise Officially Dominated 2026 Television With 2 New Spin-Offs
+
+TV News, Taylor Sheridan, Marshals, Drama, Luke Grimes, Dutton Ranch, Landman, Paramount Plus
+
+Thu, 31 Dec 2026 20:20:38 GMT
+
+https://movieweb.com/yellowstone-dutton-ranch-marshals-2026-charts/
+
+Taylor Sheridan dominated the most-watched TV rankings in 2026.
+---------
+
+# Prime's New Live-Action High Fantasy Series Is the Perfect Successor to 2 Streaming Mega Hits
+
+Features, Prime Video, God of War, Fantasy, Game Of Thrones, The Last of Us
+
+Thu, 31 Dec 2026 20:00:21 GMT
+
+https://movieweb.com/god-of-war-upcoming-tease/
+
+After several high-profile fantasy cancellations, Prime Video might finally have an adaptation with the right ingredients to go the distance.
+---------
+
+# Zach Braff's New Near-Perfect Crime Thriller Is Officially a Top 10 Streaming Hit on Prime Video
+
+Movie News, Zach Braff, Hot on Streaming, Crime, Thriller
+
+Thu, 31 Dec 2026 20:00:21 GMT
+
+https://movieweb.com/clean-hands-zach-braff-streaming-prime-video-december-2026/
+
+Zach Braff proves he's good for more than just a few laughs in an emotionally charged thriller that's rated 91% on Rotten Tomatoes.
+---------
+
+# Hailee Steinfeld's Superhero Sequel Named One of Next Year's Most Anticipated Movies
+
+Movie News, Spider-Man: Beyond the Spider-Verse, Hailee Steinfeld, Animation, Phil Lord, Chris Miller
+
+Thu, 31 Dec 2026 19:55:39 GMT
+
+https://movieweb.com/spider-man-beyond-the-spider-verse-most-anticipated-2027/
+
+The long-awaited conclusion is set to hit theaters in 2027.
+---------
+
+# Robert Eggers' 'Werwulf' Officially Denied Major Theatrical Release Due to "Extreme" Elements
+
+Movie News, Werwulf, Horror
+
+Thu, 31 Dec 2026 19:54:31 GMT
+
+https://movieweb.com/werwulf-india-release-denied/
+
+The film has sparked considerable discussion regarding its subject matter.
+---------
+
 # Today's Wordle Hints & Answer - December 31, 2026 (Puzzle #2021)
 
 Gaming, Wordle, Mobile
