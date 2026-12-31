@@ -1,3 +1,366 @@
+# One Of The 21st Century's Best Sci-Fi Thriller Shows Officially Ends In 2027
+
+TV, Sci-Fi
+
+Thu, 31 Dec 2026 08:00:21 GMT
+
+https://screenrant.com/paradise-ending-best-sci-fi-thriller-shows/
+
+Season one earned 86% on Rotten Tomatoes while the second climbed to 90%, but Hulu is right to end this sci-fi masterpiece with 2027's season 3.
+---------
+
+# Nintendo Switch 100+ Hour Free-To-Play RPG Is Worth Your Time
+
+Gaming, Nintendo Switch, Nintendo Switch 2
+
+Thu, 31 Dec 2026 08:00:21 GMT
+
+https://screenrant.com/nintendo-switch-free-100-hour-rpg-warframe/
+
+If you're looking for something new to play on your Nintendo Switch without spending a penny, this massive RPG can keep you busy for months.
+---------
+
+# Hit Xbox, Steam Game Officially Being Delisted In 2027
+
+Gaming, Steam, Xbox, PC
+
+Thu, 31 Dec 2026 07:30:22 GMT
+
+https://screenrant.com/xbox-steam-game-delisting-call-of-sentinels-2027/
+
+Fans of Hades and Vampire Survivors might want to take a closer look at this overlooked roguelite while it's still available on Xbox and PC.
+---------
+
+# Elden Ring Quietly Announces Three New Events For 2027
+
+Gaming, Elden Ring, Elden Ring: Tarnished Edition, Elden Ring: Shadow of the Erdtree, PC
+
+Thu, 31 Dec 2026 07:00:21 GMT
+
+https://screenrant.com/elden-ring-2027-symphony-dates-edmonton/
+
+Elden Ring fans can mark their calendars for three new upcoming events in 2027, which were just announced without much fanfare.
+---------
+
+# Sherlock Holmes Meets Dark Fantasy In Prime Video's 18-Episode Series
+
+Streaming TV, Masked Recs
+
+Thu, 31 Dec 2026 07:00:21 GMT
+
+https://screenrant.com/carnival-row-prime-video-sherlock-holmes-dark-fantasy/
+
+Alongside the many direct adaptations of Arthur Conan Doyle's stories sits a unique fantasy tale tailor-made to delight Sherlock Holmes fans.
+---------
+
+# Steam's Latest Free Game Already Has 100% Positive Reviews
+
+Gaming, Steam, PC
+
+Thu, 31 Dec 2026 06:30:20 GMT
+
+https://screenrant.com/steam-free-game-count-your-sheep/
+
+Steam just dropped a new free game that's a real hidden gem, incredibly simple yet fun, and has 100% positive reviews as of this writing.
+---------
+
+# All 23 Episodes Of HBO's 10/10 Fantasy Series Excel At Worldbuilding
+
+Classic TV, Masked Recs
+
+Thu, 31 Dec 2026 06:30:20 GMT
+
+https://screenrant.com/his-dark-materials-fantasy-worldbuilding/
+
+The BBC and HBO's 23-episode, three-season fantasy epic is an incredible adaptation that excels at establishing its inventive and fantastical worlds.
+---------
+
+# Magic: The Gathering's Biggest Card Price Spikes This Week (December 31)
+
+Gaming, Magic: The Gathering, PC
+
+Thu, 31 Dec 2026 06:00:21 GMT
+
+https://screenrant.com/magic-the-gathering-biggest-card-price-spikes-december-31/
+
+These Magic: The Gathering cards saw a huge price spike this week, with two cards jumping over 1,000% and vintage foils making a comeback.
+---------
+
+# Prime Video's 16-Episode Sci-Fi Series Is An Achievement In Visual Storytelling
+
+Streaming TV, Masked Recs
+
+Thu, 31 Dec 2026 06:00:21 GMT
+
+https://screenrant.com/undone-prime-video-sci-fi-visual-storytelling/
+
+Across two seasons, this sci-fi series on Prime reminds audiences exactly why visuals and aesthetic are so important for thematically complex stories.
+---------
+
+# 6 Weeks Later, GTA 6's Looney Tunes Wall Claims Another Victim
+
+Gaming, Grand Theft Auto 6, PC
+
+Thu, 31 Dec 2026 05:30:20 GMT
+
+https://screenrant.com/gta-6-looney-tunes-wall-another-victim/
+
+Grand Theft Auto 6 has some absolutely hilarious details, but one of its funniest Easter eggs keeps delivering week after week.
+---------
+
+# Stanley Kubrick Hailed This 38-Year-Old Miniseries As 'The Best TV Show of All Time'
+
+TV, Dekalog, Stanley Kubrick, Drama
+
+Thu, 31 Dec 2026 04:30:18 GMT
+
+https://www.cbr.com/stanley-kubrick-praised-dekalog/
+
+The legendary Stanley Kubrick created some of the greatest movies of all time, but his favorite TV work was the 1989 miniseries Dekalog.
+---------
+
+# 10 Marvel Teams With The Most Iconic Uniforms, Ranked
+
+Comics, Marvel
+
+Thu, 31 Dec 2026 04:30:18 GMT
+
+https://www.cbr.com/marvel-teams-most-iconic-uniforms-ranked/
+
+These classic units are even more iconic because of the uniforms that they don.
+---------
+
+# Dexter Star Michael C. Hall Knows Which Episode Should've Ended the Original Series
+
+TV, Dexter
+
+Thu, 31 Dec 2026 04:20:47 GMT
+
+https://www.cbr.com/dexter-season-4-finale-best-ending-michael-c-hall/
+
+Michael C. Hall says the original Dexter series had a perfect stopping point long before it actually ended.
+---------
+
+# Ridley Scott's Treasure Island Reboot Makes The Mummy Looks Small
+
+Movies, The Mummy, The Mummy: Book of the Dead, Treasure Island
+
+Thu, 31 Dec 2026 04:15:18 GMT
+
+https://www.cbr.com/ridley-scott-treasure-island-reboot-makes-the-mummy-looks-small/
+
+Generations of fans eagerly await the fourth film in Brendan Fraser's The Mummy franchise, but Ridley Scott's Treasure Island could dwarf it in scope.
+---------
+
+# 15 Greatest HD-2D RPGs of All Time
+
+Games, Octopath Traveler, Star Ocean, Square Enix, Video Games, JRPG, Dragon Quest III HD-2D Remake
+
+Thu, 31 Dec 2026 04:15:18 GMT
+
+https://www.cbr.com/best-hd-2d-rpgs/
+
+Square Enix may have patented the HD-2D aesthetic, but games like Sea of Stars and Disgaea also do HD-2D games plenty of justice.
+---------
+
+# One Piece's Gear 5 Luffy Gets New Los Angeles Lakers Release in Official NBA Crossover
+
+Anime, One Piece, merchandise
+
+Thu, 31 Dec 2026 04:10:17 GMT
+
+https://www.cbr.com/one-pieces-gear-5-luffy-nba-basketball-international-release/
+
+One Piece's Luffy prepares to hit the court as Wilson unveils a brand-new basketball design inspired by the Straw Hats and the Los Angeles Lakers.
+---------
+
+# Brad Pitt's Sequel to $410M Crime Drama Masterpiece Is the No. 1 Movie on Netflix
+
+Movies, The Further Mis-Adventures of Cliff Booth, Netflix, Drama
+
+Thu, 31 Dec 2026 04:00:18 GMT
+
+https://www.cbr.com/the-further-mis-adventures-of-cliff-booth-crime-netflix-success-december-2026/
+
+Pitt's latest movie is a major hit on Netflix and soared to the top of the charts after just two days.
+---------
+
+# 10 Best Anime Like Pokémon, But Better
+
+Anime, Pokemon
+
+Thu, 31 Dec 2026 03:45:18 GMT
+
+https://www.cbr.com/best-anime-like-pokemon-but-better/
+
+Pokémon is one of the most iconic anime ever, but there are plenty of series that have executed its formula even better.
+---------
+
+# 10 Masterpiece Fantasy Books That Everyone Must Read at Least Once
+
+Books, Fantasy
+
+Thu, 31 Dec 2026 03:30:18 GMT
+
+https://www.cbr.com/perfect-must-read-fantasy-books-list/
+
+The fantasy genre has many incredible books, but these ten are absolute masterpieces you must read at least once, if not more.
+---------
+
+# Star Wars: Clone Wars Creator's 62-Episode Science Fantasy Classic Finds New Life 25 Years Later
+
+TV, Samurai Jack, Apple TV, Television
+
+Thu, 31 Dec 2026 03:30:18 GMT
+
+https://www.cbr.com/samurai-jack-fantasy-apple-tv-store-pvod-succes-december-2026/
+
+The series is widely considered one of the greatest TV shows ever, and is finding new fans.
+---------
+
+# 2 Years Later, This Is Still Chris Hemsworth’s Best Movie
+
+Movie Features, Furiosa: A Mad Max Saga, Chris Hemsworth, George Miller, Anya Taylor-Joy
+
+Thu, 31 Dec 2026 06:00:18 GMT
+
+https://collider.com/chris-hemsworth-furiosa-avengers-doomsday-streaming-hbo-max-january-2027/
+
+Though he's best known as the MCU's Thor, Chris Hemsworth's finest moment was actually in 2024's Furiosa: A Mad Max Saga, now streaming on HBO Max.
+---------
+
+# Steve McQueen’s 128-Minute Western Masterpiece  Is Officially Returning to Free Streaming
+
+Movie Features, Steve McQueen, The Magnificent Seven, Western, Westerns
+
+Thu, 31 Dec 2026 05:26:18 GMT
+
+https://collider.com/steve-mcqueen-magnificent-seven-western-streaming-free-tubi-january-2027/
+
+The 1960 Western epic The Magnificent Seven, which starred Steve McQueen, Charles Bronson and others, returns to free streaming on Tubi on January 1.
+---------
+
+# Scarlett Johansson's Sci-Fi Noir Officially Surges on Netflix
+
+Movie Features, Ray Gunn, Brad Bird, Sam Rockwell, Scarlett Johansson
+
+Thu, 31 Dec 2026 04:54:18 GMT
+
+https://collider.com/scarlett-johansson-ray-gunn-netflix-streaming-hit-january-2027/
+
+Brad Bird's Ray Gunn, an animated sci-fi noir starring Scarlett Johansson and Sam Rockwell, is among Netflix's top 5 most-streamed films.
+---------
+
+# ‘Bridgerton’ Is Quietly Returning to Its Best Formula for Season 5
+
+TV Features, Bridgerton, Netflix, Romance
+
+Thu, 31 Dec 2026 04:15:18 GMT
+
+https://collider.com/bridgerton-season-5-release-date-episode-binge-drop-best-formula/
+
+Bridgerton Season 5 will release all eight episodes at once, bringing back the show's original binge-watch format.
+---------
+
+# James Cameron’s 2-Part Sci-Fi Action Epic Officially Finds a New Streaming Home
+
+Movie Features, James Cameron, The Terminator, Terminator 2: Judgment Day, Peacock
+
+Thu, 31 Dec 2026 04:03:18 GMT
+
+https://collider.com/james-cameron-steven-terminator-2-streaming-peacock-january-2027/
+
+James Cameron's first two Terminator films, 1984's The Terminator and 1991's Terminator 2: Judgment Day, will stream on Peacock starting January 1.
+---------
+
+# Clint Eastwood Revealed a Side of Him We Never Saw in This ’50s Western Series
+
+TV Features, Clint Eastwood, Maverick, Western, Comedy
+
+Thu, 31 Dec 2026 03:59:18 GMT
+
+https://collider.com/clint-eastwood-maverick-western-tv-show/
+
+Clint Eastwood plays villain Red Hardigan in Maverick’s comedic Western episode “Duel at Sundown,” showing a brand-new side of the actor.
+---------
+
+# Clint Eastwood’s (Very) R-Rated War Movie Is Officially Free To Stream
+
+Movie News, American Sniper, Clint Eastwood, Bradley Cooper, Pluto TV
+
+Thu, 31 Dec 2026 03:30:18 GMT
+
+https://collider.com/clint-eastwood-american-sniper-free-streaming-pluto-tv-december-2026/
+
+Clint Eastwood's very brutal R-rated war movie is officially streaming for free. Find out how to watch the film here.
+---------
+
+# Taylor Sheridan’s Very R-Rated ‘Tulsa King’ Spin-Off Is His Latest No. 1 Streaming Hit
+
+TV News, Frisco King, Taylor Sheridan, Samuel L. Jackson, Tulsa King
+
+Thu, 31 Dec 2026 03:15:18 GMT
+
+https://collider.com/taylor-sheridan-frisco-king-streaming-success-paramount-plus-december-2026/
+
+Taylor Sheridan's TV-MA Tulsa King replacement has officially been crowned the #1 most-watched new show on Paramount Plus.
+---------
+
+# Marvel Is Officially Building a ‘Canon Map’ to Fix the MCU’s Biggest Problem
+
+Movie News, Kevin Feige, Marvel Studios, MCU, Superhero
+
+Thu, 31 Dec 2026 03:00:28 GMT
+
+https://collider.com/marvel-mcu-canon-map-kevin-feige/
+
+Kevin Feige says Marvel is developing a canon map to track MCU storylines, chronology, and continuity.
+---------
+
+# Quentin Tarantino’s (Very) R-Rated Sequel Officially Debuts With 21 Million Views on Netflix
+
+Movie News, The Further Mis-Adventures of Cliff Booth, Quentin Tarantino, David Fincher, Netflix
+
+Thu, 31 Dec 2026 02:30:18 GMT
+
+https://collider.com/further-mis-adventures-of-cliff-booth-quentin-tarantino-netflix-streaming-success-december-2026/
+
+The Further Mis-Adventures of Cliff Booth debuted with roughly half the viewership of HBO's Harry Potter series. Find out more.
+---------
+
+# Ridley Scott's New Sci-Fi Thriller Sequel Is One of the Most Popular Shows After Franchise-Record RT Score
+
+TV News, Blade Runner 2099, Blade Runner, Sci-Fi, Prime Video
+
+Thu, 31 Dec 2026 06:22:34 GMT
+
+https://movieweb.com/blade-runner-2099-popularity-rotten-tomatoes/
+
+The long-awaited series is finding new life.
+---------
+
+# 8 Movies Like 'John Wick', but Better
+
+Movie Lists, Action, John Wick, Extraction 2
+
+Thu, 31 Dec 2026 03:00:30 GMT
+
+https://movieweb.com/john-wick-better-movies-comparison/
+
+These action movies feature more ambitious fight sequences, compelling characters, and deeper stories.
+---------
+
+# All 10 Episodes of HBO’s Gritty Stephen King Thriller Are Perfect From Start to Finish
+
+Features, The Outsider, Stephen King, Thriller
+
+Thu, 31 Dec 2026 02:30:21 GMT
+
+https://movieweb.com/the-outsider-perfect-thriller/
+
+A seemingly impossible murder investigation unfolds into a supernatural mystery in one of Stephen King's best adaptations.
+---------
+
 # 6 Sci-Fi Book Series With the Best Lore, Ranked
 
 Books
