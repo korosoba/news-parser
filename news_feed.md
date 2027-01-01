@@ -1,3 +1,388 @@
+# 9 Justice League Heroes Who Can Beat Superman In A Fight
+
+Comics, Superman, Justice League
+
+Fri, 01 Jan 2027 03:34:51 GMT
+
+https://screenrant.com/justice-league-heroes-beat-superman-fight-dc/
+
+From matter-shapers to sorcerers, these League members have options that could challenge the Man of Steel.
+---------
+
+# Recasting I Love Lucy 75 Years Later: All 5 Main Characters
+
+Classic TV, I Love Lucy
+
+Fri, 01 Jan 2027 03:00:31 GMT
+
+https://screenrant.com/i-love-lucy-recast-all-main-characters/
+
+75 years after I Love Lucy premiered, these five modern actors could bring Lucy, Ricky, Ethel, Fred, and Little Ricky to life for a new generation.
+---------
+
+# 10 Fantasy TV Shows With Better Characters Than Harry Potter
+
+Classic TV, Fantasy
+
+Fri, 01 Jan 2027 02:15:21 GMT
+
+https://screenrant.com/fantasy-tv-shows-better-characters-than-harry-potter/
+
+Harry Potter might have defined a generation but in hindsight, the series' character writing is weaker than other works of fantasy.
+---------
+
+# Ahsoka Teams Up With A Powerful Enemy In New Action-Packed Season 2 Trailer
+
+TV, Ahsoka, Ahsoka - Season 2, Star Wars
+
+Fri, 01 Jan 2027 02:08:11 GMT
+
+https://screenrant.com/ahsoka-season-2-trailer/
+
+A powerful enemy and Ahsoka Tano join forces in the new action-packed trailer for Ahsoka season 2, which makes its Disney+ debut on January 20.
+---------
+
+# What Is Battle World In Marvel Comics? The Comic Origins Of Doom's New Universe Explained
+
+Comics, Marvel, Doctor Doom
+
+Fri, 01 Jan 2027 02:02:37 GMT
+
+https://screenrant.com/battle-world-marvel-comics-origin-explained/
+
+In the wake of Avengers: Doomsday, it's important to understand the origins of Doctor Doom's Battleworld in the original Marvel comics.
+---------
+
+# Zelda: The Wind Waker Just Got A Brand-New Unofficial Port
+
+Gaming, The Legend of Zelda: The Wind Waker, The Legend of Zelda, Triple-A Games
+
+Fri, 01 Jan 2027 02:00:22 GMT
+
+https://screenrant.com/legend-of-zelda-wind-waker-3ds-unofficial-port/
+
+The Nintendo 3DS was home to some of the best Zelda games, and fans of one particularly beloved entry now have another reason to revisit it.
+---------
+
+# Netflix's 18-Episode Sci-Fi Series With A 100% Rotten Tomatoes Score Is A Visual Masterpiece
+
+Classic TV, Masked Recs
+
+Fri, 01 Jan 2027 02:00:22 GMT
+
+https://screenrant.com/arcane-netflix-sci-fi-visual-masterpiece/
+
+Netflix is the streaming home of an 18-episode sci-fi series that is a visual masterpiece and boasts a perfect 100% critics’ score on Rotten Tomatoes.
+---------
+
+# 6 Star Trek Episodes In 2026 That Deserve A Cult Following
+
+TV, Star Trek, Star Trek: Starfleet Academy, Star Trek: Strange New Worlds
+
+Fri, 01 Jan 2027 01:58:03 GMT
+
+https://screenrant.com/star-trek-2026-episodes-deserve-cult-following/
+
+Both Star Trek series on Paramount+ took big swings in 2026. Here are episodes that are primed to overcome controversy and stand the test of time.
+---------
+
+# The BBC's 4-Part Psychological Detective Drama Is A Masterclass In Genre Blending
+
+Classic TV, Masked Recs
+
+Fri, 01 Jan 2027 01:30:21 GMT
+
+https://screenrant.com/vienna-blood-bbc-psychological-historical-detective-drama/
+
+The BBC's four-season psychological detective drama is a real treat for fans of compelling detective duos and intricate historical storytelling.
+---------
+
+# Taylor Sheridan’s Action Franchise Adaptation Gets Major Production Update In New Report
+
+Movies, Call of Duty
+
+Fri, 01 Jan 2027 01:14:30 GMT
+
+https://screenrant.com/taylor-sheridan-call-of-duty-production-start-report/
+
+Taylor Sheridan's highly anticipated adaptation of a major action franchise finally gets another update in a new report regarding its production.
+---------
+
+# The 10 Greatest Fantasy Book Series of the 21st Century, Ranked
+
+Books, Fantasy
+
+Fri, 01 Jan 2027 03:30:18 GMT
+
+https://www.cbr.com/best-fantasy-book-series-21st-century-list/
+
+Destined to be among the fantasy greats, these ten books are among the best fantasy book options of the twenty-first century.
+---------
+
+# 7 Single-Player RPGs With Virtually Perfect Character Creation
+
+Games, Role Playing Game
+
+Fri, 01 Jan 2027 03:15:18 GMT
+
+https://www.cbr.com/single-player-rpgs-best-character-creation-list/
+
+Single-player RPGs like Knights of the Old Republic give players an impressive level of control over their characters.
+---------
+
+# 8 Most Anticipated Family Movies of 2027, Ranked
+
+Movies
+
+Fri, 01 Jan 2027 03:00:28 GMT
+
+https://www.cbr.com/most-anticipated-family-movies-of-2027-ranked/
+
+With returning favorites, fantasy adventures, and original animated stories, 2027 is shaping up to be a big year for family movies.
+---------
+
+# 8 Most Unwatchable Fantasy Anime That Never Had a Chance
+
+Anime, Fantasy, Innovation
+
+Fri, 01 Jan 2027 02:45:18 GMT
+
+https://www.cbr.com/unwatchable-fantasy-anime-never-had-a-chance/
+
+Fantasy anime asks audiences to believe in a world built on rules and visuals that seem convincing, but some series never quite hit the mark.
+---------
+
+# Caroline Thompson, Edward Scissorhands & The Nightmare Before Christmas Writer, Dies at 70
+
+Movies, obituary
+
+Fri, 01 Jan 2027 02:13:17 GMT
+
+https://www.cbr.com/caroline-thompson-dead/
+
+Screenwriter Caroline Thompson, who worked on The Addams Family and often collaborated with Tim Burton, has passed away.
+---------
+
+# 7 Space Sci-Fi Anime That Are 10/10 Masterpieces
+
+Anime, Cowboy Bebop, Legend Of The Galactic Heroes
+
+Fri, 01 Jan 2027 02:00:18 GMT
+
+https://www.cbr.com/best-space-sci-fi-anime-masterpieces/
+
+Anime series like Cowboy Bebop and Legend of the Galactic Heroes take viewers on unforgettable adventures to outer space.
+---------
+
+# Netflix Is Changing Jo Nesbø’s Detective Hole's Genre in Season 2
+
+TV, Jo Nesbø's Detective Hole, Netflix, Crime
+
+Fri, 01 Jan 2027 02:00:18 GMT
+
+https://www.cbr.com/netflix-jo-nesbo-detective-hole-season-2-different-genre/
+
+Detective Hole Season 2 adapts The Redeemer book, bringing Harry Hole an even more dangerous hitman case and the death squad.
+---------
+
+# 6 Most-Anticipated Books of 2027, Ranked
+
+Books, Romance
+
+Fri, 01 Jan 2027 01:30:18 GMT
+
+https://www.cbr.com/most-anticipated-books-2027-ranked-list/
+
+Here are some of the most anticipated books from bestselling authors including Percival Everett, Emily Henry and Rachel Reid.
+---------
+
+# 5 Fast-Paced Anime That Never Slow Down, Ranked
+
+Anime, Innovation, Dandadan, Zom 100: Bucket List of the Dead
+
+Fri, 01 Jan 2027 01:15:18 GMT
+
+https://www.cbr.com/fast-paced-anime-never-slow-down-ranked/
+
+Fast-paced anime offer the most thrilling experiences, and five best anime that never slow down can be ranked from good to best.
+---------
+
+# Stephen Amell’s Reboot of a 38-Year-Old Classic Officially Arrives 3 Days Early
+
+TV News, Baywatch, FOX TV
+
+Fri, 01 Jan 2027 03:00:28 GMT
+
+https://collider.com/baywatch-reboot-early-premiere-date-january-2027-fox/
+
+Fox has announced a special early premiere for Stephen Amell's Baywatch reboot, with the series now arriving three days ahead of schedule.
+---------
+
+# Stephen King's Favorite Supernatural Crime Series Still Deserves a Season 5 Revival
+
+TV Features, Evil, Katja Herbers, Mike Colter, Aasif Mandvi
+
+Fri, 01 Jan 2027 02:36:18 GMT
+
+https://collider.com/evil-season-5-revival-stephen-king/
+
+Stephen King said it best: Evil deserves a Season 5, and here's how it could happen.
+---------
+
+# Robert Eggers’ (Very) R-Rated ‘Nosferatu’ Follow-Up Officially Banned in India
+
+Movie News, Werwulf, Robert Eggers, Lily-Rose Depp, Aaron Taylor-Johnson
+
+Fri, 01 Jan 2027 02:30:18 GMT
+
+https://collider.com/robert-eggers-werwulf-india-ban/
+
+Robert Eggers' new horror movie, Werwulf, has been banned in India in one of the world's largest moviegoing territories.
+---------
+
+# Denis Villeneuve’s Final Dune Movie Defeats James Cameron’s Legendary Sci-Fi Franchise
+
+Movie News, Dune: Part Three, Box Office, Sci-Fi, Terminator Salvation
+
+Fri, 01 Jan 2027 02:00:18 GMT
+
+https://collider.com/dune-part-three-box-office-overtakes-terminator-salvation/
+
+Denis Villeneuve's Dune: Part Three has overtaken the worldwide box-office haul of the mega-budget sci-fi movie Terminator Salvation. Find out more.
+---------
+
+# ‘Harry Potter’ Producer Praises HBO Show’s Anti-Bullying Stance Amid J.K. Rowling Backlash
+
+Movie News, Harry Potter, HBO, J.K. Rowling, Fantasy
+
+Fri, 01 Jan 2027 01:30:18 GMT
+
+https://collider.com/hbo-harry-potter-anti-bullying-producer-comments-jk-rowling/
+
+HBO's Harry Potter will champion kindness and anti-bullying, one of its writers has said, amid controversy surrounding J.K. Rowling.
+---------
+
+# Harry Potter’s New Snape Leads One of the Most Overlooked Sci-Fi Series of the Decade
+
+TV Features, The Lazarus Project, Sci-Fi, Harry Potter, Paapa Essiedu
+
+Fri, 01 Jan 2027 01:13:18 GMT
+
+https://collider.com/netflix-the-lazarus-project-sci-fi-masterpiece/
+
+The Lazarus Project is an underrated gem that blends time travel and emotional storytelling for a mind-bending experience.
+---------
+
+# 10 Elite Superhero Movies That Defined the 2010s
+
+Movie, Superhero, Avengers: Endgame
+
+Fri, 01 Jan 2027 01:12:19 GMT
+
+https://collider.com/superhero-movies-defined-the-2010s/
+
+The 2010s was easily the best decade for superhero cinema ever, thanks to movies like Avengers: Infinity War and Logan.
+---------
+
+# Russell Crowe’s (Very) R-Rated Survival Thriller Has a New Streaming Home
+
+Movie News, Russell Crowe, Ethan Hawke, The Weight, Sundance Film Festival
+
+Fri, 01 Jan 2027 01:01:18 GMT
+
+https://collider.com/russell-crowe-the-weight-streaming-paramount-plus-december-2026/
+
+Russell Crowe and Ethan Hawke’s R-rated survival thriller The Weight has officially found a new streaming home on Paramount+.
+---------
+
+# The 10 Most Defining Movies of the 2020s So Far
+
+Movie, The Odyssey, Godzilla Minus One, Sinners, The Worst Person in the World
+
+Fri, 01 Jan 2027 00:48:18 GMT
+
+https://collider.com/most-defining-2020s-movies-so-far/
+
+Defining movies of the 2020s that, so far, capture the best of the decade include modern classics like The Odyssey, Obsession, and Aftersun.
+---------
+
+# 9 Sitcom Pilot Episodes That Are 10/10, No Notes
+
+TV, Sitcom, The Simpsons, Friends, Modern Family
+
+Fri, 01 Jan 2027 00:39:18 GMT
+
+https://collider.com/sitcoms-pilot-episodes-perfect/
+
+From the '90s staple Friends to the FX satire It's Always Sunny in Philadelphia, these sitcoms masterfully start their series and never let up.
+---------
+
+# Lucasfilm Officially Releases Second Full Trailer for 'Ahsoka' Season 2
+
+TV News, Ahsoka, Disney+, Action, Sci-Fi, Adventure, Fantasy, Drama, Thriller
+
+Fri, 01 Jan 2027 02:08:02 GMT
+
+https://movieweb.com/ahsoka-season-2-second-trailer/
+
+Rosario Dawson is back to wield her lightsabers once again in the galaxy far, far away, making her first appearance as Ahsoka in nearly four years.
+---------
+
+# 8 Masterpiece HBO Shows With Fewer Than 20 Episodes
+
+TV Lists, HBO Max, Band of Brothers, Big Little Lies, Chernobyl
+
+Fri, 01 Jan 2027 01:00:21 GMT
+
+https://movieweb.com/hbo-shows-less-than-20-episodes/
+
+These series offer the quality of prestige TV without requiring a massive commitment.
+---------
+
+# Netflix's 6-Part Mystery Thriller Officially Becomes One of 2026's Biggest Hits With 14.3 Million Viewers
+
+TV News, Below, Drama, Thriller, Mystery, Horror, Netflix
+
+Fri, 01 Jan 2027 00:57:30 GMT
+
+https://movieweb.com/below-netflix-nielsen-2026/
+
+While 'His & Hers' and 'The Body' helped Netflix dominate 2026, another new thriller series added to the streamer's massive year.
+---------
+
+# Goodbye 'Star Trek,' This Near-Perfect 62-Episode Hard Sci-Fi Epic Is a No.1 Streaming Hit
+
+TV News, The Expanse, Apple TV, Hot on Streaming, Sci-Fi, Star Trek
+
+Fri, 01 Jan 2027 00:30:21 GMT
+
+https://movieweb.com/the-expanse-stream-apple-december-2026/
+
+The 95% RT rated series ran for six seasons and officially ended in 2022.
+---------
+
+# Guy Ritchie's "Indiana Jones Wannabe" Action-Adventure Resurfaces to Become a Global Streaming Hit
+
+Movie News, Fountain of Youth, Apple TV, Hot on Streaming, Guy Ritchie, Action, Indiana Jones
+
+Thu, 31 Dec 2026 23:00:21 GMT
+
+https://movieweb.com/fountain-of-youth-stream-apple-december-2026/
+
+Despite poor Rotten Tomatoes scores, Guy Ritchie's $180 million action movie is a hit with audiences.
+---------
+
+# 9 Classic American War Movies That Hold Up Better Than Anything Made Today
+
+Movie Lists, War, Action
+
+Thu, 31 Dec 2026 23:00:21 GMT
+
+https://movieweb.com/american-war-movies-hold-up-best/
+
+Going back more than 70 years, these American classics still deliver better action and drama than any war movies released today.
+---------
+
 # Every Avengers vs X-Men Fight In Doomsday, Ranked
 
 Superheroes, Avengers: Doomsday, Marvel Cinematic Universe, X-Men
