@@ -1,3 +1,399 @@
+# Marvel’s Evil Avengers Replacement Arrives In Only 5 Days
+
+Marvel Comics, The Avengers, Captain America, Marvel
+
+Sat, 02 Jan 2027 01:00:21 GMT
+
+https://screenrant.com/marvel-new-evil-avengers-team/
+
+One of Marvel Comics' most controversial villains assembles his own team of evil Avengers, who replace their heroic counterparts one by one.
+---------
+
+# Dungeon Crawler Carl Meets Zelda In New Cozy RPG
+
+Gaming, Dungeon Crawler Carl, The Legend of Zelda, PC, Steam
+
+Sat, 02 Jan 2027 01:00:21 GMT
+
+https://screenrant.com/dungeon-crawler-carl-meets-zelda-cozy-dungeons/
+
+This upcoming cozy RPG will be perfect for Dungeon Crawler Carl and Legend of Zelda fans, with customizable homes and "treacherous dungeons."
+---------
+
+# 3 Best Movies To Watch On HBO Max This Weekend (January 2-3)
+
+Movies, HBO Max, Recommendation
+
+Sat, 02 Jan 2027 00:52:23 GMT
+
+https://screenrant.com/best-hbo-max-movies-watch-weekend-january-2/
+
+The best movies to watch on HBO Max this weekend are a Clint Eastwood masterpiece thriller, a fantasy epic with magic, and a hit dystopian sci-fi.
+---------
+
+# Jamie Dornan’s New 6-Part Netflix Psychological Thriller Is The Perfect New Year’s Weekend Binge
+
+Streaming TV, Masked Recs
+
+Sat, 02 Jan 2027 00:30:20 GMT
+
+https://screenrant.com/netflix-the-twin-jamie-dornan-psychological-thriller-new-years-weekend-binge/
+
+Jamie Dornan stars alongside Mackenzie Davis in The Twin, a new 6-part Netflix psychological thriller that is the perfect New Year’s weekend binge.
+---------
+
+# Great Gatsby Meets Gone Girl In Must-Read New Release This Month
+
+Books, The Great Gatsby, Gone Girl
+
+Sat, 02 Jan 2027 00:00:21 GMT
+
+https://screenrant.com/daisy-katie-cotugno-great-gatsby-gone-girl-release/
+
+A thriller twist that picks up where The Great Gatsby left off? Yes, please.
+---------
+
+# Hogwarts Legacy Meets Vampire Survivors In This Free 9/10 Steam Game
+
+Gaming, Hogwarts Legacy, Vampire Survivors, Steam, PC
+
+Sat, 02 Jan 2027 00:00:21 GMT
+
+https://screenrant.com/steam-free-game-like-hogwarts-legacy-january-2027/
+
+Hogwarts Legacy fans looking for a spell-slinging action title should check out this free Vampire Survivors-like on Steam.
+---------
+
+# 3 Best New Prime Video Series To Binge-Watch This Weekend (January 1–3, 2027)
+
+Streaming TV, Prime Video, What to Watch on Prime Video
+
+Fri, 01 Jan 2027 23:45:21 GMT
+
+https://screenrant.com/best-new-prime-video-series-binge-watch-weekend-january-1-3-2027/
+
+The 100, Peacemaker, & Winning Time: The Rise of the Lakers Dynasty are Prime Video’s top 3 new shows to binge-watch this weekend, January 1–3, 2027.
+---------
+
+# Netflix's 3-Season Mystery Series Is Miles Better Than The Movie Adaptation
+
+Classic TV, Masked Recs
+
+Fri, 01 Jan 2027 23:45:21 GMT
+
+https://screenrant.com/a-series-of-unfortunate-events-netflix-better-movie/
+
+Netflix's A Series of Unfortunate Events series did the books justice in a way the movie adaptation of Lemony Snicket's work never did.
+---------
+
+# The Rockford Files Interviews with David Boreanaz, Jacki Weaver, Ilfanesh Hadera & Mike Daniels
+
+Interviews, The Rockford Files, David Boreanaz
+
+Fri, 01 Jan 2027 23:25:23 GMT
+
+https://screenrant.com/video/the-rockford-files-david-boreanaz-jacki-weaver-mike-daniels-interview/
+
+The Rockford Files stars David Boreanaz, Jacki Weaver, Ilfanesh Hadera, and showrunner Mike Daniels discuss the involvement of James Garner's daughter in the new series and how Jim and his family dynamics are updated for the 2027 reboot
+---------
+
+# Harry Potter Season 1 Review Removed From Rotten Tomatoes After Major Critic Controversy
+
+TV, Harry Potter
+
+Fri, 01 Jan 2027 23:11:13 GMT
+
+https://screenrant.com/harry-potter-season-1-jessie-earl-review-removed-rotten-tomatoes-controversy/
+
+One negative review of Harry Potter season 1 was officially removed from Rotten Tomatoes after a major controversy involving an approved critic.
+---------
+
+# The 21st Century's Greatest Space Opera Is No. 1 in America 12 Years Later
+
+TV, The Expanse, Sci-Fi
+
+Sat, 02 Jan 2027 01:00:18 GMT
+
+https://www.cbr.com/the-expanse-sci-fi-success-apple-tv-store-pvod-january-2027/
+
+A modern sci-fi masterpiece is topping the charts.
+---------
+
+# The 10 Best Daredevil Comics For Beginners
+
+Comics, Marvel Comics, Daredevil, Elektra
+
+Sat, 02 Jan 2027 01:00:18 GMT
+
+https://www.cbr.com/best-daredevil-comics-for-beginners/
+
+These are the best Daredevil comics that every early fan should start with.
+---------
+
+# 7 Studio Ghibli Villains More Terrifying Than Any Disney Villain
+
+Anime, Studio Ghibli, Princess Mononoke, Howl's Moving Castle, Innovation, Disney
+
+Sat, 02 Jan 2027 00:45:18 GMT
+
+https://www.cbr.com/studio-ghibli-villains-more-terrifying-than-disney/
+
+Studio Ghibli is a prolific anime studio that's responsible for some standout cinema, but also intimidating antagonists who reflect peak villainy.
+---------
+
+# Jennifer Connelly's $1.5B Action Thriller Surges on Streaming Worldwide Ahead of Sequel
+
+Movies, Top Gun: Maverick, Action, Paramount Plus
+
+Sat, 02 Jan 2027 00:30:18 GMT
+
+https://www.cbr.com/top-gun-maverick-action-paramount-plus-success-december-2026/
+
+The hit blockbuster is climbing even higher on the charts.
+---------
+
+# 7 Fantasy Anime That Outclass Solo Leveling
+
+Anime, Solo Leveling, Innovation
+
+Sat, 02 Jan 2027 00:15:18 GMT
+
+https://www.cbr.com/fantasy-anime-that-outclass-solo-leveling/
+
+Solo Leveling may at the top of the heap right now, but there are better fantasy anime that go beyond lonely, heroic smirks and rising level numbers.
+---------
+
+# Game of Thrones Creators' Ambitious Sci-Fi Series Is Finally Returning in 2 Weeks
+
+TV, 3 Body Problem, Netflix, Sci-Fi
+
+Sat, 02 Jan 2027 00:00:18 GMT
+
+https://www.cbr.com/3-body-problem-season-2-release-date-netflix/
+
+The epic sci-fi is nearly back from its long break.
+---------
+
+# Paramount+’s Twisted 6-Part British Thriller Is Almost Too Disturbing to Binge
+
+TV, Chemistry of Death, Paramount Plus, Crime
+
+Sat, 02 Jan 2027 00:00:18 GMT
+
+https://www.cbr.com/paramount-plus-the-chemistry-of-death-disturbing-binge/
+
+Harry Treadaway stars in a disturbing crime show as a forensic anthropologist caught up in a chilling murder investigation in The Chemistry of Death.
+---------
+
+# 8 Greatest Clint Eastwood Movie Scenes, Ranked
+
+Movies, Clint Eastwood
+
+Sat, 02 Jan 2027 00:00:18 GMT
+
+https://www.cbr.com/best-clint-eastwood-movie-scenes-list/
+
+Clint Eastwood was highly memorable in these eight scenes from his best acting work.
+---------
+
+# Studio Ghibli Has 5 Chances to Finally Get an Official LEGO Set in 2027
+
+Anime, Studio Ghibli, LEGO, My Neighbor Totoro, Howl's Moving Castle, Princess Mononoke
+
+Fri, 01 Jan 2027 23:35:18 GMT
+
+https://www.cbr.com/studio-ghibli-lego-ideas-review-january-2027/
+
+LEGO's January product review period is about to close, and Studio Ghibli has five chances to finally earn the company's official seal of approval.
+---------
+
+# Denis Villeneuve's Oscar-Winning Sci-Fi Sequel Is Streaming on Netflix After Recent Sequel
+
+Movies, Blade Runner 2049, Netflix, Sci-Fi
+
+Fri, 01 Jan 2027 23:30:18 GMT
+
+https://www.cbr.com/blade-runner-2049-streaming-on-netflix-january-2027/
+
+Netflix subscribers can now watch the modern sci-fi classic.
+---------
+
+# Taylor Sheridan Claims No One in TV Has His Level of Creative Freedom
+
+TV News, Taylor Sheridan, Paramount Plus, Yellowstone, Kevin Costner
+
+Sat, 02 Jan 2027 01:15:18 GMT
+
+https://collider.com/taylor-sheridan-creative-freedom-at-paramount-comments/
+
+Taylor Sheridan claims that nobody in the history of television has quite enjoyed the sort of creative freedom that he does at Paramount.
+---------
+
+# 6 HBO Drama Shows Where Every Episode Is a Masterpiece
+
+TV, HBO, Drama, The Gilded Age, The Wire
+
+Sat, 02 Jan 2027 01:02:18 GMT
+
+https://collider.com/hbo-drama-shows-every-episode-masterpiece/
+
+From the historical gem The Gilded Age to mystery thriller The Leftovers, every episode of these HBO drama shows is a genuine masterpiece.
+---------
+
+# Mark Harmon’s NCIS Future Addressed by CBS Boss
+
+TV News, NCIS, NCIS: Origins, Mark Harmon, CBS
+
+Sat, 02 Jan 2027 01:00:18 GMT
+
+https://collider.com/mark-harmon-ncis-future-addressed/
+
+CBS boss Amy Reisenbach officially addresses the NCIS future of tenured Gibbs actor Mark Harmon. Read on for more.
+---------
+
+# Guy Ritchie and Tom Hardy’s 3-Part Crime Thriller Officially Dominates Streaming
+
+Movie News, Tom Hardy, Guy Ritchie, MobLand, paramount plus
+
+Sat, 02 Jan 2027 01:00:18 GMT
+
+https://collider.com/guy-ritchie-tom-hardy-mobland-streaming-success-paramount-plus-january-2027/
+
+Tom Hardy’s MobLand is a Paramount+ streaming hit, with 260 days on charts and a Season 3 renewal.
+---------
+
+# Christopher Nolan’s Very R-Rated Fantasy Epic Claims Victory With New Milestone
+
+Movie News, The Odyssey, Christopher Nolan, Matt Damon, Robert Pattinson
+
+Sat, 02 Jan 2027 00:45:18 GMT
+
+https://collider.com/christopher-nolan-the-odyssey-streaming-success-apple-tv-january-2027/
+
+Christopher Nolan’s The Odyssey has led Apple TV Store’s global top 10 for 100 days.
+---------
+
+# 3 Elite Prime Video Series to Binge This Weekend (Jan 2-3)
+
+TV, Peacemaker, The 100, All Creatures Great And Small, Prime Video
+
+Sat, 02 Jan 2027 00:43:18 GMT
+
+https://collider.com/prime-video-shows-binge-january-2-2027/
+
+Peacemaker, The 100, and All Creatures Great and Small make up our list of the best Prime Video shows to binge this weekend.
+---------
+
+# Spider-Man’s Record-Breaking Blockbuster Passes a Major Streaming Milestone
+
+Movie News, Tom Holland, Zendaya, Spider-Man: Brand New Day, Avengers: Doomsday
+
+Sat, 02 Jan 2027 00:30:18 GMT
+
+https://collider.com/spider-man-brand-new-day-streaming-success-apple-tv-january-2027/
+
+Spider-Man: Brand New Day has dominated Apple TV's streaming charts for over 100 days after shattering box office records.
+---------
+
+# Sam Rockwell’s R-Rated Thriller Adds 10 Theaters Before Digital Release
+
+Movie News, Sam Rockwell, John Malkovich, Box Office, Wild Horse Nine
+
+Sat, 02 Jan 2027 00:30:18 GMT
+
+https://collider.com/wild-horse-nine-removed-2000-theaters-box-office/
+
+Sam Rockwell and John Malkovich's Wild Horse Nine, directed by Martin McDonagh, has been removed from more than 2,000 theaters during its run.
+---------
+
+# Tom Cruise’s Biggest Sci-Fi Bomb Officially Begins a New Era on Streaming
+
+Movie News, Tom Cruise, Digger, Mission: Impossible - The Final Reckoning, Sci-Fi
+
+Sat, 02 Jan 2027 00:15:18 GMT
+
+https://collider.com/tom-cruise-digger-streaming-success-apple-tv-january-2027/
+
+Tom Cruise’s sci-fi satire Digger has joined Apple TV's global top 10 after a disappointing box office run.
+---------
+
+# We Officially Ranked the 20 Best Disney Movies of All Time
+
+Movie, Disney, The Lion King, Mary Poppins, Toy Story
+
+Sat, 02 Jan 2027 00:05:18 GMT
+
+https://collider.com/best-disney-movies/
+
+From Beauty and the Beast to Toy Story, these 20 Disney films are the best ever.
+---------
+
+# 'Severance' & 'Slow Horses' Are Good, But Apple's 2-Part Crime Thriller Is One of 2026's Biggest Shows
+
+TV News, Your Friends and Neighbors, Apple TV, Hot on Streaming, Severance, Slow Horses, Crime
+
+Fri, 01 Jan 2027 22:30:20 GMT
+
+https://movieweb.com/your-friends-and-neighbors-stream-apple-january-2026/
+
+Season 3 releases sometime in 2027.
+---------
+
+# Brendan Fraser's Long-Awaited Action Sequel Is One of 2027’s Most Anticipated Movies 28 Years Later
+
+Movie News, The Mummy: Book of the Dead, Brendan Fraser, Action, Adventure, Fantasy, Horror
+
+Fri, 01 Jan 2027 22:00:20 GMT
+
+https://movieweb.com/the-mummy-book-of-the-dead-most-anticipated-2027/
+
+After new releases like 'Rental Family' and 'Pressure,' Brendan Fraser reprises one of the most iconic roles of his career this year.
+---------
+
+# 8 Great Sci-Fi Books to Read If You Love 'The Expanse'
+
+Movie Lists, The Expanse, Sci-Fi
+
+Fri, 01 Jan 2027 22:00:20 GMT
+
+https://movieweb.com/sci-fi-books-like-the-expanse/
+
+'The Expanse' is great, but it's far from the only space opera out there. Some of these might even be better...
+---------
+
+# 16 Years Later, Cameron Diaz’s Long-Awaited Sequel Is One of 2027’s Most Anticipated Movies
+
+Movie News, Shrek 5, Cameron Diaz, Comedy
+
+Fri, 01 Jan 2027 21:54:21 GMT
+
+https://movieweb.com/shrek-5-most-anticipated-2027/
+
+Rival studios are no doubt green with envy for the hype behind this franchise's return.
+---------
+
+# Severance & Silo Are Good, but Apple TV's Most-Watched Show in 2026 Scored Over 11 Million Viewers
+
+TV News, Silo, Severance, Ted Lasso, Sports, Comedy, Drama, Apple TV
+
+Fri, 01 Jan 2027 21:13:58 GMT
+
+https://movieweb.com/ted-lasso-apple-tv-most-watched-2026/
+
+While sci-fi and prestige drama shows remain popular on Apple TV, its biggest show is a comedy standout that already has years of success.
+---------
+
+# New 112-Minute "John Wick Meets Blade" Action Thriller Is a Streaming Hit After Near-Perfect RT Score
+
+Movie News, Your Mother Your Mother Your Mother, Prime Video, Hot on Streaming, John Wick, Blade, Action, Thriller
+
+Fri, 01 Jan 2027 21:00:21 GMT
+
+https://movieweb.com/your-mother-your-mother-your-mother-stream-prime-january-2027/
+
+If you pretend he's a vampire, then this is the MCU's 'Blade' reboot.
+---------
+
 # Ryan Gosling’s Ghost Rider Reboot Filming Start Date Unveiled In New MCU Report
 
 Movies, Ghost Rider, Marvel Cinematic Universe
