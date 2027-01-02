@@ -1,3 +1,388 @@
+# All 47 Episodes Of This 10/10 Sci-Fi Series Deliver Peak Time-Travel Storytelling
+
+Classic TV, Masked Recs
+
+Sat, 02 Jan 2027 07:30:21 GMT
+
+https://screenrant.com/12-monkeys-sci-fi-series-perfect-time-travel-storytelling/
+
+Time travel science fiction shows are very hard to do well, but Syfy's four-season series on Prime Video is the best example of the subgenre.
+---------
+
+# Sydney Sweeney's 8-Part TV-MA HBO Thriller Is A Masterpiece Despite Its 83% Audience Score
+
+Classic TV, Masked Recs
+
+Sat, 02 Jan 2027 07:15:21 GMT
+
+https://screenrant.com/sharp-objects-thriller-rotten-tomatoes-audience-score/
+
+Before Sydney Sweeney's breakout role in Euphoria, she starred alongside Amy Adams in a different HBO series: the murder mystery Sharp Objects.
+---------
+
+# James Bond Meets Jack Ryan In Netflix's Highly-Rated 12-Part Spy Thriller
+
+TV Guide, Masked Recs
+
+Sat, 02 Jan 2027 07:02:21 GMT
+
+https://screenrant.com/black-doves-netflix-series-james-bond-jack-ryan/
+
+Even as this Netflix spy thriller's twists send it into darker, more dramatic territory, the acclaimed show's political maneuvering stays grounded.
+---------
+
+# All 17 Episodes Of Netflix's Near-Perfect Superhero Series Are Worth Watching
+
+Classic TV, Masked Recs
+
+Sat, 02 Jan 2027 06:45:20 GMT
+
+https://screenrant.com/raising-dion-netflix-underrated-superhero-series-worth-watching/
+
+There are so many superhero TV shows that they rarely feel surprising anymore, but this 2019 series offers a unique, refreshing perspective.
+---------
+
+# PlayStation Plus Gamers Have 48 Hours To Download 3 Free Games To Their Library
+
+Gaming, PlayStation Plus, Tony Hawk's
+
+Sat, 02 Jan 2027 06:30:20 GMT
+
+https://screenrant.com/playstation-plus-free-games-48-hours/
+
+PlayStation Plus giveth and PlayStation Plus taketh away, and several games won't be available to keep in a couple of days.
+---------
+
+# Netflix's 8-Part Thriller Based On A Podcast Is A 10/10 Binge
+
+Classic TV, Masked Recs
+
+Sat, 02 Jan 2027 06:30:20 GMT
+
+https://screenrant.com/archive-81-netflix-thriller-podcast-adaptation-binge/
+
+Netflix’s thriller offerings are a dime a dozen, yet few are as entertaining and enthralling as this perfect 8-episode TV show based on a podcast.
+---------
+
+# Netflix's 8-Episode Hard Sci-Fi Series Is One Of Its Best
+
+Streaming TV, Masked Recs
+
+Sat, 02 Jan 2027 06:15:20 GMT
+
+https://screenrant.com/3-body-problem-netflix-hard-sci-fi-series/
+
+3 Body Problem has some issues, as did David Benioff and D.B. Weiss' previous show, but if you like hard sci-fi, you'll probably enjoy it.
+---------
+
+# 11 Years Later, HBO's Returning Psychological Thriller Must Fix Its Greatest Mistake
+
+TV, Masked Recs
+
+Sat, 02 Jan 2027 06:01:20 GMT
+
+https://screenrant.com/true-detective-season-5-need-proper-ending/
+
+HBO's bold casting and fresh setting promise intrigue, but the cop show franchise must confront a decade-long pattern of unsatisfying season endings.
+---------
+
+# A 1996 PlayStation 1 Masterpiece Officially Returns February 2027
+
+Gaming, PlayStation
+
+Sat, 02 Jan 2027 06:00:20 GMT
+
+https://screenrant.com/1996-playstation-ps1-masterpiece-remake-tomb-raider/
+
+Tomb Raider: Legacy of Atlantis remakes the 1996 adventure with modern visuals, gameplay, and puzzles.
+---------
+
+# Steam Gamers Can Grab A Free Cozy Sim Until January 4
+
+Gaming, Steam, PC
+
+Sat, 02 Jan 2027 05:30:20 GMT
+
+https://screenrant.com/steam-free-cozy-train-game-january-2027/
+
+Steam gamers have until January 4 to take advantage of a limited offer, and it's a perfect game to unwind with after a hectic holiday season.
+---------
+
+# 5 Long-Running Anime Series With No Bad Seasons, Ranked
+
+Anime
+
+Sat, 02 Jan 2027 04:45:18 GMT
+
+https://www.cbr.com/long-running-anime-series-no-bad-seasons-list/
+
+Anime like That Time I Got Reincarnated As a Slime prove long-running anime series don't always drop the ball.
+---------
+
+# 6 Martial Arts Shows That Are 10/10 Masterpieces
+
+TV, Action, Cobra Kai, Avatar: The Last Airbender
+
+Sat, 02 Jan 2027 04:30:18 GMT
+
+https://www.cbr.com/martial-arts-masterpiece-shows-list/
+
+Martial arts achieved global dominance through cinema, but some of the genre's greatest creations, like Warrior and Cobra Kai, are actually on TV.
+---------
+
+# 10 DC Heroes Who Became More Iconic Than the Legends Who Trained Them
+
+Comics, DC Comics, Nightwing, Flash
+
+Sat, 02 Jan 2027 04:30:18 GMT
+
+https://www.cbr.com/dc-legacy-characters-better-than-their-mentors/
+
+These 10 DC legacy characters have far surpassed their mentors.
+---------
+
+# 10 Most Valuable Legendary Pokémon Cards Released in 2026, Ranked by Price
+
+Games, Pokemon, Pokemon Trading Card Game, Pokemon TCG, Tabletop
+
+Sat, 02 Jan 2027 04:15:18 GMT
+
+https://www.cbr.com/most-valuable-2026-legendary-pokemon-cards-ranked-price/
+
+2026 hasn't been a massive year for Legendary Pokémon cards, but there are still some worth a pretty penny.
+---------
+
+# Anne Hathaway Has Her Eye on Taylor Swift After Reuniting With Christopher Nolan
+
+Movies, anne hathaway, taylor swift, The Odyssey
+
+Sat, 02 Jan 2027 04:11:12 GMT
+
+https://www.cbr.com/anne-hathaway-taylor-swift-directorial-debut-christopher-nolan-odyssey/
+
+Anne Hathaway reveals a list of dream collaborations - including Taylor Swift and Greta Gerwig.
+---------
+
+# Transformers Won't Survive Another 40 Years Relying on G1, Says Hasbro
+
+Anime, Transformers, hasbro, toys
+
+Sat, 02 Jan 2027 04:10:18 GMT
+
+https://www.cbr.com/transformers-g1-wont-survive-hasbro-interview/
+
+Hasbro says Transformers won't survive another 40 years producing G1 figures alone.
+---------
+
+# Netflix's Twisty New 6-Part Thriller Remake Is Already Making Waves After New Year's Debut
+
+TV, The Twin
+
+Sat, 02 Jan 2027 03:59:20 GMT
+
+https://www.cbr.com/netflix-the-twin-series-reactions/
+
+Netflix has kicked off the year with an all-new TV series remake.
+---------
+
+# 3 Classic Studio Ghibli Movies That Feel the Most Dated Today, Ranked
+
+Anime, My Neighbors the Yamadas, Ocean Waves, Tales from Earthsea, Studio Ghibli, Innovation
+
+Sat, 02 Jan 2027 03:45:18 GMT
+
+https://www.cbr.com/classic-studio-ghibli-movies-feel-dated-today-ranked/
+
+Studio Ghibli is the most beloved studio and home to the best anime movies, but even some of their classics don't hold up today.
+---------
+
+# Black Mirror Creator’s New Netflix Comedy Sets Release Date
+
+TV, Blackmere, Netflix
+
+Sat, 02 Jan 2027 03:35:35 GMT
+
+https://www.cbr.com/blackmere-netflix-release-date-cast-confirmed/
+
+The creator of Black Mirror's new Netflix series finally reveals its release date - and its sooner than expected.
+---------
+
+# 8 Greatest Standalone Fantasy Books Of All Time, Ranked
+
+Books, Fantasy
+
+Sat, 02 Jan 2027 03:30:18 GMT
+
+https://www.cbr.com/best-standalone-fantasy-books-list/
+
+Here are the best quick, standalone fantasy books that are low-commitment.
+---------
+
+# HBO Max's Near-Perfect 91-Minute Western Noir Thriller Is a Streaming Must-Watch
+
+Movie Features, James Stewart, The Naked Spur, Janet Leigh, Western
+
+Sat, 02 Jan 2027 05:22:18 GMT
+
+https://collider.com/western-thriller-naked-spur-noir-streaming-hbo-max-january-2026/
+
+James Stewart's 1953 movie The Naked Spur, which comes to HBO Max on January 1, is the rare Western with a noir thriller edge.
+---------
+
+# John Wick Meets James Bond in Netflix’s 115-Minute Action Masterpiece
+
+Movie Features, Atomic Blonde, James Bond, Charlize Theron, John Wick
+
+Sat, 02 Jan 2027 05:09:18 GMT
+
+https://collider.com/atomic-blonde-charlize-theron-james-bond-streaming-netflix-january-2027/
+
+2017's spy action-thriller Atomic Blonde, directed by ‘John Wick’ co-director David Leitch, is streaming on Netflix starting January 1.
+---------
+
+# Harlan Coben Meets ‘Rear Window’ in Netflix’s New 6-Episode Psychological Thriller
+
+TV Features, Netflix, Thriller, The Trap, Drama
+
+Sat, 02 Jan 2027 04:48:18 GMT
+
+https://collider.com/the-trap-netflix-psychological-thriller-harlan-coben-meets-rear-window/
+
+Netflix’s The Trap follows a grieving crime writer whose hunt for her sister’s killer tests her memory and perception.
+---------
+
+# We Officially Ranked the 8 Best Thrillers of the 2000s
+
+Movie, Thriller, The Dark Knight, No Country for Old Men, Memento
+
+Sat, 02 Jan 2027 04:48:18 GMT
+
+https://collider.com/best-thriller-movies-2000s/
+
+From The Dark Knight to Zodiac, the thrillers of the 2000s are some of the best of all time.
+---------
+
+# ‘The Simpsons’ Delivered a Perfect Parody of M. Night Shyamalan’s 2024 Thriller
+
+TV Features, The Simpsons, Animation, M. Night Shyamalan, Trap
+
+Sat, 02 Jan 2027 04:41:18 GMT
+
+https://collider.com/the-simpsons-m-night-shyamalan-trap-parody/
+
+In The Simpsons episode, "The Day of the Jack-Up," Bart is part of a concert ticket heist that parodies M. Night Shyamalan's Trap in the best way.
+---------
+
+# 18 Years Later, This Is Still Anne Hathaway’s Greatest Movie
+
+Movie Features, Anne Hathaway, Rachel Getting Married, Jonathan Demme, Rosemarie DeWitt
+
+Sat, 02 Jan 2027 04:09:18 GMT
+
+https://collider.com/anne-hathaway-rachel-getting-married-streaming-free-pluto-tv-january-2026/
+
+The 2008 drama Rachel Getting Married, now streaming free on Pluto TV, changed Anne Hathaway's public persona and earned her her first Oscar nod.
+---------
+
+# The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years
+
+Movie, Psychological Thriller, Fight Club, Memento, Gone Girl
+
+Sat, 02 Jan 2027 03:44:18 GMT
+
+https://collider.com/most-universally-loved-psychological-thrillers-last-30-years/
+
+These beloved psychological thrillers blur the line between truth and delusion, with The Sixth Sense and Gone Girl among the standouts.
+---------
+
+# HBO’s 6-Part Alternate-History Miniseries Is a Masterpiece From Start to Finish
+
+TV Features, The Plot Against America, Anthony Boyle, HBO, History
+
+Sat, 02 Jan 2027 03:43:18 GMT
+
+https://collider.com/hbo-masterpiece-the-plot-against-america-alternate-history-miniseries/
+
+Anthony Boyle gives a standout performance in The Plot Against America, HBO’s alternate-history drama about a Jewish family facing rising fascism.
+---------
+
+# Tommy Lee Jones’ 130-Minute Masterpiece Thriller 'The Fugitive' Is Officially a Streaming Hit Again
+
+Movie Features, The Fugitive, Tommy Lee Jones, Harrison Ford, U.S. Marshals
+
+Sat, 02 Jan 2027 03:09:18 GMT
+
+https://collider.com/tommy-lee-jones-the-fugitive-streaming-hit-amc-plus-january-2027/
+
+Tommy Lee Jones’ supporting turn in 1993's The Fugitive, a Pluto TV top 10 hit that is now streaming on AMC+, won him an Oscar.
+---------
+
+# Cameron Diaz Is Turning a ‘Bad Day’ Into a Major Streaming Win for Netflix
+
+Movie News, Cameron Diaz, Netflix, Comedy, Bad Day
+
+Sat, 02 Jan 2027 03:00:28 GMT
+
+https://collider.com/cameron-diaz-bad-day-streaming-success-netflix-january-2027/
+
+Ahead of her return in Shrek 5, Cameron Diaz's new Netflix movie has debuted as a major streaming hit.
+---------
+
+# '24' Star Kiefer Sutherland Charged With Battery and Assault
+
+TV News, News, Kiefer Sutherland
+
+Sat, 02 Jan 2027 04:39:13 GMT
+
+https://movieweb.com/kiefer-sutherland-charged-assault/
+
+The actor allegedly assaulted a rideshare driver last year.
+---------
+
+# 3 Best Netflix Movies to Watch This Weekend (Jan 2-3)
+
+Features, Netflix
+
+Sat, 02 Jan 2027 03:01:44 GMT
+
+https://movieweb.com/netflix-movies-watch-january-2-2027/
+
+Netflix added many new films as of Jan. 1, including an extended cut of one of its best recent Originals.
+---------
+
+# The 14 Most Powerful 'Lord of the Rings' Characters in the Third Age, Ranked
+
+Features, The Lord of the Rings, Fantasy
+
+Sat, 02 Jan 2027 03:01:20 GMT
+
+https://movieweb.com/lord-of-the-rings-most-powerful-characters-third-age/
+
+Although many of Middle-earth's most powerful beings had departed or died by the Third Age, several mighty warriors, monsters, and wizards remained.
+---------
+
+# 10 Most Influential Martial Arts Movies of the '70s
+
+Movie Lists, Martial Arts, Action, 1970s
+
+Sat, 02 Jan 2027 02:00:20 GMT
+
+https://movieweb.com/influential-70s-martial-arts-movies/
+
+The stars and action of 1970s martial arts movies helped to fuel a global craze that came to define the genre for decades.
+---------
+
+# Netflix Is Now Streaming Guillermo del Toro's Extended 158-Minute Cut of Gothic Fantasy Epic
+
+Movie News, Frankenstein, Horror, Guillermo del Toro
+
+Sat, 02 Jan 2027 01:59:27 GMT
+
+https://movieweb.com/del-toro-netflix-frankenstein-extended-cut/
+
+One of 2025's most celebrated horror films is back with a director's cut.
+---------
+
 # Marvel’s Evil Avengers Replacement Arrives In Only 5 Days
 
 Marvel Comics, The Avengers, Captain America, Marvel
